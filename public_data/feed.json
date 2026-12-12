@@ -1,23 +1,24 @@
 {
-  "generated_at_hk": "2026-12-12T15:46:40.508188+08:00",
+  "generated_at_hk": "2026-12-12T16:03:47.365148+08:00",
   "date_hk": "2026-12-12",
   "weekday": "Saturday",
   "theme": "电影/旅行/社交",
-  "auto_fetched_count": 7,
-  "total_pool_count": 15,
+  "auto_fetched_count": 31,
+  "total_pool_count": 39,
   "recent_primary_ids": [
     "R1vskiVDwl4",
-    "1guHBRh3em8"
+    "1guHBRh3em8",
+    "4NjJYBM3x-o"
   ],
   "today_card": {
     "date": "2026-12-12",
     "weekday": "Saturday",
     "theme": "电影/旅行/社交",
     "primary_video": {
-      "video_id": "1guHBRh3em8",
-      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
+      "video_id": "4NjJYBM3x-o",
+      "title": "Good Morning, Britain: TV-am Revisited: Anne Diamond, Nick Owen, Lorraine Kelly and Lisa Aziz | BFI",
       "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
+      "url": "https://www.youtube.com/watch?v=4NjJYBM3x-o",
       "category": "电影/旅行/社交",
       "tags": [
         "电影/旅行/社交",
@@ -28,44 +29,47 @@
       "published_at": "2026-12-11",
       "verified_at": "2026-12-12",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "UxDjtBKDyOM",
-        "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
-        "channel": "BFI",
-        "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
-        "category": "电影/旅行/社交",
-        "tags": [
-          "电影/旅行/社交",
-          "兴趣/文化",
-          "导演与电影访谈"
-        ],
-        "difficulty": "中高 · 真实电影创作者访谈",
-        "published_at": "2026-12-09",
-        "verified_at": "2026-12-12",
-        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
-        "score": 9
-      },
-      {
-        "video_id": "R1vskiVDwl4",
-        "title": "10 ways to have a better conversation",
-        "channel": "TED (Celeste Headlee)",
-        "url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+        "video_id": "GFKmhLY66Kc",
+        "title": "Social media ban for under 16s in the UK | Learning English from the News",
+        "channel": "BBC Learning English",
+        "url": "https://www.youtube.com/watch?v=GFKmhLY66Kc",
         "category": "生活聊天",
         "tags": [
           "生活聊天",
-          "电影/旅行/社交",
-          "倾听与追问"
+          "轻复习或休息",
+          "英式口音",
+          "日常表达"
         ],
-        "difficulty": "中级 · 语速清晰",
+        "difficulty": "初中级 · 英式清晰语速",
+        "published_at": "2026-12-09",
         "verified_at": "2026-12-12",
-        "verification_level": "页面信息已核实，音频未核验",
-        "summary_verified": "电台主持人 Celeste Headlee 分享高质量日常交谈的 10 条核心原则（专注倾听、开放式提问、顺应话题流动）。",
-        "score": 10
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "Phil and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4AfNznQ and for m...",
+        "score": 9
+      },
+      {
+        "video_id": "fAo8NndhFTU",
+        "title": "The Digital Detectives Preserving the Truth of War | Hadi Al Khatib | TED",
+        "channel": "TED",
+        "url": "https://www.youtube.com/watch?v=fAo8NndhFTU",
+        "category": "观点与脱稿",
+        "tags": [
+          "观点与脱稿",
+          "生活聊天",
+          "兴趣/文化",
+          "Presentation"
+        ],
+        "difficulty": "中级 · 公开表达与叙事",
+        "published_at": "2026-12-11",
+        "verified_at": "2026-12-12",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "A lot of today’s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemon...",
+        "score": 9
       }
     ],
     "daily_expressions": [
@@ -148,6 +152,154 @@
       "score": 9
     },
     {
+      "video_id": "TElqhz9IwtI",
+      "title": "This isn’t your typical choreographer — Catie Cuan teaches robots how to dance #TEDTalks",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=TElqhz9IwtI",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Catie Cuan isn’t your typical choreographer — she teaches robots how to dance. Learn how she brought these two worlds together and hear her advice for anyone, from any field, who w...",
+      "score": 9
+    },
+    {
+      "video_id": "fAo8NndhFTU",
+      "title": "The Digital Detectives Preserving the Truth of War | Hadi Al Khatib | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=fAo8NndhFTU",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "A lot of today’s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemon...",
+      "score": 9
+    },
+    {
+      "video_id": "oVWem9yjsLY",
+      "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the ph...",
+      "score": 9
+    },
+    {
+      "video_id": "oTupgrHS4GU",
+      "title": "What You Hear When You Stop Talking | John Lloyd | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=oTupgrHS4GU",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can't find anyone who has counted how many sounds we can hear. Drawi...",
+      "score": 9
+    },
+    {
+      "video_id": "_3gYwLZ-9Ms",
+      "title": "Building a Cargo Plane With No Pilot",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=_3gYwLZ-9Ms",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.",
+      "score": 9
+    },
+    {
+      "video_id": "kVrbqGu1NQM",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud.",
+      "score": 9
+    },
+    {
+      "video_id": "wWvvTEZN1SU",
+      "title": "Thank you for an amazing time Taipei 🇹🇼",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Y Combinator 官方发布英文视频。",
+      "score": 9
+    },
+    {
+      "video_id": "IK9YQrcP9K8",
+      "title": "The First Bluetooth Connection to Space",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=IK9YQrcP9K8",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-07",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.",
+      "score": 9
+    },
+    {
       "video_id": "1guHBRh3em8",
       "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
       "channel": "BFI",
@@ -217,6 +369,298 @@
       "verified_at": "2026-12-12",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'A typically twisted offering... one of Argento’s most provocative, if also underappreciated works.'",
+      "score": 9
+    },
+    {
+      "video_id": "hrISPUpa3sc",
+      "title": "How to walk correctly - Allegra Pearl",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Learn more at https://brilliant.org/TedEd",
+      "score": 9
+    },
+    {
+      "video_id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-03",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.",
+      "score": 9
+    },
+    {
+      "video_id": "o5S5YWSfoK4",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=o5S5YWSfoK4",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-01",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore how personality disorders develop, and dig into the diagnosis and treatment of these common mental health conditions.",
+      "score": 9
+    },
+    {
+      "video_id": "1IVlILdETAw",
+      "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=1IVlILdETAw",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-11-24",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore how mold spores form and grow, the difference between harmful and helpful molds, and which are dangerous to eat.",
+      "score": 9
+    },
+    {
+      "video_id": "fG10Z8of8o8",
+      "title": "The New York Times buys Letterboxd #Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=fG10Z8of8o8",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "The New York Times bought Letterboxd for $330 million this week, and some users are expressing concerns.",
+      "score": 9
+    },
+    {
+      "video_id": "8MM8Qv7LA94",
+      "title": "What went wrong with the Ferrari Luce? #Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=8MM8Qv7LA94",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "What went wrong with the Ferrari Luce? Ferrari’s CEO  says the colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway.",
+      "score": 9
+    },
+    {
+      "video_id": "aK2QWXVRG90",
+      "title": "The Muse Charm is not as silly as it looks | The Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=aK2QWXVRG90",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "It’s been a big week in Where Is The Computer stories, so David and Nilay start by discussing the latest on the Muse Charm, the future of vibe hacking, and why everyone’s eventuall...",
+      "score": 9
+    },
+    {
+      "video_id": "-VJKsEBRMD4",
+      "title": "Voice dictate all your messages #Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=-VJKsEBRMD4",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Here’s a pro tip: Download a third-party keyboard and start using dictation. Do you use a third-party keyboard on your phone? Let us know which one in the comments.",
+      "score": 9
+    },
+    {
+      "video_id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Meet GPT-6.3 Astra, our most powerful model yet.",
+      "score": 9
+    },
+    {
+      "video_id": "w8gtRpm40QA",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "“I have not seen a model do that before.”",
+      "score": 9
+    },
+    {
+      "video_id": "DGDYHz6j2-8",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "What will you build now that your projects can see and hear?",
+      "score": 9
+    },
+    {
+      "video_id": "i-dwTuumiPA",
+      "title": "GPT-6.3 Astra made this entire video",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "GPT-6.3 Astra is all you need. It made this entire video.",
+      "score": 9
+    },
+    {
+      "video_id": "DjmpxWnpkCU",
+      "title": "Rick Steves Makes a Big Donation to Northwest Families",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=DjmpxWnpkCU",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-07",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
+      "score": 9
+    },
+    {
+      "video_id": "FclpWaOhfRE",
+      "title": "Intercontinental Istanbul - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=FclpWaOhfRE",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-05",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
+      "score": 9
+    },
+    {
+      "video_id": "ZcnXiJvHwyA",
+      "title": "Topkapı Palace - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=ZcnXiJvHwyA",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-11-28",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "The sprawling power center of the Ottoman Empire for four centuries offers a glimpse of the sultan's opulent lifestyle as well as relics of Muhammad.",
+      "score": 9
+    },
+    {
+      "video_id": "Xv2tS5k4ACg",
+      "title": "Grand Hagia Sophia - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=Xv2tS5k4ACg",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-11-21",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Capped by a mighty dome, this magnificent structure enjoyed glory first as church, then a mosque, and it remains one of Islam's most esteemed places.",
       "score": 9
     },
     {
@@ -301,56 +745,6 @@
       "verified_at": "2026-12-12",
       "verification_level": "页面信息已核实，音频未核验",
       "summary_verified": "Julian Treasure 讲解提升口语感染力的 HAIL 原则及重音、语速、停顿控制方法。",
-      "score": 10
-    },
-    {
-      "video_id": "xGhbhWUqL-w",
-      "title": "The art of conversation - 6 Minute English",
-      "channel": "BBC Learning English",
-      "url": "https://www.youtube.com/watch?v=xGhbhWUqL-w",
-      "category": "生活聊天",
-      "tags": [
-        "生活聊天",
-        "轻复习或休息",
-        "通勤听力"
-      ],
-      "difficulty": "初中级 · 英式双人对谈",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "BBC 6 Minute English 探讨数字时代如何保持面对面自然交谈与积极倾听。",
-      "score": 10
-    },
-    {
-      "video_id": "7m1aPYefrYM",
-      "title": "European Travel Skills: Packing",
-      "channel": "Rick Steves' Europe",
-      "url": "https://www.youtube.com/watch?v=7m1aPYefrYM",
-      "category": "电影/旅行/社交",
-      "tags": [
-        "电影/旅行/社交",
-        "生活聊天"
-      ],
-      "difficulty": "中级 · 旅行实用建议",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "Rick Steves 分享欧洲旅行轻装出行技巧与随身物品取舍经验。",
-      "score": 9
-    },
-    {
-      "video_id": "arj7oStGLkU",
-      "title": "Inside the Mind of a Master Procrastinator",
-      "channel": "TED (Tim Urban)",
-      "url": "https://www.youtube.com/watch?v=arj7oStGLkU",
-      "category": "兴趣/文化",
-      "tags": [
-        "兴趣/文化",
-        "观点与脱稿",
-        "讲故事"
-      ],
-      "difficulty": "中级 · 幽默口语叙事",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "Tim Urban 用轻松幽默的日常口语拆解拖延心理机制。",
       "score": 10
     }
   ]
