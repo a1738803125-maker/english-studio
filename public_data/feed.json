@@ -1,5 +1,5 @@
 {
-  "generated_at_hk": "2026-12-12T16:03:47.365148+08:00",
+  "generated_at_hk": "2026-12-12T16:04:26.510298+08:00",
   "date_hk": "2026-12-12",
   "weekday": "Saturday",
   "theme": "电影/旅行/社交",
@@ -8,28 +8,29 @@
   "recent_primary_ids": [
     "R1vskiVDwl4",
     "1guHBRh3em8",
-    "4NjJYBM3x-o"
+    "4NjJYBM3x-o",
+    "DjmpxWnpkCU"
   ],
   "today_card": {
     "date": "2026-12-12",
     "weekday": "Saturday",
     "theme": "电影/旅行/社交",
     "primary_video": {
-      "video_id": "4NjJYBM3x-o",
-      "title": "Good Morning, Britain: TV-am Revisited: Anne Diamond, Nick Owen, Lorraine Kelly and Lisa Aziz | BFI",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=4NjJYBM3x-o",
+      "video_id": "DjmpxWnpkCU",
+      "title": "Rick Steves Makes a Big Donation to Northwest Families",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=DjmpxWnpkCU",
       "category": "电影/旅行/社交",
       "tags": [
         "电影/旅行/社交",
-        "兴趣/文化",
-        "导演与电影访谈"
+        "生活聊天",
+        "旅行文化"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-11",
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-07",
       "verified_at": "2026-12-12",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
+      "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
       "score": 9
     },
     "optional_videos": [
