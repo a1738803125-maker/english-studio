@@ -1,0 +1,9 @@
+{
+  "name": "Jason English Studio 2.0",
+  "short_name": "English Studio",
+  "description": "个人可持续英语听说、面试与日常表达训练工作台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f5f4c"
+}

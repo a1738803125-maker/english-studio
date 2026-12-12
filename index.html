@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="English Studio" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>Jason · English Studio 2.0</title>
+  <style>
+    :root {
+      --bg: #f5f7f6;
+      --card: #ffffff;
+      --border: #dce4e0;
+      --fg: #13231d;
+      --muted: #566962;
+      --primary: #0f5f4c;
+      --primary-fg: #ffffff;
+      --accent: #e5f2ee;
+      --warn-bg: #fff8e6;
+      --warn-fg: #8a5a00;
+      --danger: #b42318;
+      --bubble-ai: #eef4f2;
+      --bubble-me: #0f5f4c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1614;
+        --card: #16221f;
+        --border: #273934;
+        --fg: #e7efec;
+        --muted: #96aba4;
+        --primary: #1f8a70;
+        --primary-fg: #ffffff;
+        --accent: #1c322c;
+        --warn-bg: #2c2410;
+        --warn-fg: #f5c26b;
+        --danger: #f04438;
+        --bubble-ai: #1e2e2a;
+        --bubble-me: #1f8a70;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang SC", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: var(--card); border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+    }
+    .topbar-inner {
+      max-width: 740px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .brand { font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .container { max-width: 740px; margin: 0 auto; padding: 12px 14px 72px; }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; background: var(--accent); color: var(--primary);
+    }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-fg); }
+    .quick-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+    button, .btn {
+      cursor: pointer; border: 1px solid var(--border); background: var(--card);
+      color: var(--fg); border-radius: 8px; padding: 7px 12px; font-size: 13px;
+      font-weight: 600; transition: opacity 0.15s; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    button:hover, .btn:hover { opacity: 0.88; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .btn-danger { color: var(--danger); border-color: var(--danger); }
+    .tabs {
+      display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 4px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tabs button { white-space: nowrap; }
+    .tabs button.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 15px; margin-top: 12px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 17px; }
+    .card h3 { margin: 12px 0 6px; font-size: 15px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .step-list { list-style: none; padding: 0; margin: 10px 0; }
+    .step-list li {
+      display: flex; align-items: flex-start; gap: 8px;
+      padding: 8px 0; border-bottom: 1px dashed var(--border); font-size: 14px;
+    }
+    .step-list li:last-child { border-bottom: none; }
+    textarea, input, select {
+      width: 100%; padding: 9px 11px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--fg);
+      font-size: 14px; font-family: inherit; margin-top: 6px;
+    }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+    .chunk-box {
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; margin-top: 8px; background: var(--bg);
+    }
+    .en-title { font-weight: 700; font-size: 15px; }
+    .blur-keywords { filter: blur(7px); user-select: none; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    @media (max-width: 560px) { .grid-2 { grid-template-columns: 1fr; } }
+    .chat-box {
+      border: 1px solid var(--border); border-radius: 10px;
+      background: var(--bg); padding: 12px; margin-top: 10px;
+      max-height: 360px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;
+    }
+    .msg { max-width: 88%; padding: 9px 12px; border-radius: 12px; font-size: 14px; white-space: pre-wrap; }
+    .msg-ai { align-self: flex-start; background: var(--bubble-ai); color: var(--fg); border-bottom-left-radius: 3px; }
+    .msg-me { align-self: flex-end; background: var(--bubble-me); color: #fff; border-bottom-right-radius: 3px; }
+    .toast {
+      position: fixed; bottom: 18px; right: 18px; left: 18px; max-width: 420px; margin: 0 auto; z-index: 60;
+      background: var(--primary); color: #fff; padding: 10px 16px; text-align: center;
+      border-radius: 10px; font-size: 13px; font-weight: 600; display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span>Jason · English Studio 2.0</span>
+        <span id="feedStatusBadge" class="badge">同步云端日更源...</span>
+      </div>
+      <div class="quick-nav">
+        <button onclick="switchTab('today')">🏠 首页</button>
+        <button class="btn-primary" onclick="resumeUnfinished()">▶ 继续训练</button>
+        <button onclick="switchTab('progress')">📜 历史与云同步</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 顶部日期、主题与 5/15/30 分钟模式栏 -->
+    <div class="card" style="padding: 12px 15px; margin-top: 4px;">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center;">
+        <div>
+          <strong id="topDateTheme">加载今日训练卡...</strong>
+          <div class="muted" id="topSubStatus">香港时区 (UTC+8) · 每日 08:00 云端自动更新真实 YouTube 视频</div>
+        </div>
+        <div class="row" style="margin-top:0;">
+          <button onclick="setMode(5)" id="modeBtn5">⚡ 5分钟</button>
+          <button onclick="setMode(15)" id="modeBtn15">⏱ 15分钟</button>
+          <button onclick="setMode(30)" id="modeBtn30">🔥 30分钟</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 七大模块导航 -->
+    <nav class="tabs" id="moduleTabs">
+      <button class="active" data-tab="today" onclick="switchTab('today')">Today 今日</button>
+      <button data-tab="videos" onclick="switchTab('videos')">Video Lab 视频库</button>
+      <button data-tab="conv" onclick="switchTab('conv')">Conversation 会话</button>
+      <button data-tab="career" onclick="switchTab('career')">Career 面试职场</button>
+      <button data-tab="pres" onclick="switchTab('pres')">Presentation 脱稿</button>
+      <button data-tab="expr" onclick="switchTab('expr')">Expression 表达库</button>
+      <button data-tab="progress" onclick="switchTab('progress')">Progress 成长与设置</button>
+    </nav>
+
+    <!-- 1. TODAY 今日训练 -->
+    <section id="tab-today" class="tab-panel">
+      <div class="card" id="todayVideoCard"></div>
+      <div class="card" id="todayStepsCard"></div>
+
+      <!-- 网页内嵌实时 AI 口语教练（无需打开电脑或客户端） -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+          <h2 style="margin:0;">🗣 今日口语 & 网页内实时 AI 陪练</h2>
+          <span id="aiCoachBadge" class="badge">检测 AI Key...</span>
+        </div>
+        <p class="muted" id="todaySpeakingTaskText" style="margin:6px 0;"></p>
+
+        <div id="liveChatThread" class="chat-box"></div>
+
+        <div class="row">
+          <button onclick="startSpeechDictation('liveChatInput')" id="dictateBtn">🎤 语音转文字输入</button>
+          <button onclick="toggleRecording('today')" id="todayRecBtn">🎙 本地录音回放自检</button>
+          <audio id="todayAudioPlayer" controls style="display:none; height:32px;"></audio>
+        </div>
+        <textarea id="liveChatInput" rows="3" placeholder="直接不看稿用英文回复（或点上方语音输入）..."></textarea>
+        <div class="row">
+          <button class="btn-primary" id="sendAiBtn" onclick="sendLiveChatMessage(false)">💬 发送给 AI 教练继续对话</button>
+          <button id="finishAiBtn" onclick="sendLiveChatMessage(true)">✨ 结束本轮：按 6.3 顺序纠错并归档记录</button>
+          <button onclick="manualSaveWithoutAI()">💾 仅保存我的文字记录</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VIDEO LAB 视频库 -->
+    <section id="tab-videos" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>Video Lab · 云端日更 YouTube 视频库</h2>
+        <div class="muted">由 GitHub 云端每日 08:00 自动从 TED、BBC Learning English、Y Combinator、BFI、OpenAI、Rick Steves 等官方频道 RSS 更新，链接与简介 100% 真实可溯源。</div>
+        <div class="row">
+          <select id="videoFilter" onchange="renderVideos()" style="max-width:220px; margin-top:0;">
+            <option value="all">全部主题</option>
+            <option value="生活聊天">生活聊天</option>
+            <option value="电影/旅行/社交">电影/旅行/社交</option>
+            <option value="英文面试">英文面试</option>
+            <option value="职场及校园">职场及校园</option>
+            <option value="观点与脱稿">观点与脱稿</option>
+            <option value="兴趣/文化">兴趣/文化</option>
+            <option value="fav">⭐ 仅看收藏</option>
+          </select>
+          <button onclick="refreshCloudFeed(true)">🔄 立即拉取最新云端视频</button>
+        </div>
+        <div id="videoListContainer"></div>
+      </div>
+    </section>
+
+    <!-- 3. CONVERSATION LAB 日常会话 -->
+    <section id="tab-conv" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>Conversation Lab · 7 大日常与跨文化场景</h2>
+        <div class="muted">不预先给剧本！先自己开口，卡住再点开关键词 → 句首支架 → 示范句；可一键载入首页 AI 教练实时聊 3 轮。</div>
+        <select id="convScenarioSelect" onchange="renderConvScenario()"></select>
+        <div id="convActiveBox" class="chunk-box"></div>
+      </div>
+    </section>
+
+    <!-- 4. CAREER LAB 面试与职场 -->
+    <section id="tab-career" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>Career Lab · 英文面试与职场沟通</h2>
+        <div class="muted">围绕 HKUST Arts & Machine Creativity、AI 视频/AIGC 创作与海外广告增长方向训练。严禁虚构项目数据。</div>
+        <div id="careerQuestionsBox"></div>
+      </div>
+      <div class="card">
+        <h2>新增真实 STAR 故事卡</h2>
+        <input id="starTitle" placeholder="项目名称（例：海外短视频 AIGC 素材转化测试）" />
+        <div class="grid-2">
+          <textarea id="starS" rows="2" placeholder="Situation & Task：真实背景与目标"></textarea>
+          <textarea id="starA" rows="2" placeholder="Action：你本人采取的具体行动"></textarea>
+        </div>
+        <textarea id="starR" rows="2" placeholder="Result & Reflection：真实结果与反思"></textarea>
+        <input id="starKW" placeholder="脱稿提词关键词（3-5 个英文词）" />
+        <div class="row">
+          <button class="btn-primary" onclick="saveStarStory()">💾 保存到故事库（支持云同步）</button>
+        </div>
+        <div id="starStoriesList"></div>
+      </div>
+    </section>
+
+    <!-- 5. PRESENTATION LAB 脱稿 -->
+    <section id="tab-pres" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>Presentation Lab · 逐步去稿与临场 Q&A</h2>
+        <div class="muted">每页只写 3–5 个关键词 → 60 秒单页 → 3 分钟连讲 → 隐去关键词完全脱稿 → 让 AI 提 2 个未准备追问。</div>
+        <input id="presTopic" value="How AI Video Tools Transform Short-form Ad Creative (HKUST Seminar)" />
+        <textarea id="presKeywords" rows="3">1. First-3s hook retention&#10;2. Rapid creative A/B testing&#10;3. Human taste vs AI automation</textarea>
+        <div class="row">
+          <button onclick="toggleBlurKeywords()" id="blurBtn">🙈 隐去关键词提示（脱稿模式）</button>
+          <button class="btn-primary" onclick="startTimer(60)">⏱ 60秒单页计时</button>
+          <button onclick="startTimer(180)">⏱ 3分钟连讲计时</button>
+          <span id="timerDisplay" class="badge" style="font-size:15px;">00:00</span>
+        </div>
+        <div class="chunk-box" style="margin-top:12px;">
+          <div class="row" style="margin-top:0;">
+            <button onclick="toggleRecording('pres')" id="presRecBtn">🎙 本地录音自检</button>
+            <audio id="presAudioPlayer" controls style="display:none; height:32px;"></audio>
+          </div>
+          <textarea id="presNotes" rows="3" placeholder="脱稿讲完后，写下或语音输入你刚讲的核心英文论点..."></textarea>
+          <div class="row">
+            <button class="btn-primary" onclick="startLiveRoleplay('Presentation 临场 Q&A', 'I just gave a 1-minute unscripted talk on: ' + document.getElementById('presTopic').value + '. Ask me 2 tough, unprepared audience questions one by one!')">💬 让网页 AI 教练直接向我提 2 个临场追问</button>
+            <button onclick="logSimplePractice('Presentation', document.getElementById('presTopic').value, 'presNotes')">✅ 保存本次脱稿记录</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXPRESSION BANK 表达库 -->
+    <section id="tab-expr" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>今日到期复习队列（D+1 / D+3 / D+7 / D+14 / D+30）</h2>
+        <div id="dueReviewBox"></div>
+      </div>
+      <div class="card">
+        <h2>Expression Bank · 高频词块库（不背孤立单词）</h2>
+        <input id="exprSearch" placeholder="🔍 搜索英文词块、中文释义或使用场景..." oninput="renderExpressions()" />
+        <div id="exprListBox"></div>
+      </div>
+      <div class="card">
+        <h2>+ 新增个人词块</h2>
+        <div class="grid-2">
+          <input id="newChunk" placeholder="英文词块（如：Just to clarify...）" />
+          <input id="newMeaning" placeholder="中文简释" />
+        </div>
+        <input id="newContext" placeholder="适用场景（如：课堂提问 / 实习周会）" />
+        <input id="newExample" placeholder="结合你自身经历的英文例句" />
+        <div class="row">
+          <button class="btn-primary" onclick="addNewExpression()">➕ 加入表达库（排入 D+1 复习）</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PROGRESS & CLOUD SETTINGS -->
+    <section id="tab-progress" class="tab-panel" style="display:none;">
+      <div class="card">
+        <h2>🔑 独立 AI 教练 & 手机/电脑双向云同步配置</h2>
+        <div class="muted">所有密钥仅保存在你当前设备的浏览器本地 (`localStorage`)，绝不上传公开代码库。配置一次后，无需打开电脑或客户端也能在手机网页里实时对练并跨设备同步进度！</div>
+
+        <div class="chunk-box">
+          <strong>1. 网页直连 Gemini AI 陪练（免费申请：<a href="https://aistudio.google.com/apikey" target="_blank" style="color:var(--primary);">Google AI Studio API Key</a>）</strong>
+          <input type="password" id="geminiKeyInput" placeholder="粘贴你的 AIzaSy... Gemini API Key" />
+          <div class="row">
+            <button class="btn-primary" onclick="saveApiKeys()">💾 保存在本机浏览器</button>
+            <button onclick="clearApiKeys()">清除本机密钥</button>
+          </div>
+        </div>
+
+        <div class="chunk-box">
+          <strong>2. 手机 ↔ 电脑进度云同步（通过私密 GitHub Gist，免费无限）</strong>
+          <div class="muted">填入勾选了 <code>gist</code> 权限的 GitHub Token。首次点击「上传到云端」会自动生成一个私密 Gist ID；在另一台设备填入同一个 Token 和 Gist ID 即可双向同步词块和练习历史！</div>
+          <div class="grid-2">
+            <input type="password" id="gistTokenInput" placeholder="GitHub Token (ghp_...)" />
+            <input id="gistIdInput" placeholder="Gist ID（首次留空将自动创建）" />
+          </div>
+          <div class="row">
+            <button class="btn-primary" onclick="pushToCloudGist()">☁️ 上传当前进度到云端</button>
+            <button onclick="pullFromCloudGist()">📥 从云端拉取最新进度</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Progress · 周复盘与 12 周课程进度</h2>
+        <div id="weeklySummaryBox"></div>
+      </div>
+
+      <div class="card">
+        <h2>真实学习记录 & 导出 / 隐私管理</h2>
+        <div class="row">
+          <button class="btn-primary" onclick="downloadExport('md')">⬇ 导出 Markdown</button>
+          <button onclick="downloadExport('csv')">⬇ 导出 CSV</button>
+          <button onclick="downloadExport('json')">⬇ 导出 JSON</button>
+          <button class="btn-danger" onclick="deleteHistory('all')">🗑 清空历史记录</button>
+        </div>
+        <div id="practiceLogList" style="margin-top:12px;"></div>
+      </div>
+
+      <div class="card">
+        <h2>训练偏好与主题比重</h2>
+        <div class="grid-2">
+          <div>
+            <label class="muted">默认每日训练时长：</label>
+            <select id="prefModeSelect" onchange="savePrefs()">
+              <option value="5">5 分钟（最低负担版）</option>
+              <option value="15" selected>15 分钟（标准版）</option>
+              <option value="30">30 分钟（深度版）</option>
+            </select>
+          </div>
+          <div style="display:flex; align-items:flex-end; padding-bottom:6px;">
+            <label style="font-size:14px; display:flex; align-items:center; gap:6px; cursor:pointer;">
+              <input type="checkbox" id="interviewBoostCheck" onchange="savePrefs()" style="width:auto; margin:0;" />
+              开启「真实面试冲刺比重」
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const SRS_DAYS = [1, 3, 7, 14, 30];
+    const WEEKDAY_ROTATION = {
+      Monday: "生活聊天",
+      Tuesday: "英文面试",
+      Wednesday: "兴趣/文化",
+      Thursday: "职场及校园",
+      Friday: "观点与脱稿",
+      Saturday: "电影/旅行/社交",
+      Sunday: "轻复习或休息"
+    };
+
+    const MODE_STEPS = {
+      5: [
+        "听 2 分钟：打开必看视频自选片段盲听抓主旨（通勤拥挤环境不强制开口）",
+        "说 1 句话：在下方对话框用英文说出 1 句核心意思或今日造句",
+        "回忆 1 个词块：不看释义主动回忆 1 个今日词块",
+        "记录完成：归档本次 5 分钟最低版记录（不新增未完成债务）"
+      ],
+      15: [
+        "2 min | 热身复习：主动回忆 1-2 个到期词块",
+        "5 min | 四步听力精简：必看视频连续听 90-120 秒（第一遍盲听抓主旨，第二遍开英文字幕查连读）",
+        "3 min | 词块内化：学习今日 3 个词块，选 1 个结合 HKUST / AI 影像 / 生活造句",
+        "4 min | 实时口语对练：在下方与 AI 教练英文聊 3 轮，点击「按 6.3 顺序纠错」并无稿重说",
+        "1 min | 归档同步：保存真实完成分钟数与输出证据"
+      ],
+      30: [
+        "4 min | 间隔复习：完成今日到期词块队列（最多精选 5 个）",
+        "8 min | 完整四步听力：盲听 → 英文字幕查难点 → 重听 → 关字幕英文复述主旨+细节",
+        "4 min | 影子跟读：选 30-60 秒自然语速模仿重音节奏，再脱稿自由表达",
+        "10 min | 深度角色模拟：多轮日常社交 / STAR 面试追问 / 3 分钟关键词脱稿汇报",
+        "4 min | 纠错重说：聚焦 1-3 个沟通点优化并完整无稿重说"
+      ]
+    };
+
+    const CONV_SCENARIOS = [
+      { name: "校园/认识新朋友（HKUST 活动破冰）", opener: "Hey! Is this your first time at one of these HKUST creative tech events? What have you been working on lately?", h1: "关键词：Arts & Machine Creativity / AI video project / upcoming internship + 反问对方", h2: "句首支架：Yeah, first time here! Lately I've been busy with... What about you—what got you into this?", h3: "示范句：Yeah, it's my first time! I'm doing my master's in Arts and Machine Creativity, mostly working on AI video projects and getting ready for an internship. What about you?" },
+      { name: "餐厅/旅行/酒店（房间靠电梯太吵，礼貌协调）", opener: "Good afternoon! Here is your key card for room 304, right next to the main elevator. Enjoy your stay!", h1: "关键词：light sleeper / quieter room / away from the elevator", h2: "句首支架：Thanks so much! Actually, I'm a light sleeper—would it be possible to...?", h3: "示范句：Thanks! Actually, I'm a pretty light sleeper—would it be possible to switch to a quieter room away from the elevator if you have one available?" },
+      { name: "运动/兴趣社交（回应攀岩/健身邀请或改约周末）", opener: "Hey Jason! A few of us are going bouldering in Kennedy Town tonight around 7. Want to join?", h1: "关键词：long commute / tired tonight / rain check / this weekend", h2: "句首支架：That sounds awesome, thanks for asking! Tonight's tough because..., but are you guys...?", h3: "示范句：That sounds awesome, thanks for inviting me! I'm pretty wiped out from my commute tonight, so I'll have to pass—but are you guys going again this weekend?" },
+      { name: "电影/艺术/音乐（向朋友推荐一部电影并聊理由）", opener: "I'm looking for something great to watch this weekend. Have you seen any film lately that really impressed you?", h1: "关键词：visual storytelling / sound design / pacing / director", h2: "句首支架：One film that really stood out to me is... What I loved most was... What kind of movies are you usually into?", h3: "示范句：I'd definitely recommend Dune: Part Two. The way Denis Villeneuve uses sound design and pacing makes every scene feel immersive. What kind of movies do you usually enjoy?" },
+      { name: "感情与日常生活（礼貌表达作息边界，不指责对方）", opener: "Hey, how come you didn't reply in our project group chat last night? We were editing slides at midnight.", h1: "关键词：early commute / protect sleep / unplug after 11 pm / review in the morning", h2: "句首支架：Sorry I missed that! Because of my commute, I usually unplug after 11—how about we...?", h3: "示范句：Sorry I missed that! Because of my long commute, I've been trying to unplug after 11 pm to get enough rest. Next time let's align before 10, or I can take the morning pass!" },
+      { name: "跨文化交流（没听清口音或快语速，礼貌澄清）", opener: "So if we lock the rough cut by Wednesday noon, the growth team can test two localized hooks before Friday—does that work?", h1: "关键词：clarify / Wednesday noon / rough cut vs final cut", h2: "句首支架：Sorry, I didn't quite catch the first deadline—just to clarify, do you mean...?", h3: "示范句：Sorry, I didn't quite catch that first part—just to clarify, do we only need the rough cut by Wednesday noon? If so, that timeline works on my end." },
+      { name: "生活事务（询问数码配件退换政策）", opener: "Hi there! Looking at this USB-C display adapter today?", h1: "关键词：MacBook compatibility / return or exchange policy / keep the receipt", h2: "句首支架：Hi! I want to check if this works with my MacBook—just in case it doesn't, what's your...?", h3: "示范句：Hi! I'm getting this for my MacBook setup. Just in case there's any compatibility issue, what's your return or exchange policy if I keep the receipt?" }
+    ];
+
+    const CURRICULUM_12W = [
+      "W1: 基线、自我介绍、开场寒暄",
+      "W2: 日常活动、校园生活、主动追问",
+      "W3: 经历叙述、过去时、1个真实 STAR 故事",
+      "W4: 表达观点、礼貌异议、澄清与月度对比",
+      "W5: 旅游、餐厅、生活事务突发协调",
+      "W6: 求职动机、优势与不足、60s 面试追问",
+      "W7: AI 产品、创意与技术向非技术受众解释",
+      "W8: 工作沟通、周会汇报与反馈、月度对比",
+      "W9: 艺术、电影、跨文化创作观点交流",
+      "W10: 沟通修复、国际口音、5分钟深入聊天",
+      "W11: Presentation 3-5分钟关键词汇报与临场 Q&A",
+      "W12: 模拟面试 + 综合生活交流与下一轮规划"
+    ];
+
+    const DEFAULT_VIDEOS = [
+      { video_id: "R1vskiVDwl4", title: "10 ways to have a better conversation", channel: "TED (Celeste Headlee)", url: "https://www.youtube.com/watch?v=R1vskiVDwl4", category: "生活聊天", tags: ["生活聊天", "电影/旅行/社交"], difficulty: "中级 · 语速清晰", verified_at: "2026-12-12", verification_level: "页面信息已核实，音频未核验", summary_verified: "分享高质量面对面交流的 10 条核心原则（专注倾听、开放式提问等）。", score: 10, favorite: true },
+      { video_id: "_AcDlfD2NjQ", title: "Denis Villeneuve interviewed by Brett Goldstein | BFI Screen Talk", channel: "BFI", url: "https://www.youtube.com/watch?v=_AcDlfD2NjQ", category: "电影/旅行/社交", tags: ["电影/旅行/社交", "兴趣/文化"], difficulty: "中高 · 国际口音访谈", verified_at: "2026-12-12", verification_level: "页面信息已核实，音频未核验", summary_verified: "导演 Denis Villeneuve 畅谈《沙丘》《降临》视觉叙事与创作思考。", score: 9, favorite: true },
+      { video_id: "-Qho8oJGdIA", title: "WARNING! Tell Me About Yourself Interview: Bad Answers to AVOID", channel: "Indeed", url: "https://www.youtube.com/watch?v=-Qho8oJGdIA", category: "英文面试", tags: ["英文面试"], difficulty: "中级 · 面试高频首题", verified_at: "2026-12-12", verification_level: "页面信息已核实，音频未核验", summary_verified: "拆解 Tell me about yourself 常见误区与 Present-Past-Future 框架。", score: 9, favorite: true },
+      { video_id: "z1iF1c8w5Lg", title: "How To Talk To Users", channel: "Y Combinator", url: "https://www.youtube.com/watch?v=z1iF1c8w5Lg", category: "职场及校园", tags: ["职场及校园", "AI产品与商业"], difficulty: "中高 · 产品与增长实战", verified_at: "2026-12-12", verification_level: "页面信息已核实，音频未核验", summary_verified: "YC 合伙人讲解用户访谈提问技巧与需求验证。", score: 9, favorite: true },
+      { video_id: "eIho2S0ZahI", title: "How to speak so that people want to listen", channel: "TED (Julian Treasure)", url: "https://www.youtube.com/watch?v=eIho2S0ZahI", category: "观点与脱稿", tags: ["观点与脱稿"], difficulty: "中级 · 语调与停顿", verified_at: "2026-12-12", verification_level: "页面信息已核实，音频未核验", summary_verified: "讲解提升口语吸引力的 HAIL 原则与重音、语速、停顿技巧。", score: 10, favorite: true }
+    ];
+
+    let USER_DATA = {
+      default_mode: 15,
+      interview_boost: false,
+      baseline_done: false,
+      current_week: 1,
+      favorites: ["R1vskiVDwl4", "_AcDlfD2NjQ", "-Qho8oJGdIA"],
+      expressions: [
+        { id: "exp_1", chunk: "What have you been up to lately?", meaning: "你最近在忙些什么？", context: "校园偶遇、自然开场", example: "I've mostly been working on an AI video project at HKUST. What have you been up to lately?", interval_stage: 0, next_review: "2026-12-13", mastery: "learning" },
+        { id: "exp_2", chunk: "What got you into that?", meaning: "是什么让你开始对这个感兴趣的？", context: "追问对方项目/电影/兴趣起点", example: "That sounds cool—what got you into that in the first place?", interval_stage: 0, next_review: "2026-12-13", mastery: "learning" },
+        { id: "exp_3", chunk: "Sorry, I didn't quite catch the last part—could you say that again?", meaning: "抱歉最后半句没听清，能再说一遍吗？", context: "课堂/会议/跨文化口音澄清", example: "Sorry, I didn't quite catch the last part—could you say that again?", interval_stage: 0, next_review: "2026-12-13", mastery: "learning" },
+        { id: "exp_4", chunk: "What I found most challenging was...", meaning: "我觉得最有挑战性的部分是……", context: "面试 STAR 故事、项目复盘", example: "What I found most challenging was keeping viewer retention high in the first three seconds.", interval_stage: 0, next_review: "2026-12-14", mastery: "new" },
+        { id: "exp_5", chunk: "Here's what I'd suggest...", meaning: "我的建议是……", context: "实习周会、小组协作提方案", example: "Here's what I'd suggest—let's test two short hooks before scaling.", interval_stage: 0, next_review: "2026-12-15", mastery: "new" }
+      ],
+      practice_log: [],
+      star_stories: []
+    };
+
+    let CLOUD_FEED = {
+      date_hk: "",
+      theme: "",
+      videos: DEFAULT_VIDEOS,
+      today_card: null
+    };
+
+    let CURRENT_MODE = 15;
+    let PRIMARY_VIDEO = DEFAULT_VIDEOS[0];
+    let OPTIONAL_VIDEOS = DEFAULT_VIDEOS.slice(1, 3);
+    let TODAY_EXPRESSIONS = USER_DATA.expressions.slice(0, 3);
+    let CHAT_HISTORY = [];
+    let ACTIVE_SCENARIO_TITLE = "今日主题口语对练";
+    let timerInterval = null;
+    let mediaRecorder = null;
+    let audioChunks = [];
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(window.__toastT);
+      window.__toastT = setTimeout(() => { el.style.display = "none"; }, 3000);
+    }
+
+    function getHKToday() {
+      const now = new Date();
+      const dateStr = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Hong_Kong", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+      const weekday = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Hong_Kong", weekday: "long" }).format(now);
+      return { dateStr, weekday };
+    }
+
+    function addDays(isoDate, days) {
+      const [y, m, d] = isoDate.split("-").map(Number);
+      return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
+    }
+
+    function loadLocalUser() {
+      try {
+        const raw = localStorage.getItem("es_v2_user_data");
+        if (raw) USER_DATA = Object.assign(USER_DATA, JSON.parse(raw));
+      } catch (_) {}
+      CURRENT_MODE = Number(USER_DATA.default_mode || 15);
+      document.getElementById("geminiKeyInput").value = localStorage.getItem("es_gemini_api_key") || "";
+      document.getElementById("gistTokenInput").value = localStorage.getItem("es_gist_token") || "";
+      document.getElementById("gistIdInput").value = localStorage.getItem("es_gist_id") || "";
+    }
+
+    function saveLocalUser(triggerCloud = true) {
+      try {
+        localStorage.setItem("es_v2_user_data", JSON.stringify(USER_DATA));
+      } catch (_) {}
+      if (triggerCloud && localStorage.getItem("es_gist_token") && localStorage.getItem("es_gist_id")) {
+        pushToCloudGist(true);
+      }
+    }
+
+    async function refreshCloudFeed(manual = false) {
+      const { dateStr, weekday } = getHKToday();
+      try {
+        const res = await fetch(`./public_data/feed.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("no cloud feed");
+        const feed = await res.json();
+        CLOUD_FEED = feed;
+        document.getElementById("feedStatusBadge").textContent = `🟢 云端源已更新 (${feed.date_hk} · ${feed.videos.length}条真实视频)`;
+        if (manual) showToast("已同步最新云端官方 YouTube 视频源！");
+      } catch (e) {
+        CLOUD_FEED.date_hk = dateStr;
+        document.getElementById("feedStatusBadge").textContent = `📦 内置核实视频源 (${dateStr})`;
+      }
+      computeTodayCard();
+      renderAll();
+    }
+
+    function computeTodayCard() {
+      const { dateStr, weekday } = getHKToday();
+      let theme = WEEKDAY_ROTATION[weekday] || "生活聊天";
+      if (USER_DATA.interview_boost && ["Monday", "Tuesday", "Thursday", "Friday"].includes(weekday)) {
+        theme = "英文面试（求职冲刺比重）";
+      }
+      CLOUD_FEED.date_hk = dateStr;
+      CLOUD_FEED.theme = theme;
+
+      const vids = CLOUD_FEED.videos?.length ? CLOUD_FEED.videos : DEFAULT_VIDEOS;
+      if (CLOUD_FEED.today_card && CLOUD_FEED.today_card.date === dateStr && !USER_DATA.interview_boost) {
+        PRIMARY_VIDEO = CLOUD_FEED.today_card.primary_video;
+        OPTIONAL_VIDEOS = CLOUD_FEED.today_card.optional_videos || vids.slice(1, 3);
+        if (CLOUD_FEED.today_card.daily_expressions?.length) {
+          TODAY_EXPRESSIONS = CLOUD_FEED.today_card.daily_expressions;
+        }
+      } else {
+        const baseCat = theme.split("（")[0];
+        const matched = vids.filter(v => (v.category || "").includes(baseCat) || (v.tags || []).some(t => t.includes(baseCat)));
+        PRIMARY_VIDEO = matched[0] || vids[0];
+        OPTIONAL_VIDEOS = vids.filter(v => v.video_id !== PRIMARY_VIDEO.video_id).slice(0, 2);
+      }
+
+      if (CHAT_HISTORY.length === 0) {
+        const opener = !USER_DATA.baseline_done
+          ? "Hey Jason! Welcome to Lesson 1. Without reading any notes, tell me a bit about yourself in 3-5 sentences—what are you studying at HKUST, and what projects or interests have you been focusing on lately?"
+          : (theme.includes("面试")
+            ? "Hi Jason, thanks for joining today! To kick things off, could you tell me a little about yourself and your experience with AI video or growth projects?"
+            : `Hey Jason! Today's focus is "${theme}". Quick warm-up: what's been on your mind lately, or did anything stand out from today's video?`);
+        ACTIVE_SCENARIO_TITLE = !USER_DATA.baseline_done ? "第一课基线建立 & 日常破冰" : `今日训练 · ${theme}`;
+        CHAT_HISTORY = [{ role: "ai", text: opener }];
+      }
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll(".tab-panel").forEach(p => p.style.display = "none");
+      document.getElementById("tab-" + tabName).style.display = "block";
+      document.querySelectorAll("#moduleTabs button").forEach(b => {
+        b.classList.toggle("active", b.dataset.tab === tabName);
+      });
+    }
+
+    function resumeUnfinished() {
+      switchTab("today");
+      const box = document.getElementById("liveChatInput");
+      if (box) { box.scrollIntoView({ behavior: "smooth", block: "center" }); box.focus(); }
+    }
+
+    function setMode(m) {
+      CURRENT_MODE = m;
+      renderAll();
+      showToast(`已切换为 ${m} 分钟模式（不新增未完成债务）`);
+    }
+
+    function swapVideo(explicitId = null) {
+      const vids = CLOUD_FEED.videos?.length ? CLOUD_FEED.videos : DEFAULT_VIDEOS;
+      if (explicitId) {
+        const found = vids.find(v => v.video_id === explicitId);
+        if (found) PRIMARY_VIDEO = found;
+      } else {
+        const idx = vids.findIndex(v => v.video_id === PRIMARY_VIDEO.video_id);
+        PRIMARY_VIDEO = vids[(idx + 1) % vids.length];
+      }
+      OPTIONAL_VIDEOS = vids.filter(v => v.video_id !== PRIMARY_VIDEO.video_id).slice(0, 2);
+      renderToday();
+      showToast("已更换今日主视频");
+    }
+
+    function renderAll() {
+      const { dateStr } = getHKToday();
+      const todayLogs = USER_DATA.practice_log.filter(l => l.date === dateStr);
+      const todayMin = todayLogs.reduce((a, b) => a + (b.minutes || 0), 0);
+      document.getElementById("topDateTheme").textContent = `${dateStr} · ${CLOUD_FEED.theme}${!USER_DATA.baseline_done ? "（含首课基线）" : ""}`;
+      document.getElementById("topSubStatus").textContent =
+        todayLogs.length ? `✅ 今日已完成 ${todayLogs.length} 次输出（共 ${todayMin} 分钟）` : "⏳ 今日待开口练习 · 每日香港时间 08:00 自动换新";
+
+      [5, 15, 30].forEach(m => {
+        document.getElementById("modeBtn" + m).classList.toggle("btn-primary", m === CURRENT_MODE);
+      });
+
+      const hasKey = Boolean(localStorage.getItem("es_gemini_api_key"));
+      const badge = document.getElementById("aiCoachBadge");
+      badge.textContent = hasKey ? "🟢 网页直连 Gemini 已就绪" : "⚙️ 未配 API Key（点击前往设置）";
+      badge.className = hasKey ? "badge" : "badge badge-warn";
+      badge.style.cursor = "pointer";
+      badge.onclick = () => switchTab("progress");
+
+      renderToday();
+      renderVideos();
+      renderConvScenario();
+      renderCareer();
+      renderExpressions();
+      renderProgress();
+    }
+
+    function renderToday() {
+      const pv = PRIMARY_VIDEO;
+      document.getElementById("todayVideoCard").innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
+          <div>
+            <span class="badge">必看主视频 · ${pv.channel}</span>
+            <span class="badge badge-warn">${pv.verification_level || "官方源已核实"}</span>
+          </div>
+          <button onclick="swapVideo()">🔄 换视频</button>
+        </div>
+        <h2 style="margin-top:8px;">${pv.title}</h2>
+        <div class="muted">难度：${pv.difficulty || "中级"} · 核验日期：${pv.verified_at || CLOUD_FEED.date_hk}</div>
+        <p style="font-size:14px; margin:8px 0;">${pv.summary_verified || ""}</p>
+        <div class="muted">🎧 四步听力建议：① 盲听 90 秒抓主旨 → ② 开英文字幕查 1-2 处连读/生词 → ③ 针对重听 → ④ 关字幕在下方用英文说出大意。</div>
+        <div class="row">
+          <a class="btn btn-primary" href="${pv.url}" target="_blank" rel="noopener noreferrer">▶ 打开 YouTube 观看视频</a>
+        </div>
+        ${OPTIONAL_VIDEOS.length ? `
+          <div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border);">
+            <div class="muted"><strong>选看备选（按兴趣任选，不要求全看）：</strong></div>
+            ${OPTIONAL_VIDEOS.map(o => `
+              <div style="margin-top:5px; font-size:13px;">
+                • <a href="${o.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:600;">${o.title}</a>
+                <span class="muted">(${o.channel})</span>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+      `;
+
+      const steps = MODE_STEPS[CURRENT_MODE] || MODE_STEPS[15];
+      document.getElementById("todayStepsCard").innerHTML = `
+        <h2>今日执行清单（${CURRENT_MODE} 分钟模式）</h2>
+        <ul class="step-list">
+          ${steps.map((st, i) => `
+            <li>
+              <input type="checkbox" id="chk_${i}" style="width:auto; margin-top:3px;" />
+              <label for="chk_${i}">${st}</label>
+            </li>
+          `).join("")}
+        </ul>
+        <h3>今日 3 个可迁移词块（AI 原创教学例句）</h3>
+        ${TODAY_EXPRESSIONS.map(e => `
+          <div class="chunk-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+              <span class="en-title">${e.chunk}</span>
+              <button style="padding:3px 8px; font-size:12px;" onclick="quickCollectChunk('${e.chunk.replace(/'/g, "\\'")}', '${e.meaning.replace(/'/g, "\\'")}', '${e.context.replace(/'/g, "\\'")}', '${e.example.replace(/'/g, "\\'")}')">➕ 存入我的复习队列</button>
+            </div>
+            <div class="muted">${e.meaning} · 场景：${e.context}</div>
+            <div style="font-size:13px; margin-top:4px;">示例：<em>${e.example}</em></div>
+          </div>
+        `).join("")}
+      `;
+
+      document.getElementById("todaySpeakingTaskText").textContent = `当前场景：${ACTIVE_SCENARIO_TITLE}（先让你自由表达，对话结束点「按 6.3 顺序纠错」获取自然改述并自动归档）`;
+      renderChatThread();
+    }
+
+    function renderChatThread() {
+      const box = document.getElementById("liveChatThread");
+      box.innerHTML = CHAT_HISTORY.map(m => `
+        <div class="msg ${m.role === "ai" ? "msg-ai" : "msg-me"}">${m.text}</div>
+      `).join("");
+      box.scrollTop = box.scrollHeight;
+    }
+
+    async function sendLiveChatMessage(finishAndCorrect = false) {
+      const input = document.getElementById("liveChatInput");
+      const userText = input.value.trim();
+      const apiKey = (localStorage.getItem("es_gemini_api_key") || "").trim();
+
+      if (!finishAndCorrect && !userText) {
+        showToast("请先输入或语音转写你的英文回答");
+        return;
+      }
+
+      if (userText) {
+        CHAT_HISTORY.push({ role: "me", text: userText });
+        input.value = "";
+        renderChatThread();
+      }
+
+      const myTurns = CHAT_HISTORY.filter(m => m.role === "me").map(m => m.text).join("\n");
+      if (!myTurns) {
+        showToast("请至少先用英文说一句话再请求纠错归档");
+        return;
+      }
+
+      if (!apiKey) {
+        showToast("请先在「Progress 成长与设置」填入免费 Gemini API Key 以启用网页直连陪练（已为你先保存刚才的英文记录）");
+        recordLogEntry("Today", ACTIVE_SCENARIO_TITLE, myTurns, "本地记录（配置 Gemini API Key 后可直接在网页获取实时 6.3 纠错）");
+        switchTab("progress");
+        document.getElementById("geminiKeyInput").focus();
+        return;
+      }
+
+      const sendBtn = document.getElementById("sendAiBtn");
+      const finBtn = document.getElementById("finishAiBtn");
+      sendBtn.disabled = true;
+      finBtn.disabled = true;
+
+      const systemInstruction = `You are Jason's personal English coach and conversation partner (HKUST Master's student in Arts & Machine Creativity, experienced in AI video/AIGC and overseas ad growth).
+Current training scenario: ${ACTIVE_SCENARIO_TITLE}. Today's video: "${PRIMARY_VIDEO.title}" (${PRIMARY_VIDEO.channel}).
+Rules:
+- If the user is continuing conversation (finishAndCorrect=false): Reply naturally in English in 1-2 concise sentences like a real friend/interviewer, and ask 1 natural follow-up question. Do NOT interrupt flow with grammar nitpicks unless unclear.
+- If finishAndCorrect=true: Provide feedback in Chinese + English strictly following Section 6.3 order:
+  1. Brief natural English reaction to what Jason said.
+  2. Pick 1-3 most important points affecting naturalness or clarity (don't turn spoken English into stiff academic prose).
+  3. Give 1 natural, spoken version preserving Jason's exact facts & intent (never invent metrics).
+  4. Extract 1 reusable English phrase chunk from the improved version (format: CHUNK: <english> | <chinese meaning>).
+  5. Invite Jason to say it again without looking, and ask 1 fresh follow-up question.`;
+
+      const contents = CHAT_HISTORY.map(m => ({
+        role: m.role === "ai" ? "model" : "user",
+        parts: [{ text: m.text }]
+      }));
+      if (finishAndCorrect) {
+        contents.push({
+          role: "user",
+          parts: [{ text: "请现在结束本轮对话，严格按 6.3 顺序给我总结纠错、自然口语示范，并提炼 1 个值得加入复习库的词块（格式 CHUNK: 英文 | 中文）。" }]
+        });
+      }
+
+      try {
+        let replyText = "";
+        for (const modelName of ["gemini-2.5-flash", "gemini-2.0-flash"]) {
+          const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(apiKey)}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              system_instruction: { parts: [{ text: systemInstruction }] },
+              contents
+            })
+          });
+          if (resp.ok) {
+            const data = await resp.json();
+            replyText = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
+            if (replyText) break;
+          }
+        }
+        if (!replyText) throw new Error("API 调用失败，请检查 Gemini API Key 是否有效");
+
+        CHAT_HISTORY.push({ role: "ai", text: replyText });
+        renderChatThread();
+
+        if (finishAndCorrect) {
+          const chunkMatch = replyText.match(/CHUNK:\s*([^|\n]+)\|\s*([^\n]+)/i);
+          if (chunkMatch) {
+            quickCollectChunk(chunkMatch[1].trim(), chunkMatch[2].trim(), ACTIVE_SCENARIO_TITLE, chunkMatch[1].trim(), true);
+          }
+          recordLogEntry("Today", ACTIVE_SCENARIO_TITLE, myTurns, replyText.slice(0, 360));
+          showToast("✅ 已完成 6.3 纠错并自动归档到成长记录与复习库！");
+        }
+      } catch (err) {
+        showToast("⚠️ " + err.message);
+      } finally {
+        sendBtn.disabled = false;
+        finBtn.disabled = false;
+      }
+    }
+
+    function manualSaveWithoutAI() {
+      const input = document.getElementById("liveChatInput").value.trim();
+      const allMe = CHAT_HISTORY.filter(m => m.role === "me").map(m => m.text).concat(input ? [input] : []).join("\n");
+      if (!allMe) {
+        showToast("请先输入你的真实英文回答再保存");
+        return;
+      }
+      document.getElementById("liveChatInput").value = "";
+      recordLogEntry("Today", ACTIVE_SCENARIO_TITLE, allMe, "已手动归档真实文字输出");
+    }
+
+    function startLiveRoleplay(title, openerText) {
+      ACTIVE_SCENARIO_TITLE = title;
+      CHAT_HISTORY = [{ role: "ai", text: openerText }];
+      switchTab("today");
+      renderToday();
+      const box = document.getElementById("liveChatInput");
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+      box.focus();
+      showToast("已载入实时对练场景：" + title);
+    }
+
+    function renderVideos() {
+      const filter = document.getElementById("videoFilter").value;
+      const favSet = new Set(USER_DATA.favorites || []);
+      let list = CLOUD_FEED.videos?.length ? CLOUD_FEED.videos : DEFAULT_VIDEOS;
+      if (filter === "fav") {
+        list = list.filter(v => favSet.has(v.video_id));
+      } else if (filter !== "all") {
+        list = list.filter(v => (v.category || "").includes(filter) || (v.tags || []).some(t => t.includes(filter)));
+      }
+      document.getElementById("videoListContainer").innerHTML = list.map(v => `
+        <div class="chunk-box">
+          <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <span class="badge">${v.category} · ${v.channel}</span>
+            <span class="muted">${v.verified_at || ""}</span>
+          </div>
+          <div class="en-title" style="margin-top:6px;">${v.title}</div>
+          <div class="muted">${v.difficulty || ""} · ${v.verification_level || ""}</div>
+          <p style="font-size:13px; margin:6px 0;">${v.summary_verified || ""}</p>
+          <div class="row">
+            <a class="btn btn-primary" href="${v.url}" target="_blank" rel="noopener noreferrer">▶ 观看视频</a>
+            <button onclick="swapVideo('${v.video_id}'); switchTab('today');">📌 设为今日主视频</button>
+            <button onclick="toggleFav('${v.video_id}')">${favSet.has(v.video_id) ? "⭐ 已收藏" : "☆ 收藏"}</button>
+          </div>
+        </div>
+      `).join("") || `<p class="muted">该分类暂无视频。</p>`;
+    }
+
+    function toggleFav(vid) {
+      const set = new Set(USER_DATA.favorites || []);
+      if (set.has(vid)) set.delete(vid); else set.add(vid);
+      USER_DATA.favorites = Array.from(set);
+      saveLocalUser();
+      renderVideos();
+    }
+
+    function populateConvSelect() {
+      document.getElementById("convScenarioSelect").innerHTML =
+        CONV_SCENARIOS.map((c, i) => `<option value="${i}">${c.name}</option>`).join("");
+    }
+
+    function renderConvScenario() {
+      const idx = Number(document.getElementById("convScenarioSelect").value || 0);
+      const sc = CONV_SCENARIOS[idx];
+      document.getElementById("convActiveBox").innerHTML = `
+        <div class="muted">对方开场（先不看提示尝试自己开口，并主动反问 1 个问题）：</div>
+        <div class="en-title" style="margin-top:6px;">"${sc.opener}"</div>
+        <div class="row">
+          <button onclick="document.getElementById('ch1').style.display='block'">💡 1. 关键词</button>
+          <button onclick="document.getElementById('ch2').style.display='block'">🧩 2. 句首支架</button>
+          <button onclick="document.getElementById('ch3').style.display='block'">📖 3. 示范句</button>
+        </div>
+        <div id="ch1" class="muted" style="display:none; margin-top:8px;">👉 ${sc.h1}</div>
+        <div id="ch2" class="muted" style="display:none; margin-top:6px;">👉 ${sc.h2}</div>
+        <div id="ch3" class="muted" style="display:none; margin-top:6px;">👉 ${sc.h3}</div>
+        <div class="row">
+          <button class="btn-primary" onclick='startLiveRoleplay(${JSON.stringify(sc.name)}, ${JSON.stringify(sc.opener)})'>💬 载入网页 AI 教练实时对练 3 轮</button>
+        </div>
+      `;
+    }
+
+    function renderCareer() {
+      const qs = [
+        { q: "Tell me about yourself.", fw: "Present (HKUST Arts & Machine Creativity) → Past (AI 视频 / 海外广告经历) → Future (AI 产品增长匹配)", kw: ["HKUST AMC", "AIGC Video", "Overseas Ad Growth", "Commercial Fit"] },
+        { q: "Tell me about a challenging project you worked on.", fw: "STAR 框架（只讲真实行动与真实结果，不虚构数据）", kw: ["Project Context", "My Specific Action", "Honest Result & Reflection"] },
+        { q: "How would you launch an AI video product to overseas creators?", fw: "Target Creator Pain → Positioning Hook → Seeding/Paid Channel → Activation & Retention Metrics", kw: ["Creator Pain", "First-3s Hook", "Seeding", "Retention Metric"] }
+      ];
+      document.getElementById("careerQuestionsBox").innerHTML = qs.map(item => `
+        <div class="chunk-box">
+          <div class="en-title">${item.q}</div>
+          <div class="muted" style="margin-top:4px;">结构：${item.fw}</div>
+          <div class="muted" style="margin-top:4px;">提词卡：${item.kw.map(k => `<span class="badge" style="margin-right:4px;">${k}</span>`).join("")}</div>
+          <div class="row">
+            <button class="btn-primary" onclick='startLiveRoleplay("英文面试模拟: " + ${JSON.stringify(item.q)}, "Hi Jason! Let\u0027s do a realistic mock interview. First question: " + ${JSON.stringify(item.q)})'>💬 用网页 AI 面试官模拟本题 + 临场追问</button>
+          </div>
+        </div>
+      `).join("");
+
+      const stories = USER_DATA.star_stories || [];
+      document.getElementById("starStoriesList").innerHTML = stories.length ? `
+        <h3>已保存的真实 STAR 故事 (${stories.length})</h3>
+        ${stories.map(st => `
+          <div class="chunk-box">
+            <strong>${st.title}</strong> <span class="muted">(${st.date || ""})</span>
+            <div class="muted">关键词：${st.keywords}</div>
+            <div style="font-size:13px; margin-top:4px;"><strong>S/T:</strong> ${st.situation} | <strong>A:</strong> ${st.action} | <strong>R:</strong> ${st.result}</div>
+          </div>
+        `).join("")}
+      ` : "";
+    }
+
+    function saveStarStory() {
+      const title = document.getElementById("starTitle").value.trim();
+      const situation = document.getElementById("starS").value.trim();
+      const action = document.getElementById("starA").value.trim();
+      const result = document.getElementById("starR").value.trim();
+      const keywords = document.getElementById("starKW").value.trim();
+      if (!title || !action) { showToast("请至少填写项目名称与你本人的具体行动"); return; }
+      USER_DATA.star_stories.unshift({ title, situation, action, result, keywords, date: getHKToday().dateStr });
+      document.getElementById("starTitle").value = "";
+      document.getElementById("starS").value = "";
+      document.getElementById("starA").value = "";
+      document.getElementById("starR").value = "";
+      document.getElementById("starKW").value = "";
+      saveLocalUser();
+      renderCareer();
+      showToast("已保存真实 STAR 故事卡");
+    }
+
+    function renderExpressions() {
+      const { dateStr } = getHKToday();
+      const dueAll = (USER_DATA.expressions || []).filter(e => e.next_review && e.next_review <= dateStr);
+      const dueSelected = dueAll.slice(0, 5);
+      const deferred = Math.max(0, dueAll.length - dueSelected.length);
+
+      document.getElementById("dueReviewBox").innerHTML = dueSelected.length ? `
+        <div class="muted">${deferred > 0 ? `今日共 ${dueAll.length} 条到期，按低负担原则精选 5 条，其余 ${deferred} 条自动顺延：` : `今日共 ${dueSelected.length} 条到期，请先不看英文主动说出词块：`}</div>
+        ${dueSelected.map(e => `
+          <div class="chunk-box">
+            <div>提示：<strong>${e.meaning}</strong>（场景：${e.context}）</div>
+            <div id="rev_${e.id}" style="display:none; margin-top:6px;">
+              <div class="en-title">${e.chunk}</div>
+              <div class="muted"><em>${e.example}</em></div>
+            </div>
+            <div class="row">
+              <button onclick="document.getElementById('rev_${e.id}').style.display='block'">👁 显示英文核对</button>
+              <button class="btn-primary" onclick="gradeReview('${e.id}', true)">✅ 能独立用出</button>
+              <button onclick="gradeReview('${e.id}', false)">🔁 明日再练</button>
+            </div>
+          </div>
+        `).join("")}
+      ` : `<div class="muted">今日暂无到期旧词块（新学词块将于次日 D+1 自动进入复习队列）。</div>`;
+
+      const kw = (document.getElementById("exprSearch")?.value || "").toLowerCase();
+      const list = (USER_DATA.expressions || []).filter(e =>
+        !kw || e.chunk.toLowerCase().includes(kw) || e.meaning.toLowerCase().includes(kw) || (e.context || "").toLowerCase().includes(kw)
+      );
+      document.getElementById("exprListBox").innerHTML = list.map(e => `
+        <div class="chunk-box">
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+            <span class="en-title">${e.chunk}</span>
+            <span class="badge">下次复习: ${e.next_review} · ${e.mastery}</span>
+          </div>
+          <div class="muted" style="margin-top:4px;">${e.meaning} · 场景：${e.context}</div>
+          <div style="font-size:13px; margin-top:4px;"><em>${e.example}</em></div>
+        </div>
+      `).join("");
+    }
+
+    function quickCollectChunk(chunk, meaning, context, example, silent = false) {
+      if (USER_DATA.expressions.some(e => e.chunk.toLowerCase() === chunk.toLowerCase())) {
+        if (!silent) showToast("该词块已在你的表达库中");
+        return;
+      }
+      const tomorrow = addDays(getHKToday().dateStr, 1);
+      USER_DATA.expressions.unshift({
+        id: "exp_" + Date.now(),
+        chunk, meaning, context, example,
+        interval_stage: 0,
+        next_review: tomorrow,
+        mastery: "learning"
+      });
+      saveLocalUser();
+      renderExpressions();
+      if (!silent) showToast("已存入表达库，明日 (D+1) 自动提醒复习！");
+    }
+
+    function addNewExpression() {
+      const chunk = document.getElementById("newChunk").value.trim();
+      const meaning = document.getElementById("newMeaning").value.trim();
+      const context = document.getElementById("newContext").value.trim() || "日常/职场通用";
+      const example = document.getElementById("newExample").value.trim() || chunk;
+      if (!chunk || !meaning) { showToast("请填写英文词块和中文简释"); return; }
+      quickCollectChunk(chunk, meaning, context, example);
+      document.getElementById("newChunk").value = "";
+      document.getElementById("newMeaning").value = "";
+      document.getElementById("newContext").value = "";
+      document.getElementById("newExample").value = "";
+    }
+
+    function gradeReview(expId, passed) {
+      const item = USER_DATA.expressions.find(x => x.id === expId);
+      if (!item) return;
+      const stage = Number(item.interval_stage || 0);
+      const nextStage = passed ? Math.min(stage + 1, SRS_DAYS.length - 1) : 0;
+      item.interval_stage = nextStage;
+      item.next_review = addDays(getHKToday().dateStr, SRS_DAYS[nextStage]);
+      item.mastery = nextStage >= 3 ? "mastered" : (passed ? "reviewing" : "learning");
+      saveLocalUser();
+      renderExpressions();
+      showToast(passed ? `已推进到 D+${SRS_DAYS[nextStage]} 复习周期！` : "已安排明日继续复习");
+    }
+
+    function recordLogEntry(module, scenario, userOutput, feedback) {
+      const { dateStr } = getHKToday();
+      USER_DATA.practice_log.unshift({
+        id: "log_" + Date.now(),
+        date: dateStr,
+        module,
+        scenario,
+        minutes: CURRENT_MODE,
+        evidence_type: "text",
+        user_output: userOutput,
+        feedback,
+        scores: { intelligibility: "N/A (文字输入不给虚假发音分)" }
+      });
+      USER_DATA.baseline_done = true;
+      saveLocalUser();
+      renderAll();
+    }
+
+    function logSimplePractice(module, scenario, inputId) {
+      const val = document.getElementById(inputId).value.trim();
+      if (!val) { showToast("请先输入你的真实英文输出内容"); return; }
+      document.getElementById(inputId).value = "";
+      recordLogEntry(module, scenario, val, "已完成脱稿训练自检记录");
+      showToast("✅ 已记录真实练习证据！");
+    }
+
+    function renderProgress() {
+      const logs = USER_DATA.practice_log || [];
+      const totalMin = logs.reduce((a, b) => a + (b.minutes || 0), 0);
+      const curW = USER_DATA.current_week || 1;
+
+      document.getElementById("weeklySummaryBox").innerHTML = `
+        <div class="grid-2">
+          <div class="chunk-box">
+            <div class="muted">累计真实练习</div>
+            <div style="font-size:20px; font-weight:700;">${logs.length ? `${logs.length} 次 / ${totalMin} 分钟` : "未记录"}</div>
+            <div class="muted">词块库规模：${USER_DATA.expressions.length} 个</div>
+          </div>
+          <div class="chunk-box">
+            <div class="muted">12 周课程进度</div>
+            <div style="font-weight:700; margin-top:4px;">${CURRICULUM_12W[curW - 1]}</div>
+            <div class="muted">基线状态：${USER_DATA.baseline_done ? "✅ 已建立" : "⏳ 待完成首课"}</div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("practiceLogList").innerHTML = logs.length ? logs.map(item => `
+        <div class="chunk-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <strong>[${item.date}] ${item.module} · ${item.scenario} (${item.minutes} min)</strong>
+            <button class="btn-danger" style="padding:3px 8px; font-size:12px;" onclick="deleteHistory('${item.id}')">删除</button>
+          </div>
+          <div style="font-size:13px; margin-top:6px;"><strong>我的输出：</strong>${item.user_output}</div>
+          <div class="muted" style="margin-top:4px; white-space:pre-wrap;"><strong>反馈：</strong>${item.feedback}</div>
+        </div>
+      `).join("") : `<div class="chunk-box muted">未记录 —— 系统只记录你实际发生的输出，不补写虚假打卡。</div>`;
+
+      document.getElementById("prefModeSelect").value = String(USER_DATA.default_mode || 15);
+      document.getElementById("interviewBoostCheck").checked = Boolean(USER_DATA.interview_boost);
+    }
+
+    function saveApiKeys() {
+      const k = document.getElementById("geminiKeyInput").value.trim();
+      if (k) localStorage.setItem("es_gemini_api_key", k);
+      const gt = document.getElementById("gistTokenInput").value.trim();
+      const gid = document.getElementById("gistIdInput").value.trim();
+      if (gt) localStorage.setItem("es_gist_token", gt);
+      if (gid) localStorage.setItem("es_gist_id", gid);
+      renderAll();
+      showToast("✅ 密钥已安全保存在当前设备本地浏览器！");
+    }
+
+    function clearApiKeys() {
+      localStorage.removeItem("es_gemini_api_key");
+      localStorage.removeItem("es_gist_token");
+      localStorage.removeItem("es_gist_id");
+      document.getElementById("geminiKeyInput").value = "";
+      document.getElementById("gistTokenInput").value = "";
+      document.getElementById("gistIdInput").value = "";
+      renderAll();
+      showToast("已清除本机保存的密钥");
+    }
+
+    async function pushToCloudGist(silent = false) {
+      const token = document.getElementById("gistTokenInput").value.trim() || localStorage.getItem("es_gist_token");
+      let gistId = document.getElementById("gistIdInput").value.trim() || localStorage.getItem("es_gist_id");
+      if (!token) { if (!silent) showToast("请先填入包含 gist 权限的 GitHub Token"); return; }
+      localStorage.setItem("es_gist_token", token);
+
+      const body = {
+        description: "Jason English Studio 2.0 Private Cloud Sync",
+        public: false,
+        files: {
+          "english_studio_sync.json": { content: JSON.stringify(USER_DATA, null, 2) }
+        }
+      };
+
+      try {
+        const url = gistId ? `https://api.github.com/gists/${gistId}` : "https://api.github.com/gists";
+        const res = await fetch(url, {
+          method: gistId ? "PATCH" : "POST",
+          headers: {
+            "Authorization": `Bearer ${token}`,
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(body)
+        });
+        if (!res.ok) throw new Error("GitHub Gist 同步失败 (" + res.status + ")");
+        const data = await res.json();
+        localStorage.setItem("es_gist_id", data.id);
+        document.getElementById("gistIdInput").value = data.id;
+        if (!silent) showToast("☁️ 已同步到私密云端 Gist ID: " + data.id);
+      } catch (e) {
+        if (!silent) showToast("⚠️ " + e.message);
+      }
+    }
+
+    async function pullFromCloudGist() {
+      const token = document.getElementById("gistTokenInput").value.trim() || localStorage.getItem("es_gist_token");
+      const gistId = document.getElementById("gistIdInput").value.trim() || localStorage.getItem("es_gist_id");
+      if (!token || !gistId) { showToast("请填入 GitHub Token 和你的 Gist ID"); return; }
+      localStorage.setItem("es_gist_token", token);
+      localStorage.setItem("es_gist_id", gistId);
+
+      try {
+        const res = await fetch(`https://api.github.com/gists/${gistId}`, {
+          headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json" }
+        });
+        if (!res.ok) throw new Error("拉取失败 (" + res.status + ")");
+        const data = await res.json();
+        const content = data.files?.["english_studio_sync.json"]?.content;
+        if (!content) throw new Error("该 Gist 中未找到同步数据");
+        USER_DATA = Object.assign(USER_DATA, JSON.parse(content));
+        saveLocalUser(false);
+        renderAll();
+        showToast("📥 已从云端拉取最新学习进度与词块库！");
+      } catch (e) {
+        showToast("⚠️ " + e.message);
+      }
+    }
+
+    function savePrefs() {
+      USER_DATA.default_mode = Number(document.getElementById("prefModeSelect").value || 15);
+      USER_DATA.interview_boost = document.getElementById("interviewBoostCheck").checked;
+      CURRENT_MODE = USER_DATA.default_mode;
+      saveLocalUser();
+      computeTodayCard();
+      renderAll();
+      showToast("偏好设置已更新");
+    }
+
+    function deleteHistory(id) {
+      if (id === "all") USER_DATA.practice_log = [];
+      else USER_DATA.practice_log = USER_DATA.practice_log.filter(x => x.id !== id);
+      saveLocalUser();
+      renderProgress();
+      showToast("已删除对应历史记录");
+    }
+
+    function downloadExport(fmt) {
+      const dateStr = getHKToday().dateStr;
+      let content = "";
+      let mime = "text/plain;charset=utf-8";
+      if (fmt === "json") {
+        content = JSON.stringify(USER_DATA, null, 2);
+        mime = "application/json;charset=utf-8";
+      } else if (fmt === "csv") {
+        const rows = [["date", "module", "scenario", "minutes", "user_output"]];
+        USER_DATA.practice_log.forEach(r => rows.push([r.date, r.module, `"${r.scenario}"`, r.minutes, `"${(r.user_output || "").replace(/"/g, '""')}"`]));
+        content = rows.map(r => r.join(",")).join("\n");
+        mime = "text/csv;charset=utf-8";
+      } else {
+        const list = USER_DATA.practice_log.map(r => `### [${r.date}] ${r.module} · ${r.scenario} (${r.minutes} min)\n- 输出：${r.user_output}\n- 反馈：${r.feedback}\n`).join("\n") || "- 未记录";
+        content = `# Jason English Studio 2.0 导出档案 (${dateStr})\n\n${list}`;
+        mime = "text/markdown;charset=utf-8";
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+      a.download = `english_studio_${dateStr}.${fmt}`;
+      a.click();
+    }
+
+    function toggleBlurKeywords() {
+      const area = document.getElementById("presKeywords");
+      area.classList.toggle("blur-keywords");
+      document.getElementById("blurBtn").textContent = area.classList.contains("blur-keywords") ? "👁 显示关键词" : "🙈 隐去关键词提示（脱稿模式）";
+    }
+
+    function startTimer(sec) {
+      clearInterval(timerInterval);
+      let rem = sec;
+      const disp = document.getElementById("timerDisplay");
+      const tick = () => {
+        disp.textContent = `${String(Math.floor(rem / 60)).padStart(2, "0")}:${String(rem % 60).padStart(2, "0")}`;
+        if (rem <= 0) { clearInterval(timerInterval); showToast("⏰ 计时结束！请用一句话收尾结论。"); }
+        rem--;
+      };
+      tick();
+      timerInterval = setInterval(tick, 1000);
+    }
+
+    function startSpeechDictation(targetInputId) {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) {
+        showToast("当前浏览器不支持直接语音听写，可使用手机输入法键盘自带麦克风输入英文");
+        return;
+      }
+      const rec = new SR();
+      rec.lang = "en-US";
+      rec.interimResults = false;
+      const btn = document.getElementById("dictateBtn");
+      btn.textContent = "🔴 正在听写英文...";
+      rec.onresult = e => {
+        const txt = e.results[0][0].transcript;
+        const box = document.getElementById(targetInputId);
+        box.value = (box.value ? box.value + " " : "") + txt;
+      };
+      rec.onerror = () => showToast("未检测到语音或未授予麦克风权限");
+      rec.onend = () => { btn.textContent = "🎤 语音转文字输入"; };
+      rec.start();
+    }
+
+    async function toggleRecording(prefix) {
+      const btn = document.getElementById(prefix + "RecBtn");
+      const player = document.getElementById(prefix + "AudioPlayer");
+      if (mediaRecorder && mediaRecorder.state === "recording") {
+        mediaRecorder.stop();
+        btn.textContent = "🎙 重新本地录音";
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = e => { if (e.data.size > 0) audioChunks.push(e.data); };
+        mediaRecorder.onstop = () => {
+          player.src = URL.createObjectURL(new Blob(audioChunks, { type: "audio/webm" }));
+          player.style.display = "inline-block";
+          stream.getTracks().forEach(t => t.stop());
+          showToast("录音完成（仅存本机浏览器内存供自听对比）");
+        };
+        mediaRecorder.start();
+        btn.textContent = "⏹ 停止录音";
+      } catch (_) {
+        showToast("未授予麦克风权限");
+      }
+    }
+
+    loadLocalUser();
+    populateConvSelect();
+    refreshCloudFeed(false);
+  </script>
+</body>
+</html>

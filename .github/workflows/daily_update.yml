@@ -1,0 +1,65 @@
+name: Daily 08:00 HKT English Studio Update & Deploy
+
+on:
+  schedule:
+    # UTC 00:00 = Asia/Hong_Kong 08:00 (每日早晨自动拉取官方 YouTube 源并更新今日训练卡)
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-feed"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch verified YouTube RSS feeds and build today's card (Asia/Hong_Kong)
+        run: python3 scripts/fetch_daily_feed.py
+
+      - name: Commit updated feed.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet public_data/feed.json; then
+            git add public_data/feed.json
+            git commit -m "chore(daily): auto-update verified YouTube feed ($(TZ=Asia/Hong_Kong date +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Prepare clean static bundle for GitHub Pages
+        run: |
+          mkdir -p _site/public_data
+          cp index.html manifest.json _site/
+          cp public_data/feed.json _site/public_data/feed.json
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

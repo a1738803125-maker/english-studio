@@ -1,0 +1,357 @@
+{
+  "generated_at_hk": "2026-12-12T15:46:40.508188+08:00",
+  "date_hk": "2026-12-12",
+  "weekday": "Saturday",
+  "theme": "电影/旅行/社交",
+  "auto_fetched_count": 7,
+  "total_pool_count": 15,
+  "recent_primary_ids": [
+    "R1vskiVDwl4",
+    "1guHBRh3em8"
+  ],
+  "today_card": {
+    "date": "2026-12-12",
+    "weekday": "Saturday",
+    "theme": "电影/旅行/社交",
+    "primary_video": {
+      "video_id": "1guHBRh3em8",
+      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "score": 9
+    },
+    "optional_videos": [
+      {
+        "video_id": "UxDjtBKDyOM",
+        "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
+        "channel": "BFI",
+        "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
+        "category": "电影/旅行/社交",
+        "tags": [
+          "电影/旅行/社交",
+          "兴趣/文化",
+          "导演与电影访谈"
+        ],
+        "difficulty": "中高 · 真实电影创作者访谈",
+        "published_at": "2026-12-09",
+        "verified_at": "2026-12-12",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
+        "score": 9
+      },
+      {
+        "video_id": "R1vskiVDwl4",
+        "title": "10 ways to have a better conversation",
+        "channel": "TED (Celeste Headlee)",
+        "url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+        "category": "生活聊天",
+        "tags": [
+          "生活聊天",
+          "电影/旅行/社交",
+          "倾听与追问"
+        ],
+        "difficulty": "中级 · 语速清晰",
+        "verified_at": "2026-12-12",
+        "verification_level": "页面信息已核实，音频未核验",
+        "summary_verified": "电台主持人 Celeste Headlee 分享高质量日常交谈的 10 条核心原则（专注倾听、开放式提问、顺应话题流动）。",
+        "score": 10
+      }
+    ],
+    "daily_expressions": [
+      {
+        "chunk": "One thing that really stood out to me was...",
+        "meaning": "让我印象特别深刻的一点是……",
+        "context": "聊电影、艺术展、TED 视频观后感",
+        "example": "One thing that really stood out to me was how the director used sound design to build tension."
+      },
+      {
+        "chunk": "That reminds me of...",
+        "meaning": "这让我想起了……",
+        "context": "自然连接对方观点与自身经历",
+        "example": "That reminds me of a short film screening I went to last month."
+      },
+      {
+        "chunk": "How did you find it?",
+        "meaning": "你觉得它怎么样？（自然询问体验）",
+        "context": "聊电影、餐厅、课程或旅行体验",
+        "example": "I heard you took that creative coding elective—how did you find it?"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "video_id": "8y-pS_nxf6U",
+      "title": "🎉 Let's talk about parties!",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=8y-pS_nxf6U",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "🎉 What's your favourite kind of party? And what makes a great celebration? 🥳🎂🎈",
+      "score": 9
+    },
+    {
+      "video_id": "AeaSvauKFAQ",
+      "title": "Climate change might affect your coffee! ⏲️ 6 Minute English",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=AeaSvauKFAQ",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4l2r2qR",
+      "score": 9
+    },
+    {
+      "video_id": "GFKmhLY66Kc",
+      "title": "Social media ban for under 16s in the UK | Learning English from the News",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=GFKmhLY66Kc",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-09",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Phil and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4AfNznQ and for m...",
+      "score": 9
+    },
+    {
+      "video_id": "1guHBRh3em8",
+      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "score": 9
+    },
+    {
+      "video_id": "4NjJYBM3x-o",
+      "title": "Good Morning, Britain: TV-am Revisited: Anne Diamond, Nick Owen, Lorraine Kelly and Lisa Aziz | BFI",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=4NjJYBM3x-o",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
+      "score": 9
+    },
+    {
+      "video_id": "UxDjtBKDyOM",
+      "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-09",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
+      "score": 9
+    },
+    {
+      "video_id": "Rwqa3EI-XRw",
+      "title": "Mark Kermode reviews Opera (1987) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=Rwqa3EI-XRw",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-04",
+      "verified_at": "2026-12-12",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "'A typically twisted offering... one of Argento’s most provocative, if also underappreciated works.'",
+      "score": 9
+    },
+    {
+      "video_id": "R1vskiVDwl4",
+      "title": "10 ways to have a better conversation",
+      "channel": "TED (Celeste Headlee)",
+      "url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "电影/旅行/社交",
+        "倾听与追问"
+      ],
+      "difficulty": "中级 · 语速清晰",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "电台主持人 Celeste Headlee 分享高质量日常交谈的 10 条核心原则（专注倾听、开放式提问、顺应话题流动）。",
+      "score": 10
+    },
+    {
+      "video_id": "-Qho8oJGdIA",
+      "title": "WARNING! Tell Me About Yourself Interview: Bad Answers to AVOID",
+      "channel": "Indeed",
+      "url": "https://www.youtube.com/watch?v=-Qho8oJGdIA",
+      "category": "英文面试",
+      "tags": [
+        "英文面试",
+        "自我介绍",
+        "求职准备"
+      ],
+      "difficulty": "中级 · 面试高频首题",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "Indeed 职业指导拆解面试首题 Tell me about yourself 的常见误区与 Present-Past-Future 回答框架。",
+      "score": 9
+    },
+    {
+      "video_id": "_AcDlfD2NjQ",
+      "title": "Denis Villeneuve interviewed by Brett Goldstein | BFI London Film Festival Screen Talk",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=_AcDlfD2NjQ",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演访谈"
+      ],
+      "difficulty": "中高 · 国际口音自然访谈",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "导演 Denis Villeneuve 回顾《沙丘》《降临》的视觉叙事、声音设计与创作思考。",
+      "score": 9
+    },
+    {
+      "video_id": "z1iF1c8w5Lg",
+      "title": "How To Talk To Users",
+      "channel": "Y Combinator (Gustaf Alströmer)",
+      "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 产品与增长用户访谈",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "YC 合伙人讲解如何向真实用户提开放式问题并验证产品痛点。",
+      "score": 9
+    },
+    {
+      "video_id": "eIho2S0ZahI",
+      "title": "How to speak so that people want to listen",
+      "channel": "TED (Julian Treasure)",
+      "url": "https://www.youtube.com/watch?v=eIho2S0ZahI",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 演讲节奏与停顿",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "Julian Treasure 讲解提升口语感染力的 HAIL 原则及重音、语速、停顿控制方法。",
+      "score": 10
+    },
+    {
+      "video_id": "xGhbhWUqL-w",
+      "title": "The art of conversation - 6 Minute English",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=xGhbhWUqL-w",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "通勤听力"
+      ],
+      "difficulty": "初中级 · 英式双人对谈",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "BBC 6 Minute English 探讨数字时代如何保持面对面自然交谈与积极倾听。",
+      "score": 10
+    },
+    {
+      "video_id": "7m1aPYefrYM",
+      "title": "European Travel Skills: Packing",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=7m1aPYefrYM",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天"
+      ],
+      "difficulty": "中级 · 旅行实用建议",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "Rick Steves 分享欧洲旅行轻装出行技巧与随身物品取舍经验。",
+      "score": 9
+    },
+    {
+      "video_id": "arj7oStGLkU",
+      "title": "Inside the Mind of a Master Procrastinator",
+      "channel": "TED (Tim Urban)",
+      "url": "https://www.youtube.com/watch?v=arj7oStGLkU",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "观点与脱稿",
+        "讲故事"
+      ],
+      "difficulty": "中级 · 幽默口语叙事",
+      "verified_at": "2026-12-12",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "Tim Urban 用轻松幽默的日常口语拆解拖延心理机制。",
+      "score": 10
+    }
+  ]
+}
