@@ -1,91 +1,155 @@
 {
-  "generated_at_hk": "2026-12-12T15:46:40.508188+08:00",
-  "date_hk": "2026-12-12",
-  "weekday": "Saturday",
-  "theme": "电影/旅行/社交",
+  "generated_at_hk": "2026-12-14T14:20:03.476245+08:00",
+  "date_hk": "2026-12-14",
+  "weekday": "Monday",
+  "theme": "生活聊天",
+  "epoch_date": "2026-12-14",
   "auto_fetched_count": 7,
   "total_pool_count": 15,
+  "interview_bank_count": 36,
   "recent_primary_ids": [
     "R1vskiVDwl4",
-    "1guHBRh3em8"
+    "1guHBRh3em8",
+    "7m1aPYefrYM"
   ],
   "today_card": {
-    "date": "2026-12-12",
-    "weekday": "Saturday",
-    "theme": "电影/旅行/社交",
+    "date": "2026-12-14",
+    "weekday": "Monday",
+    "theme": "生活聊天",
+    "daily_interview": {
+      "id": "iq_01",
+      "day_num": 1,
+      "category": "自我介绍与个人定位",
+      "experience_tag": "综合全景 · HKUST + 蓝标 + 获奖短片",
+      "question_en": "Tell me about yourself and how your background fits this role.",
+      "question_cn": "请做个自我介绍，并说说你的背景为什么适合这个岗位？",
+      "framework": "现在（港科大 AIGC 硕士）→ 过往硬核证据（6段实习+蓝标1800组素材提效提转化+全球Top60短片）→ 未来匹配（三语+香港IANG+创意与增长闭环）",
+      "cue_keywords": [
+        "HKUST MA in AMC",
+        "BlueFocus 1,800+ ads & +22% CTR",
+        "Global Top 60 AI films",
+        "Trilingual + Growth fit"
+      ],
+      "answer_en": "Hi, I'm Jason. I'm currently completing my Master's in Arts and Machine Creativity at HKUST, after earning my bachelor's degree in Cultural Industry Management at Jinan University in the top ten percent of my class. Over the past two years, I've completed six internships across AI advertising, content operations, and brand growth. Most recently at BlueFocus, I produced over 1,800 AI ad creatives for overseas e-commerce brands, built a team SOP that cut turnaround time in half, and ran A/B tests that lifted click-through rates by 22 percent and campaign ROI by 18 percent. Outside of ads, I also direct award-winning AI brand films that placed in the Global Top 60. Being native in Cantonese and Mandarin and fluent in working English, I love turning creative ideas into measurable business growth, which is why I'm really excited about this role.",
+      "answer_cn": "你好，我是 Jason。我目前在香港科技大学攻读“艺术与机器创造力”硕士，本科毕业于暨南大学文化产业管理专业，成绩位列专业前 10%。过去两年里，我完成了六段涵盖 AI 广告、内容运营与品牌增长的实习。最近一段在蓝色光标，我为出海电商品牌产出了 1800 多组 AI 广告素材，搭建了把交付周期缩短一半的标准化 SOP，并通过 A/B 测试推动点击率提升 22%、整体投放 ROI 提升 18%。在广告之外，我也执导过入围全球 Top 60 的商业 AI 剧情短片。我的粤语和普通话都是母语水平，也能熟练用英语工作；我非常享受把创意转化为可衡量的业务增长，这也是我对这个岗位充满热情的原因。",
+      "followup_en": "Among your six internships, which one taught you the most about connecting creative work with real business results?",
+      "vocab": [
+        {
+          "term": "turnaround time",
+          "pos": "n. 高频词组",
+          "meaning": "交付周期；周转耗时",
+          "note": "面试聊提效必用，比 time needed 更专业地道",
+          "example_en": "Our new AI workflow cut the turnaround time from two days to one afternoon.",
+          "example_cn": "我们的新 AI 工作流把交付周期从两天缩短到了一个下午。"
+        },
+        {
+          "term": "cut ... in half",
+          "pos": "phr. 动词短语",
+          "meaning": "把……缩短/减少一半",
+          "note": "口语里比 reduce by 50 percent 更有画面感",
+          "example_en": "Standardizing our prompt templates helped us cut production time in half.",
+          "example_cn": "把提示词模板标准化，帮我们将制作时间缩短了一半。"
+        },
+        {
+          "term": "click-through rate (CTR)",
+          "pos": "n. 营销核心词",
+          "meaning": "点击率",
+          "note": "首次提到可说全称，后面直接说 CTR 即可",
+          "example_en": "Testing a stronger three-second hook lifted our click-through rate by 22 percent.",
+          "example_cn": "测试更有吸引力的前三秒开头，让我们的点击率提升了 22%。"
+        },
+        {
+          "term": "measurable",
+          "pos": "adj. 形容词",
+          "meaning": "可衡量的；看得见数据的",
+          "note": "用来强调你不是自嗨型创意，而是看重数据结果",
+          "example_en": "I enjoy creative work most when it leads to measurable growth.",
+          "example_cn": "当创意工作能带来可衡量的增长时，我最有成就感。"
+        },
+        {
+          "term": "across",
+          "pos": "prep. 介词",
+          "meaning": "横跨；涵盖（多个领域或平台）",
+          "note": "串联多段实习或多平台经验时非常顺口",
+          "example_en": "I've worked on content projects across Douyin, Xiaohongshu, and overseas ad platforms.",
+          "example_cn": "我做过涵盖抖音、小红书以及海外广告平台的内容项目。"
+        }
+      ]
+    },
+    "interview_index": 0,
     "primary_video": {
-      "video_id": "1guHBRh3em8",
-      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
+      "video_id": "7m1aPYefrYM",
+      "title": "European Travel Skills: Packing",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=7m1aPYefrYM",
       "category": "电影/旅行/社交",
       "tags": [
         "电影/旅行/社交",
-        "兴趣/文化",
-        "导演与电影访谈"
+        "生活聊天"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-11",
+      "difficulty": "中级 · 旅行实用建议",
       "verified_at": "2026-12-12",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "verification_level": "页面信息已核实，音频未核验",
+      "summary_verified": "Rick Steves 分享欧洲旅行轻装出行技巧与随身物品取舍经验。",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "UxDjtBKDyOM",
-        "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
-        "channel": "BFI",
-        "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
-        "category": "电影/旅行/社交",
+        "video_id": "z1iF1c8w5Lg",
+        "title": "How To Talk To Users",
+        "channel": "Y Combinator (Gustaf Alströmer)",
+        "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+        "category": "职场及校园",
         "tags": [
-          "电影/旅行/社交",
-          "兴趣/文化",
-          "导演与电影访谈"
+          "职场及校园",
+          "英文面试",
+          "AI产品与商业"
         ],
-        "difficulty": "中高 · 真实电影创作者访谈",
-        "published_at": "2026-12-09",
+        "difficulty": "中高 · 产品与增长用户访谈",
         "verified_at": "2026-12-12",
-        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
+        "verification_level": "页面信息已核实，音频未核验",
+        "summary_verified": "YC 合伙人讲解如何向真实用户提开放式问题并验证产品痛点。",
         "score": 9
       },
       {
-        "video_id": "R1vskiVDwl4",
-        "title": "10 ways to have a better conversation",
-        "channel": "TED (Celeste Headlee)",
-        "url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+        "video_id": "xGhbhWUqL-w",
+        "title": "The art of conversation - 6 Minute English",
+        "channel": "BBC Learning English",
+        "url": "https://www.youtube.com/watch?v=xGhbhWUqL-w",
         "category": "生活聊天",
         "tags": [
           "生活聊天",
-          "电影/旅行/社交",
-          "倾听与追问"
+          "轻复习或休息",
+          "通勤听力"
         ],
-        "difficulty": "中级 · 语速清晰",
+        "difficulty": "初中级 · 英式双人对谈",
         "verified_at": "2026-12-12",
         "verification_level": "页面信息已核实，音频未核验",
-        "summary_verified": "电台主持人 Celeste Headlee 分享高质量日常交谈的 10 条核心原则（专注倾听、开放式提问、顺应话题流动）。",
+        "summary_verified": "BBC 6 Minute English 探讨数字时代如何保持面对面自然交谈与积极倾听。",
         "score": 10
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "One thing that really stood out to me was...",
-        "meaning": "让我印象特别深刻的一点是……",
-        "context": "聊电影、艺术展、TED 视频观后感",
-        "example": "One thing that really stood out to me was how the director used sound design to build tension."
+        "chunk": "The key takeaway here is...",
+        "meaning": "这里最核心的结论是……",
+        "context": "脱稿汇报收尾、向主管一句话汇报复盘结论",
+        "example": "The key takeaway here is that real-life scenes outperformed white-background photos by 22 percent.",
+        "example_cn": "这里最核心的结论是：真实生活场景素材的表现比白底图高出了 22%。"
       },
       {
-        "chunk": "That reminds me of...",
-        "meaning": "这让我想起了……",
-        "context": "自然连接对方观点与自身经历",
-        "example": "That reminds me of a short film screening I went to last month."
+        "chunk": "Let me break this down into two parts.",
+        "meaning": "让我把这个问题拆成两部分来回答。",
+        "context": "面试遇到大问题或临场 Q&A 时稳住阵脚、展现逻辑",
+        "example": "That's a great question—let me break this down into creative production and data feedback.",
+        "example_cn": "这个问题很好——让我把它拆成“创意制作”和“数据反哺”两部分来回答。"
       },
       {
-        "chunk": "How did you find it?",
-        "meaning": "你觉得它怎么样？（自然询问体验）",
-        "context": "聊电影、餐厅、课程或旅行体验",
-        "example": "I heard you took that creative coding elective—how did you find it?"
+        "chunk": "I see what you mean, though from another angle...",
+        "meaning": "我明白你的意思，不过换个角度来看……",
+        "context": "团队头脑风暴或群面时礼貌补充新视角",
+        "example": "I see what you mean, though from a buyer's angle, clear comfort callouts might convert better.",
+        "example_cn": "我明白你的意思，不过站在买家的角度看，清晰的舒适度卖点标注可能转化更好。"
       }
     ]
   },
@@ -104,7 +168,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-10",
-      "verified_at": "2026-12-12",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🎉 What's your favourite kind of party? And what makes a great celebration? 🥳🎂🎈",
       "score": 9
@@ -123,7 +187,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-10",
-      "verified_at": "2026-12-12",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4l2r2qR",
       "score": 9
@@ -142,81 +206,81 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-09",
-      "verified_at": "2026-12-12",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Phil and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4AfNznQ and for m...",
       "score": 9
     },
     {
-      "video_id": "1guHBRh3em8",
-      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
-      "category": "电影/旅行/社交",
+      "video_id": "hrISPUpa3sc",
+      "title": "How to walk correctly - Allegra Pearl",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+      "category": "兴趣/文化",
       "tags": [
-        "电影/旅行/社交",
         "兴趣/文化",
-        "导演与电影访谈"
+        "轻复习或休息",
+        "故事与科普"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-11",
-      "verified_at": "2026-12-12",
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "summary_verified": "Learn more at https://brilliant.org/TedEd",
       "score": 9
     },
     {
-      "video_id": "4NjJYBM3x-o",
-      "title": "Good Morning, Britain: TV-am Revisited: Anne Diamond, Nick Owen, Lorraine Kelly and Lisa Aziz | BFI",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=4NjJYBM3x-o",
-      "category": "电影/旅行/社交",
+      "video_id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
+      "category": "兴趣/文化",
       "tags": [
-        "电影/旅行/社交",
         "兴趣/文化",
-        "导演与电影访谈"
+        "轻复习或休息",
+        "故事与科普"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-11",
-      "verified_at": "2026-12-12",
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-03",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
+      "summary_verified": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.",
       "score": 9
     },
     {
-      "video_id": "UxDjtBKDyOM",
-      "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
-      "category": "电影/旅行/社交",
+      "video_id": "o5S5YWSfoK4",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=o5S5YWSfoK4",
+      "category": "兴趣/文化",
       "tags": [
-        "电影/旅行/社交",
         "兴趣/文化",
-        "导演与电影访谈"
+        "轻复习或休息",
+        "故事与科普"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-09",
-      "verified_at": "2026-12-12",
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-01",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
+      "summary_verified": "Explore how personality disorders develop, and dig into the diagnosis and treatment of these common mental health conditions.",
       "score": 9
     },
     {
-      "video_id": "Rwqa3EI-XRw",
-      "title": "Mark Kermode reviews Opera (1987) | BFI Player",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=Rwqa3EI-XRw",
-      "category": "电影/旅行/社交",
+      "video_id": "1IVlILdETAw",
+      "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=1IVlILdETAw",
+      "category": "兴趣/文化",
       "tags": [
-        "电影/旅行/社交",
         "兴趣/文化",
-        "导演与电影访谈"
+        "轻复习或休息",
+        "故事与科普"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
-      "published_at": "2026-12-04",
-      "verified_at": "2026-12-12",
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-11-24",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "'A typically twisted offering... one of Argento’s most provocative, if also underappreciated works.'",
+      "summary_verified": "Explore how mold spores form and grow, the difference between harmful and helpful molds, and which are dangerous to eat.",
       "score": 9
     },
     {

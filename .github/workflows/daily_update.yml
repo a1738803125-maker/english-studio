@@ -40,9 +40,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet public_data/feed.json; then
-            git add public_data/feed.json
-            git commit -m "chore(daily): auto-update verified YouTube feed ($(TZ=Asia/Hong_Kong date +%Y-%m-%d))"
+          if ! git diff --quiet public_data/; then
+            git add public_data/
+            git commit -m "chore(daily): auto-update daily interview, vocab & YouTube feed ($(TZ=Asia/Hong_Kong date +%Y-%m-%d))"
             git push
           fi
 
@@ -50,7 +50,7 @@ jobs:
         run: |
           mkdir -p _site/public_data
           cp index.html manifest.json _site/
-          cp public_data/feed.json _site/public_data/feed.json
+          cp public_data/*.json _site/public_data/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

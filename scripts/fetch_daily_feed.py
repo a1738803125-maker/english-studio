@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-English Studio 2.0 — 云端每日自动策展引擎 (GitHub Actions 每日 08:00 HKT 自动运行)
-零第三方依赖、零大模型幻觉：直接拉取经过核验的 YouTube 官方频道 Atom/RSS 源，
-结合香港时区周主题轮换，自动生成当日必看 + 选看视频与训练卡，写入 public_data/feed.json。
+English Studio 2.5 — 云端每日自动策展引擎 (GitHub Actions 每日 08:00 HKT 自动运行)
+1. 拉取经过核验的 YouTube 官方频道 Atom/RSS 源，生成当日必看 + 选看视频；
+2. 结合 Jason 真实简历与作品集定制的 36 天英文面试回答库（含 180 张中英双语例句高频词汇卡），
+   按香港时区自然日每日自动推进更新，写入 public_data/feed.json 与 public_data/interview_bank.json。
 """
 
 import datetime
@@ -13,9 +14,15 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from interview_bank import DAILY_EXPRESSIONS_POOL, INTERVIEW_BANK
+
 HK_TZ = ZoneInfo("Asia/Hong_Kong")
 ROOT_DIR = Path(__file__).resolve().parent.parent
 FEED_PATH = ROOT_DIR / "public_data" / "feed.json"
+BANK_PATH = ROOT_DIR / "public_data" / "interview_bank.json"
+
+# 以 2026-12-14 作为第 1 题起点，之后每天香港时间自动顺延下一题（36 天完整轮换并无限循环）
+EPOCH_DATE = datetime.date(2026, 12, 14)
 
 ATOM_NS = {
     "atom": "http://www.w3.org/2005/Atom",
@@ -23,7 +30,6 @@ ATOM_NS = {
     "media": "http://search.yahoo.com/mrss/",
 }
 
-# 已联网核验的官方 YouTube 频道 RSS 源池（5.1 标准）
 OFFICIAL_FEEDS = [
     {
         "name": "BBC Learning English",
@@ -83,7 +89,6 @@ OFFICIAL_FEEDS = [
     },
 ]
 
-# 常青保底已核实视频池（当网络波动或某主题需经典高分材料时兜底）
 EVERGREEN_VIDEOS = [
     {
         "video_id": "R1vskiVDwl4",
@@ -201,34 +206,6 @@ WEEKDAY_THEME = {
     "Sunday": "轻复习或休息",
 }
 
-DAILY_EXPRESSIONS_POOL = [
-    [
-        {"chunk": "What have you been up to lately?", "meaning": "你最近在忙些什么？", "context": "校园偶遇、自然破冰", "example": "I've mostly been working on an AI video project. What have you been up to lately?"},
-        {"chunk": "What got you into that?", "meaning": "是什么让你开始对这个感兴趣的？", "context": "追问对方项目/电影/兴趣起点", "example": "That sounds fascinating—what got you into that in the first place?"},
-        {"chunk": "Sorry, I didn't quite catch the last part—could you say that again?", "meaning": "抱歉最后半句没听清，能再说一遍吗？", "context": "跨文化聊天或课堂澄清", "example": "Sorry, I didn't quite catch the last part—could you say that again?"},
-    ],
-    [
-        {"chunk": "What I found most challenging was...", "meaning": "我觉得最有挑战性的部分是……", "context": "英文面试 STAR 故事、项目复盘", "example": "What I found most challenging was keeping viewer retention high in the first three seconds."},
-        {"chunk": "That taught me how to...", "meaning": "那段经历教会了我如何……", "context": "面试结尾升华反思", "example": "That taught me how to balance creative experimentation with clear commercial metrics."},
-        {"chunk": "Just to make sure I'm answering your question...", "meaning": "为了确保我回答在点子上……", "context": "面试确认题意、争取思考缓冲", "example": "Just to make sure I'm answering your question, would you like me to focus on the creative workflow or the growth metrics?"},
-    ],
-    [
-        {"chunk": "One thing that really stood out to me was...", "meaning": "让我印象特别深刻的一点是……", "context": "聊电影、艺术展、TED 视频观后感", "example": "One thing that really stood out to me was how the director used sound design to build tension."},
-        {"chunk": "That reminds me of...", "meaning": "这让我想起了……", "context": "自然连接对方观点与自身经历", "example": "That reminds me of a short film screening I went to last month."},
-        {"chunk": "How did you find it?", "meaning": "你觉得它怎么样？（自然询问体验）", "context": "聊电影、餐厅、课程或旅行体验", "example": "I heard you took that creative coding elective—how did you find it?"},
-    ],
-    [
-        {"chunk": "Here's what I'd suggest...", "meaning": "我的建议是……", "context": "实习周会、小组协作礼貌提方案", "example": "Here's what I'd suggest: let's test two short creative hooks before scaling the budget."},
-        {"chunk": "My main concern is...", "meaning": "我主要担心的一点是……", "context": "讨论排期、提出建设性异议", "example": "My main concern is whether the rendering turnaround fits our Friday launch."},
-        {"chunk": "Just to clarify, do we need...?", "meaning": "确认一下，我们需要……吗？", "context": "职场与校园对齐截止时间与交付标准", "example": "Just to clarify, do we need the final cut by Thursday, or is a rough cut fine?"},
-    ],
-    [
-        {"chunk": "The core takeaway here is...", "meaning": "这里最核心的结论是……", "context": "脱稿 Presentation 收束观点", "example": "The core takeaway here is that AI tools speed up iteration, not human taste."},
-        {"chunk": "Let me break this down into two parts.", "meaning": "让我把这个问题拆成两部分来说。", "context": "临场 Q&A 与结构化观点表达", "example": " That's a great question—let me break this down into two parts."},
-        {"chunk": "I see what you mean, though from another angle...", "meaning": "我明白你的意思，不过从另一个角度看……", "context": "课堂研讨礼貌补充不同观点", "example": "I see what you mean, though from a user growth angle, onboarding speed matters even more."},
-    ],
-]
-
 
 def fetch_rss_entries(feed_cfg: dict, today_str: str) -> list:
     req = urllib.request.Request(
@@ -265,7 +242,6 @@ def fetch_rss_entries(feed_cfg: dict, today_str: str) -> list:
                 continue
             vid = vid_el.text.strip()
             title = (title_el.text or "").strip()
-            # 过滤明显过短或标题含 #shorts 的碎片视频（5.2 规范：避免大量快切碎片）
             if "#shorts" in title.lower() or "#short" in title.lower():
                 continue
 
@@ -295,7 +271,8 @@ def fetch_rss_entries(feed_cfg: dict, today_str: str) -> list:
 
 def build_daily_feed() -> dict:
     now = datetime.datetime.now(HK_TZ)
-    today_str = now.strftime("%Y-%m-%d")
+    today_date = now.date()
+    today_str = today_date.strftime("%Y-%m-%d")
     weekday = now.strftime("%A")
     theme = WEEKDAY_THEME.get(weekday, "生活聊天")
 
@@ -312,14 +289,12 @@ def build_daily_feed() -> dict:
         fetched.extend(fetch_rss_entries(cfg, today_str))
         time.sleep(0.4)
 
-    # 合并去重：优先新鲜抓取，同时保留高分常青视频库
     by_id = {}
     for v in fetched + EVERGREEN_VIDEOS:
         if v["video_id"] not in by_id:
             by_id[v["video_id"]] = v
     all_videos = list(by_id.values())
 
-    # 选出匹配今日主题且未在近 7 天当过主视频的条目
     recent_set = set(prev_history[-7:])
     theme_matches = [
         v for v in all_videos
@@ -329,8 +304,7 @@ def build_daily_feed() -> dict:
     if not theme_matches:
         theme_matches = [v for v in all_videos if v["video_id"] not in recent_set] or all_videos
 
-    # 使用日期确定性偏移确保同一自然日可稳定选择，不同日轮换
-    day_ordinal = now.toordinal()
+    day_ordinal = today_date.toordinal()
     primary = theme_matches[day_ordinal % len(theme_matches)]
     others = [v for v in all_videos if v["video_id"] != primary["video_id"]]
     optionals = [
@@ -341,18 +315,43 @@ def build_daily_feed() -> dict:
     new_history = [vid for vid in prev_history if vid != primary["video_id"]][-13:] + [primary["video_id"]]
     expr_group = DAILY_EXPRESSIONS_POOL[day_ordinal % len(DAILY_EXPRESSIONS_POOL)]
 
+    # 按香港自然日自动推进今日专属英文面试段落 + 5 张配套双语词汇卡
+    days_since_epoch = max(0, (today_date - EPOCH_DATE).days)
+    interview_idx = days_since_epoch % len(INTERVIEW_BANK)
+    daily_interview = INTERVIEW_BANK[interview_idx]
+
+    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    BANK_PATH.write_text(
+        json.dumps(
+            {
+                "epoch_date": EPOCH_DATE.isoformat(),
+                "total_questions": len(INTERVIEW_BANK),
+                "total_vocab": sum(len(x["vocab"]) for x in INTERVIEW_BANK),
+                "items": INTERVIEW_BANK,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
     payload = {
         "generated_at_hk": now.isoformat(),
         "date_hk": today_str,
         "weekday": weekday,
         "theme": theme,
+        "epoch_date": EPOCH_DATE.isoformat(),
         "auto_fetched_count": len(fetched),
         "total_pool_count": len(all_videos),
+        "interview_bank_count": len(INTERVIEW_BANK),
         "recent_primary_ids": new_history,
         "today_card": {
             "date": today_str,
             "weekday": weekday,
             "theme": theme,
+            "daily_interview": daily_interview,
+            "interview_index": interview_idx,
             "primary_video": primary,
             "optional_videos": optionals,
             "daily_expressions": expr_group,
@@ -360,9 +359,12 @@ def build_daily_feed() -> dict:
         "videos": all_videos[:36],
     }
 
-    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     FEED_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[OK] Generated {FEED_PATH} for {today_str} ({theme}): fetched={len(fetched)}, pool={len(all_videos)}, primary={primary['video_id']}")
+    print(
+        f"[OK] Generated {FEED_PATH} & {BANK_PATH} for {today_str} ({theme}): "
+        f"interview=#{daily_interview['day_num']} ({daily_interview['id']}), "
+        f"fetched={len(fetched)}, pool={len(all_videos)}, primary={primary['video_id']}"
+    )
     return payload
 
 
