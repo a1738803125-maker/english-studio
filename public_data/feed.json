@@ -1,8 +1,8 @@
 {
-  "generated_at_hk": "2026-12-13T09:16:43.334185+08:00",
-  "date_hk": "2026-12-13",
-  "weekday": "Sunday",
-  "theme": "轻复习或休息",
+  "generated_at_hk": "2026-12-14T09:06:55.058452+08:00",
+  "date_hk": "2026-12-14",
+  "weekday": "Monday",
+  "theme": "生活聊天",
   "auto_fetched_count": 31,
   "total_pool_count": 39,
   "recent_primary_ids": [
@@ -10,55 +10,37 @@
     "1guHBRh3em8",
     "4NjJYBM3x-o",
     "DjmpxWnpkCU",
-    "hrISPUpa3sc"
+    "hrISPUpa3sc",
+    "FclpWaOhfRE"
   ],
   "today_card": {
-    "date": "2026-12-13",
-    "weekday": "Sunday",
-    "theme": "轻复习或休息",
+    "date": "2026-12-14",
+    "weekday": "Monday",
+    "theme": "生活聊天",
     "primary_video": {
-      "video_id": "hrISPUpa3sc",
-      "title": "How to walk correctly - Allegra Pearl",
-      "channel": "TED-Ed",
-      "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
-      "category": "兴趣/文化",
+      "video_id": "FclpWaOhfRE",
+      "title": "Intercontinental Istanbul - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=FclpWaOhfRE",
+      "category": "电影/旅行/社交",
       "tags": [
-        "兴趣/文化",
-        "轻复习或休息",
-        "故事与科普"
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
       ],
-      "difficulty": "中级 · 结构清晰短片",
-      "published_at": "2026-12-08",
-      "verified_at": "2026-12-13",
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-05",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Learn more at https://brilliant.org/TedEd",
+      "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "oVWem9yjsLY",
-        "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
-        "channel": "TED",
-        "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
-        "category": "观点与脱稿",
-        "tags": [
-          "观点与脱稿",
-          "生活聊天",
-          "兴趣/文化",
-          "Presentation"
-        ],
-        "difficulty": "中级 · 公开表达与叙事",
-        "published_at": "2026-12-10",
-        "verified_at": "2026-12-13",
-        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the ph...",
-        "score": 9
-      },
-      {
-        "video_id": "_3gYwLZ-9Ms",
-        "title": "Building a Cargo Plane With No Pilot",
+        "video_id": "kVrbqGu1NQM",
+        "title": "How Ollama Stays Lean While Serving 10 Million Developers",
         "channel": "Y Combinator",
-        "url": "https://www.youtube.com/watch?v=_3gYwLZ-9Ms",
+        "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
         "category": "职场及校园",
         "tags": [
           "职场及校园",
@@ -66,31 +48,49 @@
           "AI产品与商业"
         ],
         "difficulty": "中高 · 硅谷产品与商业实战",
-        "published_at": "2026-12-11",
-        "verified_at": "2026-12-13",
+        "published_at": "2026-12-08",
+        "verified_at": "2026-12-14",
         "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.",
+        "summary_verified": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud.",
+        "score": 9
+      },
+      {
+        "video_id": "IK9YQrcP9K8",
+        "title": "The First Bluetooth Connection to Space",
+        "channel": "Y Combinator",
+        "url": "https://www.youtube.com/watch?v=IK9YQrcP9K8",
+        "category": "职场及校园",
+        "tags": [
+          "职场及校园",
+          "英文面试",
+          "AI产品与商业"
+        ],
+        "difficulty": "中高 · 硅谷产品与商业实战",
+        "published_at": "2026-12-07",
+        "verified_at": "2026-12-14",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.",
         "score": 9
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "Here's what I'd suggest...",
-        "meaning": "我的建议是……",
-        "context": "实习周会、小组协作礼貌提方案",
-        "example": "Here's what I'd suggest: let's test two short creative hooks before scaling the budget."
+        "chunk": "The core takeaway here is...",
+        "meaning": "这里最核心的结论是……",
+        "context": "脱稿 Presentation 收束观点",
+        "example": "The core takeaway here is that AI tools speed up iteration, not human taste."
       },
       {
-        "chunk": "My main concern is...",
-        "meaning": "我主要担心的一点是……",
-        "context": "讨论排期、提出建设性异议",
-        "example": "My main concern is whether the rendering turnaround fits our Friday launch."
+        "chunk": "Let me break this down into two parts.",
+        "meaning": "让我把这个问题拆成两部分来说。",
+        "context": "临场 Q&A 与结构化观点表达",
+        "example": " That's a great question—let me break this down into two parts."
       },
       {
-        "chunk": "Just to clarify, do we need...?",
-        "meaning": "确认一下，我们需要……吗？",
-        "context": "职场与校园对齐截止时间与交付标准",
-        "example": "Just to clarify, do we need the final cut by Thursday, or is a rough cut fine?"
+        "chunk": "I see what you mean, though from another angle...",
+        "meaning": "我明白你的意思，不过从另一个角度看……",
+        "context": "课堂研讨礼貌补充不同观点",
+        "example": "I see what you mean, though from a user growth angle, onboarding speed matters even more."
       }
     ]
   },
@@ -109,7 +109,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-10",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🎉 What's your favourite kind of party? And what makes a great celebration? 🥳🎂🎈",
       "score": 9
@@ -128,7 +128,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-10",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4l2r2qR",
       "score": 9
@@ -147,9 +147,47 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-09",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Phil and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4AfNznQ and for m...",
+      "score": 9
+    },
+    {
+      "video_id": "2zplQdnphJE",
+      "title": "Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-13",
+      "verified_at": "2026-12-14",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologis...",
+      "score": 9
+    },
+    {
+      "video_id": "AwqbYqltMbI",
+      "title": "AI Broke Cybersecurity — Can It Fix It? | Mikko Hypponen | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-13",
+      "verified_at": "2026-12-14",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Cybersecurity researcher Mikko Hypponen saw AI's hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and ev...",
       "score": 9
     },
     {
@@ -166,7 +204,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Catie Cuan isn’t your typical choreographer — she teaches robots how to dance. Learn how she brought these two worlds together and hear her advice for anyone, from any field, who w...",
       "score": 9
@@ -185,47 +223,9 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "A lot of today’s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemon...",
-      "score": 9
-    },
-    {
-      "video_id": "oVWem9yjsLY",
-      "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-10",
-      "verified_at": "2026-12-13",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the ph...",
-      "score": 9
-    },
-    {
-      "video_id": "oTupgrHS4GU",
-      "title": "What You Hear When You Stop Talking | John Lloyd | TED",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=oTupgrHS4GU",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-10",
-      "verified_at": "2026-12-13",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can't find anyone who has counted how many sounds we can hear. Drawi...",
       "score": 9
     },
     {
@@ -241,7 +241,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.",
       "score": 9
@@ -259,7 +259,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud.",
       "score": 9
@@ -277,7 +277,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Y Combinator 官方发布英文视频。",
       "score": 9
@@ -295,7 +295,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-07",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.",
       "score": 9
@@ -313,7 +313,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
       "score": 9
@@ -331,7 +331,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
       "score": 9
@@ -349,7 +349,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-09",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
       "score": 9
@@ -367,7 +367,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-04",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'A typically twisted offering... one of Argento’s most provocative, if also underappreciated works.'",
       "score": 9
@@ -385,7 +385,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Learn more at https://brilliant.org/TedEd",
       "score": 9
@@ -403,7 +403,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-03",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.",
       "score": 9
@@ -421,7 +421,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-01",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore how personality disorders develop, and dig into the diagnosis and treatment of these common mental health conditions.",
       "score": 9
@@ -439,7 +439,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-11-24",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore how mold spores form and grow, the difference between harmful and helpful molds, and which are dangerous to eat.",
       "score": 9
@@ -457,7 +457,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-12",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Will AI interfaces be more like Windows or the multitouch screen? Windows enabled an entire generation of computing devices, while multitouch became a defining part of the smartpho...",
       "score": 9
@@ -475,7 +475,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "The New York Times bought Letterboxd for $330 million this week, and some users are expressing concerns.",
       "score": 9
@@ -493,7 +493,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "What went wrong with the Ferrari Luce? Ferrari’s CEO  says the colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway.",
       "score": 9
@@ -511,7 +511,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "It’s been a big week in Where Is The Computer stories, so David and Nilay start by discussing the latest on the Muse Charm, the future of vibe hacking, and why everyone’s eventuall...",
       "score": 9
@@ -530,7 +530,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Meet GPT-6.3 Astra, our most powerful model yet.",
       "score": 9
@@ -549,7 +549,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "“I have not seen a model do that before.”",
       "score": 9
@@ -568,7 +568,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "What will you build now that your projects can see and hear?",
       "score": 9
@@ -587,7 +587,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "GPT-6.3 Astra is all you need. It made this entire video.",
       "score": 9
@@ -605,7 +605,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-12",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Once a key trade center, Istanbul's vast labyrinth of shops still spellbinds visitors with offerings of gold, carpets, tea, spices, and more delights.",
       "score": 9
@@ -623,7 +623,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-07",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
       "score": 9
@@ -641,7 +641,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-05",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
       "score": 9
@@ -659,7 +659,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-11-28",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "The sprawling power center of the Ottoman Empire for four centuries offers a glimpse of the sultan's opulent lifestyle as well as relics of Muhammad.",
       "score": 9
