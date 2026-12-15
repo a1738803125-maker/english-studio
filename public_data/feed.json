@@ -1,160 +1,735 @@
 {
-  "generated_at_hk": "2026-12-14T14:31:57.125343+08:00",
-  "date_hk": "2026-12-14",
-  "weekday": "Monday",
-  "theme": "生活聊天",
+  "generated_at_hk": "2026-12-15T09:08:01.111704+08:00",
+  "date_hk": "2026-12-15",
+  "weekday": "Tuesday",
+  "theme": "英文面试",
   "epoch_date": "2026-12-14",
-  "auto_fetched_count": 0,
-  "total_pool_count": 8,
+  "auto_fetched_count": 31,
+  "total_pool_count": 39,
   "interview_bank_count": 36,
   "recent_primary_ids": [
     "R1vskiVDwl4",
     "1guHBRh3em8",
     "7m1aPYefrYM",
-    "xGhbhWUqL-w"
+    "xGhbhWUqL-w",
+    "HyCI00V-rDA"
   ],
   "today_card": {
-    "date": "2026-12-14",
-    "weekday": "Monday",
-    "theme": "生活聊天",
+    "date": "2026-12-15",
+    "weekday": "Tuesday",
+    "theme": "英文面试",
     "daily_interview": {
-      "id": "iq_01",
-      "day_num": 1,
+      "id": "iq_02",
+      "day_num": 2,
       "category": "自我介绍与个人定位",
-      "experience_tag": "综合全景 · HKUST + 蓝标 + 获奖短片",
-      "question_en": "Tell me about yourself and how your background fits this role.",
-      "question_cn": "请做个自我介绍，并说说你的背景为什么适合这个岗位？",
-      "framework": "现在（港科大 AIGC 硕士）→ 过往硬核证据（6段实习+蓝标1800组素材提效提转化+全球Top60短片）→ 未来匹配（三语+香港IANG+创意与增长闭环）",
+      "experience_tag": "HKUST Career Fair · 30秒电梯演讲 + IANG优势",
+      "question_en": "We only have a minute at this booth—give me your quick pitch.",
+      "question_cn": "招聘会现场时间有限，请用 30-45 秒快速介绍一下你的核心优势。",
+      "framework": "一句话身份标签（创意技术+增长营销）→ 最强战绩（蓝标北美出单$20K+与获奖短片）→ 香港落地优势（三语+2027毕业IANG签证）",
       "cue_keywords": [
-        "HKUST MA in AMC",
-        "BlueFocus 1,800+ ads & +22% CTR",
-        "Global Top 60 AI films",
-        "Trilingual + Growth fit"
+        "Creative + Growth",
+        "BlueFocus US$20K+ sales",
+        "Cantonese/Mandarin/English",
+        "IANG visa ready"
       ],
-      "answer_en": "Hi, I'm Jason. I'm currently completing my Master's in Arts and Machine Creativity at HKUST, after earning my bachelor's degree in Cultural Industry Management at Jinan University in the top ten percent of my class. Over the past two years, I've completed six internships across AI advertising, content operations, and brand growth. Most recently at BlueFocus, I produced over 1,800 AI ad creatives for overseas e-commerce brands, built a team SOP that cut turnaround time in half, and ran A/B tests that lifted click-through rates by 22 percent and campaign ROI by 18 percent. Outside of ads, I also direct award-winning AI brand films that placed in the Global Top 60. Being native in Cantonese and Mandarin and fluent in working English, I love turning creative ideas into measurable business growth, which is why I'm really excited about this role.",
-      "answer_cn": "你好，我是 Jason。我目前在香港科技大学攻读“艺术与机器创造力”硕士，本科毕业于暨南大学文化产业管理专业，成绩位列专业前 10%。过去两年里，我完成了六段涵盖 AI 广告、内容运营与品牌增长的实习。最近一段在蓝色光标，我为出海电商品牌产出了 1800 多组 AI 广告素材，搭建了把交付周期缩短一半的标准化 SOP，并通过 A/B 测试推动点击率提升 22%、整体投放 ROI 提升 18%。在广告之外，我也执导过入围全球 Top 60 的商业 AI 剧情短片。我的粤语和普通话都是母语水平，也能熟练用英语工作；我非常享受把创意转化为可衡量的业务增长，这也是我对这个岗位充满热情的原因。",
-      "followup_en": "Among your six internships, which one taught you the most about connecting creative work with real business results?",
+      "answer_en": "Sure! I'm Jason, a Master's student at HKUST focusing on AIGC filmmaking and data-driven marketing. What sets me apart is that I can both produce high-volume AI visuals and optimize them with real campaign data. For example, during my internship at BlueFocus, I used Midjourney, ComfyUI, and Kling to deliver over 1,800 cross-border ad creatives, and my North American footwear ads helped drive over 20,000 US dollars in tracked sales. I've also directed commercial AI short films for brands like Qipai Menswear and Yili. I speak native Cantonese and Mandarin plus working English, and I'm eligible for the IANG visa upon graduating in June 2027. I'd love to bring this mix of fast AI production and growth mindset to your marketing team.",
+      "answer_cn": "好的！我是 Jason，目前在港科大读硕士，专注于 AIGC 影像制作与数据驱动的内容营销。我最大的特点是既能高产输出 AI 视觉素材，又能用真实投放数据去迭代优化。比如在蓝色光标实习期间，我用 Midjourney、ComfyUI 和可灵交付了 1800 多组跨境广告素材，其中投放在北美市场的鞋类素材直接带动了超过 2 万美元的销售额。此外我也为柒牌男装、伊利等品牌执导过商业 AI 短片。我的粤语和普通话都是母语，英语可流利工作，2027 年 6 月毕业后可直接申请香港 IANG 签证入职。非常希望能把快速 AI 制作和增长思维带到贵团队。",
+      "followup_en": "That US$20K footwear case sounds interesting—what kind of visual scenes worked best for North American buyers?",
       "vocab": [
         {
-          "term": "turnaround time",
-          "pos": "n. 高频词组",
-          "meaning": "交付周期；周转耗时",
-          "note": "面试聊提效必用，比 time needed 更专业地道",
-          "example_en": "Our new AI workflow cut the turnaround time from two days to one afternoon.",
-          "example_cn": "我们的新 AI 工作流把交付周期从两天缩短到了一个下午。"
-        },
-        {
-          "term": "cut ... in half",
+          "term": "set ... apart",
           "pos": "phr. 动词短语",
-          "meaning": "把……缩短/减少一半",
-          "note": "口语里比 reduce by 50 percent 更有画面感",
-          "example_en": "Standardizing our prompt templates helped us cut production time in half.",
-          "example_cn": "把提示词模板标准化，帮我们将制作时间缩短了一半。"
+          "meaning": "使……脱颖而出；与众不同",
+          "note": "What sets me apart is... 是介绍个人核心差异化的黄金句首",
+          "example_en": "What sets me apart is my hands-on experience with both AI tools and ad data.",
+          "example_cn": "让我脱颖而出的是我同时具备 AI 工具实操和广告数据分析的经验。"
         },
         {
-          "term": "click-through rate (CTR)",
-          "pos": "n. 营销核心词",
-          "meaning": "点击率",
-          "note": "首次提到可说全称，后面直接说 CTR 即可",
-          "example_en": "Testing a stronger three-second hook lifted our click-through rate by 22 percent.",
-          "example_cn": "测试更有吸引力的前三秒开头，让我们的点击率提升了 22%。"
+          "term": "high-volume",
+          "pos": "adj. 复合形容词",
+          "meaning": "大批量的；高产的",
+          "note": "形容 1800+ 组素材量产能力非常贴切",
+          "example_en": "We built a clear workflow to handle high-volume ad requests without losing quality.",
+          "example_cn": "我们搭建了清晰的工作流，在保证质量的前提下处理大批量广告需求。"
         },
         {
-          "term": "measurable",
-          "pos": "adj. 形容词",
-          "meaning": "可衡量的；看得见数据的",
-          "note": "用来强调你不是自嗨型创意，而是看重数据结果",
-          "example_en": "I enjoy creative work most when it leads to measurable growth.",
-          "example_cn": "当创意工作能带来可衡量的增长时，我最有成就感。"
+          "term": "drive sales",
+          "pos": "phr. 动词搭配",
+          "meaning": "带动销售；促成出单",
+          "note": "直接有力的商业结果表达",
+          "example_en": "Good ad visuals shouldn't just look pretty—they need to drive sales.",
+          "example_cn": "好的广告画面不能只是好看，更要能带动销售。"
         },
         {
-          "term": "across",
-          "pos": "prep. 介词",
-          "meaning": "横跨；涵盖（多个领域或平台）",
-          "note": "串联多段实习或多平台经验时非常顺口",
-          "example_en": "I've worked on content projects across Douyin, Xiaohongshu, and overseas ad platforms.",
-          "example_cn": "我做过涵盖抖音、小红书以及海外广告平台的内容项目。"
+          "term": "eligible for",
+          "pos": "adj. 常用搭配",
+          "meaning": "具备……资格的（常用于香港 IANG 签证说明）",
+          "note": "香港求职必背句：I'm eligible for the IANG visa.",
+          "example_en": "As an HKUST graduate, I am eligible for the IANG work visa without extra sponsorship.",
+          "example_cn": "作为港科大毕业生，我符合申请 IANG 工作签证的资格，无需雇主额外担保。"
+        },
+        {
+          "term": "mindset",
+          "pos": "n. 名词",
+          "meaning": "思维方式；心态（如 growth mindset 增长思维）",
+          "note": "面试高频软实力词，简单好记",
+          "example_en": "Working in performance marketing gave me a strong data-first mindset.",
+          "example_cn": "做效果营销的经历培养了我很强的数据优先思维。"
         }
       ]
     },
-    "interview_index": 0,
+    "interview_index": 1,
     "primary_video": {
-      "video_id": "xGhbhWUqL-w",
-      "title": "The art of conversation - 6 Minute English",
-      "channel": "BBC Learning English",
-      "url": "https://www.youtube.com/watch?v=xGhbhWUqL-w",
-      "category": "生活聊天",
+      "video_id": "HyCI00V-rDA",
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+      "category": "职场及校园",
       "tags": [
-        "生活聊天",
-        "轻复习或休息",
-        "通勤听力"
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
       ],
-      "difficulty": "初中级 · 英式双人对谈",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "BBC 6 Minute English 探讨数字时代如何保持面对面自然交谈与积极倾听。",
-      "score": 10
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I ...",
+      "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "z1iF1c8w5Lg",
-        "title": "How To Talk To Users",
-        "channel": "Y Combinator (Gustaf Alströmer)",
-        "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
-        "category": "职场及校园",
-        "tags": [
-          "职场及校园",
-          "英文面试",
-          "AI产品与商业"
-        ],
-        "difficulty": "中高 · 产品与增长用户访谈",
-        "verified_at": "2026-12-12",
-        "verification_level": "页面信息已核实，音频未核验",
-        "summary_verified": "YC 合伙人讲解如何向真实用户提开放式问题并验证产品痛点。",
-        "score": 9
-      },
-      {
-        "video_id": "7m1aPYefrYM",
-        "title": "European Travel Skills: Packing",
-        "channel": "Rick Steves' Europe",
-        "url": "https://www.youtube.com/watch?v=7m1aPYefrYM",
+        "video_id": "1guHBRh3em8",
+        "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
+        "channel": "BFI",
+        "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
         "category": "电影/旅行/社交",
         "tags": [
           "电影/旅行/社交",
-          "生活聊天"
+          "兴趣/文化",
+          "导演与电影访谈"
         ],
-        "difficulty": "中级 · 旅行实用建议",
-        "verified_at": "2026-12-12",
-        "verification_level": "页面信息已核实，音频未核验",
-        "summary_verified": "Rick Steves 分享欧洲旅行轻装出行技巧与随身物品取舍经验。",
+        "difficulty": "中高 · 真实电影创作者访谈",
+        "published_at": "2026-12-11",
+        "verified_at": "2026-12-15",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+        "score": 9
+      },
+      {
+        "video_id": "UxDjtBKDyOM",
+        "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
+        "channel": "BFI",
+        "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
+        "category": "电影/旅行/社交",
+        "tags": [
+          "电影/旅行/社交",
+          "兴趣/文化",
+          "导演与电影访谈"
+        ],
+        "difficulty": "中高 · 真实电影创作者访谈",
+        "published_at": "2026-12-09",
+        "verified_at": "2026-12-15",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
         "score": 9
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "The key takeaway here is...",
-        "meaning": "这里最核心的结论是……",
-        "context": "脱稿汇报收尾、向主管一句话汇报复盘结论",
-        "example": "The key takeaway here is that real-life scenes outperformed white-background photos by 22 percent.",
-        "example_cn": "这里最核心的结论是：真实生活场景素材的表现比白底图高出了 22%。"
+        "chunk": "What have you been up to lately?",
+        "meaning": "你最近在忙些什么？",
+        "context": "校园偶遇、同事茶水间自然破冰",
+        "example": "I've mostly been editing an AI short film at HKUST. What have you been up to lately?",
+        "example_cn": "我最近主要在港科大剪一部 AI 短片。你最近在忙些什么？"
       },
       {
-        "chunk": "Let me break this down into two parts.",
-        "meaning": "让我把这个问题拆成两部分来回答。",
-        "context": "面试遇到大问题或临场 Q&A 时稳住阵脚、展现逻辑",
-        "example": "That's a great question—let me break this down into creative production and data feedback.",
-        "example_cn": "这个问题很好——让我把它拆成“创意制作”和“数据反哺”两部分来回答。"
+        "chunk": "What got you into that?",
+        "meaning": "是什么让你开始对这个感兴趣的？",
+        "context": "追问对方项目、电影或兴趣起点",
+        "example": "That project sounds really cool—what got you into that in the first place?",
+        "example_cn": "那个项目听起来太酷了——最初是什么让你对这个产生兴趣的？"
       },
       {
-        "chunk": "I see what you mean, though from another angle...",
-        "meaning": "我明白你的意思，不过换个角度来看……",
-        "context": "团队头脑风暴或群面时礼貌补充新视角",
-        "example": "I see what you mean, though from a buyer's angle, clear comfort callouts might convert better.",
-        "example_cn": "我明白你的意思，不过站在买家的角度看，清晰的舒适度卖点标注可能转化更好。"
+        "chunk": "Sorry, I didn't quite catch the last part—could you say that again?",
+        "meaning": "抱歉最后半句没听清，能再说一遍吗？",
+        "context": "英文面试、跨文化聊天或课堂礼貌澄清",
+        "example": "Sorry, I didn't quite catch the last part about the timeline—could you say that again?",
+        "example_cn": "抱歉，刚才关于时间排期的最后半句我没太听清——您能再说一遍吗？"
       }
     ]
   },
   "videos": [
+    {
+      "video_id": "v8EZmbQTy8k",
+      "title": "🗑️🗂️🗃️ How organised are you? | Improve your listening with Real Easy English",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=v8EZmbQTy8k",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "👉 Get a free transcript and worksheet on our website here: https://bbc.in/4AGhSVW Becca and Georgie have a real conversation in easy English about organising – arranging, tidying a...",
+      "score": 9
+    },
+    {
+      "video_id": "8y-pS_nxf6U",
+      "title": "🎉 Let's talk about parties!",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=8y-pS_nxf6U",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "🎉 What's your favourite kind of party? And what makes a great celebration? 🥳🎂🎈",
+      "score": 9
+    },
+    {
+      "video_id": "AeaSvauKFAQ",
+      "title": "Climate change might affect your coffee! ⏲️ 6 Minute English",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=AeaSvauKFAQ",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-10",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4l2r2qR",
+      "score": 9
+    },
+    {
+      "video_id": "tHqKXs9NqoA",
+      "title": "This artist shares how she trained an AI chatbot from her late grandfather’s archives. #TEDTalk",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=tHqKXs9NqoA",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Amy Kurzweil is a cartoonist for The New Yorker and the author of Artificial: A Love Story, a memoir of her father's quest to construct an AI chatbot modeled on her grandfather's w...",
+      "score": 9
+    },
+    {
+      "video_id": "-X4BIE1yTn8",
+      "title": "Could This Ancient Greek Idea Make Us Better Citizens? | Scott Reich | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=-X4BIE1yTn8",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "More than 2,000 years ago in ancient Athens, young citizens were required to complete \"ephebeia,\" a two-year civic service program that taught them the laws of the city and how to ...",
+      "score": 9
+    },
+    {
+      "video_id": "2zplQdnphJE",
+      "title": "Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-13",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologis...",
+      "score": 9
+    },
+    {
+      "video_id": "AwqbYqltMbI",
+      "title": "AI Broke Cybersecurity — Can It Fix It? | Mikko Hypponen | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-13",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Cybersecurity researcher Mikko Hypponen saw AI's hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and ev...",
+      "score": 9
+    },
+    {
+      "video_id": "_3gYwLZ-9Ms",
+      "title": "Building a Cargo Plane With No Pilot",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=_3gYwLZ-9Ms",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.",
+      "score": 9
+    },
+    {
+      "video_id": "kVrbqGu1NQM",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud.",
+      "score": 9
+    },
+    {
+      "video_id": "wWvvTEZN1SU",
+      "title": "Thank you for an amazing time Taipei 🇹🇼",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Y Combinator 官方发布英文视频。",
+      "score": 9
+    },
+    {
+      "video_id": "IK9YQrcP9K8",
+      "title": "The First Bluetooth Connection to Space",
+      "channel": "Y Combinator",
+      "url": "https://www.youtube.com/watch?v=IK9YQrcP9K8",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "AI产品与商业"
+      ],
+      "difficulty": "中高 · 硅谷产品与商业实战",
+      "published_at": "2026-12-07",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.",
+      "score": 9
+    },
+    {
+      "video_id": "1guHBRh3em8",
+      "title": "Mark Kermode reviews Resurrection (2025) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=1guHBRh3em8",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "'Has zero interest in explaining itself logically, but is altogether more interested in engulfing you experientially.'",
+      "score": 9
+    },
+    {
+      "video_id": "4NjJYBM3x-o",
+      "title": "Good Morning, Britain: TV-am Revisited: Anne Diamond, Nick Owen, Lorraine Kelly and Lisa Aziz | BFI",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=4NjJYBM3x-o",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-11",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "To celebrate the launch of The BFI Collections Fund, contributors and presenters from TV-am transport us back to the 1980s and the heady days of breakfast television. Relive the (t...",
+      "score": 9
+    },
+    {
+      "video_id": "UxDjtBKDyOM",
+      "title": "American Doctor director Pho Si Teng and doctors Thaer Ahmad and Feroze Sidhwa | BFI Q&A",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=UxDjtBKDyOM",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-09",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "The director and subjects of American Doctor, a documentary about three US doctors working in emergency medicine in Gaza, visit BFI Southbank.",
+      "score": 9
+    },
+    {
+      "video_id": "Rwqa3EI-XRw",
+      "title": "Mark Kermode reviews Opera (1987) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=Rwqa3EI-XRw",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
+      ],
+      "difficulty": "中高 · 真实电影创作者访谈",
+      "published_at": "2026-12-04",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "'A typically twisted offering... one of Argento’s most provocative, if also underappreciated works.'",
+      "score": 9
+    },
+    {
+      "video_id": "hrISPUpa3sc",
+      "title": "How to walk correctly - Allegra Pearl",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-08",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Learn more at https://brilliant.org/TedEd",
+      "score": 9
+    },
+    {
+      "video_id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-03",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.",
+      "score": 9
+    },
+    {
+      "video_id": "o5S5YWSfoK4",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=o5S5YWSfoK4",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-12-01",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore how personality disorders develop, and dig into the diagnosis and treatment of these common mental health conditions.",
+      "score": 9
+    },
+    {
+      "video_id": "1IVlILdETAw",
+      "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+      "channel": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=1IVlILdETAw",
+      "category": "兴趣/文化",
+      "tags": [
+        "兴趣/文化",
+        "轻复习或休息",
+        "故事与科普"
+      ],
+      "difficulty": "中级 · 结构清晰短片",
+      "published_at": "2026-11-24",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Explore how mold spores form and grow, the difference between harmful and helpful molds, and which are dangerous to eat.",
+      "score": 9
+    },
+    {
+      "video_id": "SZFi9EzKgvk",
+      "title": "The best gadget gift #Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=SZFi9EzKgvk",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "A battery might be the best tech gift for just about anyone.",
+      "score": 9
+    },
+    {
+      "video_id": "SBkm2PvxQbQ",
+      "title": "Playing white elephant on The Vergecast. Presented by @verizon",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=SBkm2PvxQbQ",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Today on The Vergecast, we’re playing our own version of white elephant. Watch the full episode on YouTube to see us fight over some of the weirdest gadgets.",
+      "score": 9
+    },
+    {
+      "video_id": "skKZYBAvVPw",
+      "title": "We fight over the weirdest gadgets of 2026 | The Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=skKZYBAvVPw",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "As we wind toward the holidays, we grabbed a bunch of Verge employees to play a gift-giving game. You might call it White Elephant, or Yankee Swap, or something else, but we call i...",
+      "score": 9
+    },
+    {
+      "video_id": "csncCkmks9Q",
+      "title": "Will AI interfaces be more like Windows or the multitouch screen?  #Vergecast",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=csncCkmks9Q",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-12",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Will AI interfaces be more like Windows or the multitouch screen? Windows enabled an entire generation of computing devices, while multitouch became a defining part of the smartpho...",
+      "score": 9
+    },
+    {
+      "video_id": "kqCv05HrLrU",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is!",
+      "score": 9
+    },
+    {
+      "video_id": "HyCI00V-rDA",
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I ...",
+      "score": 9
+    },
+    {
+      "video_id": "PTuBIC_1tmc",
+      "title": "Meet Skydive in ChatGPT",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "You speak. Skydive does.",
+      "score": 9
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+      "score": 9
+    },
+    {
+      "video_id": "NesAveFAeso",
+      "title": "The Dizzying Grand Bazaar - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=NesAveFAeso",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-12",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Once a key trade center, Istanbul's vast labyrinth of shops still spellbinds visitors with offerings of gold, carpets, tea, spices, and more delights.",
+      "score": 9
+    },
+    {
+      "video_id": "DjmpxWnpkCU",
+      "title": "Rick Steves Makes a Big Donation to Northwest Families",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=DjmpxWnpkCU",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-07",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
+      "score": 9
+    },
+    {
+      "video_id": "FclpWaOhfRE",
+      "title": "Intercontinental Istanbul - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=FclpWaOhfRE",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-05",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
+      "score": 9
+    },
+    {
+      "video_id": "ZcnXiJvHwyA",
+      "title": "Topkapı Palace - Rick Steves' Europe Travel Bite",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=ZcnXiJvHwyA",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-11-28",
+      "verified_at": "2026-12-15",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "The sprawling power center of the Ottoman Empire for four centuries offers a glimpse of the sultan's opulent lifestyle as well as relics of Muhammad.",
+      "score": 9
+    },
     {
       "video_id": "R1vskiVDwl4",
       "title": "10 ways to have a better conversation",
@@ -237,56 +812,6 @@
       "verified_at": "2026-12-12",
       "verification_level": "页面信息已核实，音频未核验",
       "summary_verified": "Julian Treasure 讲解提升口语感染力的 HAIL 原则及重音、语速、停顿控制方法。",
-      "score": 10
-    },
-    {
-      "video_id": "xGhbhWUqL-w",
-      "title": "The art of conversation - 6 Minute English",
-      "channel": "BBC Learning English",
-      "url": "https://www.youtube.com/watch?v=xGhbhWUqL-w",
-      "category": "生活聊天",
-      "tags": [
-        "生活聊天",
-        "轻复习或休息",
-        "通勤听力"
-      ],
-      "difficulty": "初中级 · 英式双人对谈",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "BBC 6 Minute English 探讨数字时代如何保持面对面自然交谈与积极倾听。",
-      "score": 10
-    },
-    {
-      "video_id": "7m1aPYefrYM",
-      "title": "European Travel Skills: Packing",
-      "channel": "Rick Steves' Europe",
-      "url": "https://www.youtube.com/watch?v=7m1aPYefrYM",
-      "category": "电影/旅行/社交",
-      "tags": [
-        "电影/旅行/社交",
-        "生活聊天"
-      ],
-      "difficulty": "中级 · 旅行实用建议",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "Rick Steves 分享欧洲旅行轻装出行技巧与随身物品取舍经验。",
-      "score": 9
-    },
-    {
-      "video_id": "arj7oStGLkU",
-      "title": "Inside the Mind of a Master Procrastinator",
-      "channel": "TED (Tim Urban)",
-      "url": "https://www.youtube.com/watch?v=arj7oStGLkU",
-      "category": "兴趣/文化",
-      "tags": [
-        "兴趣/文化",
-        "观点与脱稿",
-        "讲故事"
-      ],
-      "difficulty": "中级 · 幽默口语叙事",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "Tim Urban 用轻松幽默的日常口语拆解拖延心理机制。",
       "score": 10
     }
   ]
