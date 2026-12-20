@@ -1,8 +1,8 @@
 {
-  "generated_at_hk": "2026-12-19T08:30:57.763793+08:00",
-  "date_hk": "2026-12-19",
-  "weekday": "Saturday",
-  "theme": "电影/旅行/社交",
+  "generated_at_hk": "2026-12-20T08:22:08.103661+08:00",
+  "date_hk": "2026-12-20",
+  "weekday": "Sunday",
+  "theme": "轻复习或休息",
   "epoch_date": "2026-12-14",
   "auto_fetched_count": 32,
   "total_pool_count": 40,
@@ -16,115 +16,99 @@
     "j2IWjZe09q8",
     "dsQRCjBrAbI",
     "eIho2S0ZahI",
-    "_AcDlfD2NjQ"
+    "_AcDlfD2NjQ",
+    "W0UAHhnVMz0"
   ],
   "today_card": {
-    "date": "2026-12-19",
-    "weekday": "Saturday",
-    "theme": "电影/旅行/社交",
+    "date": "2026-12-20",
+    "weekday": "Sunday",
+    "theme": "轻复习或休息",
     "daily_interview": {
-      "id": "iq_06",
-      "day_num": 6,
-      "category": "自我介绍与个人定位",
-      "experience_tag": "职业规划 · 内容营销与 AI 创意策略成长路径",
-      "question_en": "Where do you see yourself in two to three years?",
-      "question_cn": "你未来两到三年的职业规划是什么？",
-      "framework": "第一阶段（扎根一线执行，把AI内容产出与转化数据做深）→ 第二阶段（沉淀团队SOP，串联创意与增长策略）→ 扣回当前应聘公司的平台价值",
+      "id": "iq_07",
+      "day_num": 7,
+      "category": "蓝色光标与出海广告增长",
+      "experience_tag": "BlueFocus 全景 · 1,800+ 出海广告素材实战",
+      "question_en": "Walk me through your internship at BlueFocus and your main responsibilities.",
+      "question_cn": "请详细聊聊你在蓝色光标的实习经历以及你的核心工作职责。",
+      "framework": "业务背景（北美等出海电商DSP投放）→ 核心动作（单张白底图变生活场景动态广告+搭建SOP）→ 量化成果（1800+素材、提效50%、CTR+22%、ROI+18%）",
       "cue_keywords": [
-        "Year 1: Master execution & metrics",
-        "Year 2-3: Build scalable AI SOPs",
-        "Grow into Creative Growth Strategist",
-        "Grow with your team"
+        "Overseas e-commerce DSP ads",
+        "Product photo → scene → Kling video",
+        "1,800+ assets & -50% time",
+        "+22% CTR & +18% ROI"
       ],
-      "answer_en": "In the first year, my goal is to be a reliable, high-output contributor on your team—producing strong content, running A/B tests carefully, and learning what truly drives conversion for your users. Over the next two to three years, I hope to grow into a well-rounded creative and growth strategist who doesn't just make single assets, but helps the team build scalable AIGC workflows and data feedback loops. In my past internships at BlueFocus and Sanchuan Media, turning messy trial-and-error steps into clear SOPs for the team was always the part I found most rewarding. That's why I'm looking for a company like yours where content quality and measurable growth really work hand in hand.",
-      "answer_cn": "在第一年，我的目标是成为团队里靠谱、高产的一线执行者——扎实产出高质量内容、严谨跑好 A/B 测试，摸透真正驱动你们用户转化的关键因素。在接下来两到三年里，我希望能成长为一名全面的创意与增长策略负责人：不只是单点做素材，而是能帮团队搭建可复制的 AIGC 工作流和数据反馈闭环。之前在蓝色光标和叁川传媒实习时，把零散试错的过程沉淀成团队可直接复用的 SOP，一直是我最有成就感的部分。这也是为什么我非常希望能加入贵公司这样重视内容品质与业务增长协同的团队。",
-      "followup_en": "What kind of team culture helps you do your best work?",
+      "answer_en": "At BlueFocus in Beijing, I worked on the overseas AI advertising team serving cross-border e-commerce clients selling into North America and Europe. Every brief started with just a plain product photo—anything from footwear and smartwatches to garden decor and bags. My job was to place that product into a realistic lifestyle scene using Midjourney and ComfyUI, animate it into a four-to-six-second video in Kling, and adapt it into feed videos and DSP display banners. Over four months, I delivered more than 1,800 ad creatives and documented a standardized SOP that cut turnaround time per asset by 50 percent. Even better, by testing three-second hooks and adjusting visual styles based on country-level data, we boosted core ad CTR by 22 percent and overall campaign ROI by 18 percent.",
+      "answer_cn": "在北京蓝色光标实习期间，我所在的海外 AI 广告团队主要服务销往北美和欧洲市场的跨境电商客户。每一个需求刚拿到手时只有一张普通的商品图——品类涵盖鞋履、智能手表、庭院装饰和包袋等。我的职责是用 Midjourney 和 ComfyUI 把商品自然地放进真实生活场景，再用可灵生成 4 到 6 秒的动态视频，并裁剪适配成信息流视频和 DSP 展示广告位。四个月里我累计交付了 1800 多组广告素材，并沉淀出一套标准化生产 SOP，将单项素材交付周期缩短了 50%。更重要的是，通过对前三秒画面做测试、按不同国家数据调整视觉风格，我们推动核心广告点击率提升了 22%，整体投放 ROI 提升了 18%。",
+      "followup_en": "How did you make sure the AI didn't distort the client's actual product details when generating scenes?",
       "vocab": [
         {
-          "term": "reliable",
-          "pos": "adj. 形容词",
-          "meaning": "靠谱的；值得信赖的",
-          "note": "招实习生和应届生时，主管最看重的品质第一名就是 reliable",
-          "example_en": "My supervisors knew I was reliable whenever we faced a tight launch schedule.",
-          "example_cn": "每当遇到紧张的上线排期，主管都知道我是个靠谱能扛事的人。"
+          "term": "walk ... through",
+          "pos": "phr. 动词短语",
+          "meaning": "带某人一步步梳理 / 详细介绍",
+          "note": "面试官最常问 Walk me through...，你也可以回答 Let me walk you through...",
+          "example_en": "Let me walk you through how we turned one product photo into a full ad set.",
+          "example_cn": "让我向你一步步介绍我们是如何把一张商品图变成整套投放广告的。"
         },
         {
-          "term": "well-rounded",
-          "pos": "adj. 复合形容词",
-          "meaning": "全面的；综合能力强的",
-          "note": "形容既懂内容制作又懂数据分析的复合型人才",
-          "example_en": "Interning at both ad agencies and media platforms made me a more well-rounded marketer.",
-          "example_cn": "在广告公司和媒体平台都实习过的经历，让我成为了能力更全面的营销人。"
+          "term": "brief",
+          "pos": "n. 广告行业词",
+          "meaning": "创意需求单；项目简报",
+          "note": "广告、公关、品牌市场部每天挂在嘴边的词",
+          "example_en": "Before generating any images, I always read the client brief to check the core selling point.",
+          "example_cn": "在生成任何图片之前，我都会先仔细看客户需求单，确认核心卖点。"
         },
         {
-          "term": "trial and error",
-          "pos": "n. 固定搭配",
-          "meaning": "反复试错；摸索测试",
-          "note": "聊测试新 AI 工具和跑投放素材时极其地道",
-          "example_en": "After some trial and error, we found the best workflow to keep characters consistent.",
-          "example_cn": "经过一番反复试错，我们找到了保持角色一致性的最佳工作流。"
+          "term": "lifestyle scene",
+          "pos": "n. 常用词组",
+          "meaning": "真实生活使用场景（对比枯燥的纯白底图）",
+          "note": "电商营销高频词：把白底图变成有代入感的生活场景",
+          "example_en": "Placing the smartwatch in an outdoor running lifestyle scene made its value clear at a glance.",
+          "example_cn": "把智能手表放进户外跑步的生活场景里，让它的卖点一眼就能看懂。"
         },
         {
-          "term": "rewarding",
-          "pos": "adj. 形容词",
-          "meaning": "有成就感的；值得的",
-          "note": "替代简单的 happy / good，表达工作带来的价值感",
-          "example_en": "Seeing my ad creatives generate over 20,000 dollars in real sales was super rewarding.",
-          "example_cn": "看到我做的广告素材带来超过两万美元的真实销售额，特别有成就感。"
+          "term": "adapt ... into",
+          "pos": "v. 动词搭配",
+          "meaning": "将……改编/尺寸适配成……",
+          "note": "一鱼多吃、多版位/多平台分发时必用",
+          "example_en": "We adapted each master video into three display banner sizes for DSP placements.",
+          "example_cn": "我们把每条主视频适配成了三种展示广告尺寸，用于 DSP 版位投放。"
         },
         {
-          "term": "work hand in hand",
-          "pos": "phr. 地道短语",
-          "meaning": "相辅相成；紧密配合",
-          "note": "形容创意与数据协同（creativity and data work hand in hand）",
-          "example_en": "In modern digital marketing, good storytelling and data analysis work hand in hand.",
-          "example_cn": "在现代数字营销里，好故事和数据分析是相辅相成的。"
+          "term": "boost",
+          "pos": "v. 动词",
+          "meaning": "推动提升；拉升（数据）",
+          "note": "和 lift / raise 交替使用，避免通篇只说 increase",
+          "example_en": "Localized visual styles helped boost our campaign ROI by 18 percent.",
+          "example_cn": "本地化的视觉风格帮助我们将项目投放 ROI 提升了 18%。"
         }
       ]
     },
-    "interview_index": 5,
+    "interview_index": 6,
     "primary_video": {
-      "video_id": "_AcDlfD2NjQ",
-      "title": "Denis Villeneuve interviewed by Brett Goldstein | BFI London Film Festival Screen Talk",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=_AcDlfD2NjQ",
-      "category": "电影/旅行/社交",
+      "video_id": "W0UAHhnVMz0",
+      "title": "🎄 Join in with our festive dance!",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=W0UAHhnVMz0",
+      "category": "生活聊天",
       "tags": [
-        "电影/旅行/社交",
-        "兴趣/文化",
-        "导演访谈"
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
       ],
-      "difficulty": "中高 · 国际口音自然访谈",
-      "verified_at": "2026-12-12",
-      "verification_level": "页面信息已核实，音频未核验",
-      "summary_verified": "导演 Denis Villeneuve 回顾《沙丘》《降临》的视觉叙事、声音设计与创作思考。",
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-18",
+      "verified_at": "2026-12-20",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "🎅 Have a go at the dance and try our English challenge too!",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "QPYTYjiotXQ",
-        "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-        "channel": "OpenAI",
-        "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-        "category": "职场及校园",
-        "tags": [
-          "职场及校园",
-          "英文面试",
-          "观点与脱稿",
-          "AI科技"
-        ],
-        "difficulty": "中级 · AI 产品演示与价值讲解",
-        "published_at": "2026-12-18",
-        "verified_at": "2026-12-19",
-        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "What would you build if your product could live inside ChatGPT?",
-        "score": 9
-      },
-      {
-        "video_id": "DjmpxWnpkCU",
-        "title": "Rick Steves Makes a Big Donation to Northwest Families",
+        "video_id": "FclpWaOhfRE",
+        "title": "Intercontinental Istanbul - Rick Steves' Europe Travel Bite",
         "channel": "Rick Steves' Europe",
-        "url": "https://www.youtube.com/watch?v=DjmpxWnpkCU",
+        "url": "https://www.youtube.com/watch?v=FclpWaOhfRE",
         "category": "电影/旅行/社交",
         "tags": [
           "电影/旅行/社交",
@@ -132,34 +116,51 @@
           "旅行文化"
         ],
         "difficulty": "中级 · 旅行与跨文化沟通",
-        "published_at": "2026-12-07",
-        "verified_at": "2026-12-19",
+        "published_at": "2026-12-05",
+        "verified_at": "2026-12-20",
         "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
+        "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
+        "score": 9
+      },
+      {
+        "video_id": "-Qho8oJGdIA",
+        "title": "WARNING! Tell Me About Yourself Interview: Bad Answers to AVOID",
+        "channel": "Indeed",
+        "url": "https://www.youtube.com/watch?v=-Qho8oJGdIA",
+        "category": "英文面试",
+        "tags": [
+          "英文面试",
+          "自我介绍",
+          "求职准备"
+        ],
+        "difficulty": "中级 · 面试高频首题",
+        "verified_at": "2026-12-12",
+        "verification_level": "页面信息已核实，音频未核验",
+        "summary_verified": "Indeed 职业指导拆解面试首题 Tell me about yourself 的常见误区与 Present-Past-Future 回答框架。",
         "score": 9
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "The key takeaway here is...",
-        "meaning": "这里最核心的结论是……",
-        "context": "脱稿汇报收尾、向主管一句话汇报复盘结论",
-        "example": "The key takeaway here is that real-life scenes outperformed white-background photos by 22 percent.",
-        "example_cn": "这里最核心的结论是：真实生活场景素材的表现比白底图高出了 22%。"
+        "chunk": "What have you been up to lately?",
+        "meaning": "你最近在忙些什么？",
+        "context": "校园偶遇、同事茶水间自然破冰",
+        "example": "I've mostly been editing an AI short film at HKUST. What have you been up to lately?",
+        "example_cn": "我最近主要在港科大剪一部 AI 短片。你最近在忙些什么？"
       },
       {
-        "chunk": "Let me break this down into two parts.",
-        "meaning": "让我把这个问题拆成两部分来回答。",
-        "context": "面试遇到大问题或临场 Q&A 时稳住阵脚、展现逻辑",
-        "example": "That's a great question—let me break this down into creative production and data feedback.",
-        "example_cn": "这个问题很好——让我把它拆成“创意制作”和“数据反哺”两部分来回答。"
+        "chunk": "What got you into that?",
+        "meaning": "是什么让你开始对这个感兴趣的？",
+        "context": "追问对方项目、电影或兴趣起点",
+        "example": "That project sounds really cool—what got you into that in the first place?",
+        "example_cn": "那个项目听起来太酷了——最初是什么让你对这个产生兴趣的？"
       },
       {
-        "chunk": "I see what you mean, though from another angle...",
-        "meaning": "我明白你的意思，不过换个角度来看……",
-        "context": "团队头脑风暴或群面时礼貌补充新视角",
-        "example": "I see what you mean, though from a buyer's angle, clear comfort callouts might convert better.",
-        "example_cn": "我明白你的意思，不过站在买家的角度看，清晰的舒适度卖点标注可能转化更好。"
+        "chunk": "Sorry, I didn't quite catch the last part—could you say that again?",
+        "meaning": "抱歉最后半句没听清，能再说一遍吗？",
+        "context": "英文面试、跨文化聊天或课堂礼貌澄清",
+        "example": "Sorry, I didn't quite catch the last part about the timeline—could you say that again?",
+        "example_cn": "抱歉，刚才关于时间排期的最后半句我没太听清——您能再说一遍吗？"
       }
     ]
   },
@@ -178,7 +179,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🎅 Have a go at the dance and try our English challenge too!",
       "score": 9
@@ -197,7 +198,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🥤  Do you know the English words for these 4 ways of drinking? ✍️ Can you think of any other verbs we can use instead of 'drink'?",
       "score": 9
@@ -216,7 +217,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🤔 Do you 'sip' or 'down' a cup of coffee? 🤩 Join George for this live English class and learn useful descriptive verbs for everyday actions.  🔎 Plus, test your knowledge with our i...",
       "score": 9
@@ -235,9 +236,28 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4tNbj0Z",
+      "score": 9
+    },
+    {
+      "video_id": "qdA2RsUHUFA",
+      "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-19",
+      "verified_at": "2026-12-20",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans l...",
       "score": 9
     },
     {
@@ -254,7 +274,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "What does it take to keep AI in check? AI safety expert Melissa Rad shares how she stays up to date with policy and handles risk — plus her advice for anyone looking to enter this ...",
       "score": 9
@@ -273,7 +293,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces c...",
       "score": 9
@@ -292,28 +312,9 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "\"As jobs disappear, so will identity,\" says AI futurist Akram Awad, outlining the three types of people that will emerge as AI continues to replace the workforce. He introduces the...",
-      "score": 9
-    },
-    {
-      "video_id": "jnPW7v75wEY",
-      "title": "Why Government Is Slow — and How to Fix It | Li Hongyi | TED",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=jnPW7v75wEY",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Government is slow at solving problems — and technologist Li Hongyi wants to fix that. In a quick talk, he introduces his experimental team in the Singaporean government, which vis...",
       "score": 9
     },
     {
@@ -329,7 +330,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Y Combinator 官方发布英文视频。",
       "score": 9
@@ -347,7 +348,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.",
       "score": 9
@@ -365,7 +366,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations ...",
       "score": 9
@@ -383,7 +384,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-11",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck.",
       "score": 9
@@ -401,7 +402,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'This lo-fi approach seems to delve below the surface, creating something more abstract, more emotional.'",
       "score": 9
@@ -419,7 +420,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Writer/creator, Steven Moffat, producer Sue Vertue and members of the Coupling cast - Sarah Alexander, Richard Coyle, Gina Bellman, Ben Miles, Kate Isitt, Jack Davenport - visit BF...",
       "score": 9
@@ -437,7 +438,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Writer-director Guillermo Del Toro visits BFI IMAX to talk about his Kaiju mash-up, one of the director's favourites among his own work.",
       "score": 9
@@ -455,7 +456,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "The award-winning director of films including Pan's Labyrinth, The Shape of Water and Pacific Rim visited BFI Southbank to talk to a group of BFI Film Academy alumni about his care...",
       "score": 9
@@ -473,7 +474,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Dig into the economic factors that cause hunger and global poverty, and the policies that can effectively address these struggles.",
       "score": 9
@@ -491,7 +492,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore what causes the deafening shriek of microphone feedback, and how engineers address these positive feedback loops.",
       "score": 9
@@ -509,7 +510,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Learn more at https://brilliant.org/TedEd",
       "score": 9
@@ -527,7 +528,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-03",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.",
       "score": 9
@@ -545,7 +546,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Excited to talk to Google’s Rick Osterloh about the future of Android and Chrome and everything else live on stage in Vegas on Jan 7 - come see us! There is an open bar and bowling...",
       "score": 9
@@ -563,7 +564,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "OpenAI claims ChatGPT can use your computer faster than you can with Skydive. But is this something anyone actually wants?",
       "score": 9
@@ -581,7 +582,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Commerce Secretary Howard Lutnick denied any missteps in the crackdown on AI chip smuggling, but his attempts to shift the blame mostly fell flat.",
       "score": 9
@@ -599,9 +600,47 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "It’s the last Friday episode of 2026! David and Nilay celebrate by watching and discussing a Senate hearing featuring Commerce Secretary Howard Lutnick trying to explain what's goi...",
+      "score": 9
+    },
+    {
+      "video_id": "rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-19",
+      "verified_at": "2026-12-20",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.",
+      "score": 9
+    },
+    {
+      "video_id": "EwzbLgHGjj8",
+      "title": "What would you build inside ChatGPT in one day?",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-19",
+      "verified_at": "2026-12-20",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "82 projects. One day at OpenAI HQ.",
       "score": 9
     },
     {
@@ -618,7 +657,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and ...",
       "score": 9
@@ -637,47 +676,27 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "OpenAI 官方发布英文视频。",
       "score": 9
     },
     {
-      "video_id": "5QSvEFeWSXc",
-      "title": "Plan your next group trip with ChatGPT Sites",
-      "channel": "OpenAI",
-      "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc",
-      "category": "职场及校园",
+      "video_id": "EqZkplsTUOU",
+      "title": "Rick Steves' European Christmas Extra: Nonsuch Singers Choir",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=EqZkplsTUOU",
+      "category": "电影/旅行/社交",
       "tags": [
-        "职场及校园",
-        "英文面试",
-        "观点与脱稿",
-        "AI科技"
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
       ],
-      "difficulty": "中级 · AI 产品演示与价值讲解",
-      "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Operators are standing by!",
-      "score": 9
-    },
-    {
-      "video_id": "QPYTYjiotXQ",
-      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-      "channel": "OpenAI",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "category": "职场及校园",
-      "tags": [
-        "职场及校园",
-        "英文面试",
-        "观点与脱稿",
-        "AI科技"
-      ],
-      "difficulty": "中级 · AI 产品演示与价值讲解",
-      "published_at": "2026-12-18",
-      "verified_at": "2026-12-19",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "What would you build if your product could live inside ChatGPT?",
+      "summary_verified": "One of London's best chamber choirs, the Nonsuch Singers, perform Christmas music in St. James's Church. Watch the full episode: https://youtu.be/vVVTDwxJBWU",
       "score": 9
     },
     {
@@ -693,7 +712,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-12",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Once a key trade center, Istanbul's vast labyrinth of shops still spellbinds visitors with offerings of gold, carpets, tea, spices, and more delights.",
       "score": 9
@@ -711,7 +730,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-07",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
       "score": 9
@@ -729,27 +748,9 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-05",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Bridging Europe and Asia, dynamic Istanbul is a busy port that manages industrial traffic — and plenty of tourism — upon the waves of the Bosphorus.",
-      "score": 9
-    },
-    {
-      "video_id": "ZcnXiJvHwyA",
-      "title": "Topkapı Palace - Rick Steves' Europe Travel Bite",
-      "channel": "Rick Steves' Europe",
-      "url": "https://www.youtube.com/watch?v=ZcnXiJvHwyA",
-      "category": "电影/旅行/社交",
-      "tags": [
-        "电影/旅行/社交",
-        "生活聊天",
-        "旅行文化"
-      ],
-      "difficulty": "中级 · 旅行与跨文化沟通",
-      "published_at": "2026-11-28",
-      "verified_at": "2026-12-19",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "The sprawling power center of the Ottoman Empire for four centuries offers a glimpse of the sultan's opulent lifestyle as well as relics of Muhammad.",
       "score": 9
     },
     {
