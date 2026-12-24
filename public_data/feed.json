@@ -1,8 +1,8 @@
 {
-  "generated_at_hk": "2026-12-23T08:30:07.225103+08:00",
-  "date_hk": "2026-12-23",
-  "weekday": "Wednesday",
-  "theme": "兴趣/文化",
+  "generated_at_hk": "2026-12-24T08:32:37.640331+08:00",
+  "date_hk": "2026-12-24",
+  "weekday": "Thursday",
+  "theme": "职场及校园",
   "epoch_date": "2026-12-14",
   "auto_fetched_count": 32,
   "total_pool_count": 40,
@@ -19,97 +19,98 @@
     "W0UAHhnVMz0",
     "R1vskiVDwl4",
     "cg-hhrSNXtg",
-    "PUAfpNH1pKg"
+    "PUAfpNH1pKg",
+    "B-pymX1Fvwo"
   ],
   "today_card": {
-    "date": "2026-12-23",
-    "weekday": "Wednesday",
-    "theme": "兴趣/文化",
+    "date": "2026-12-24",
+    "weekday": "Thursday",
+    "theme": "职场及校园",
     "daily_interview": {
-      "id": "iq_10",
-      "day_num": 10,
+      "id": "iq_11",
+      "day_num": 11,
       "category": "蓝色光标与出海广告增长",
-      "experience_tag": "BlueFocus 出单案例 · 北美鞋类 MediaGo 销售额 US$20K+",
-      "question_en": "Can you share a campaign where your creatives generated strong commercial ROI or sales?",
-      "question_cn": "能分享一个你的创意素材真正跑出高 ROI 或实际销售额的案例吗？",
-      "framework": "项目背景（北美休闲健步鞋 MediaGo DSP投放）→ 视觉洞察（剖面展示足跟支撑+午后轻松步行场景+痛点卖点标注）→ 商业结果（带动$20K+销售额，跨国迭代提ROI 18%）",
+      "experience_tag": "多品类洞察 · 12+ 出海品类“谁在何时用它”方法论",
+      "question_en": "When you have to create ads for completely unfamiliar product categories, how do you start?",
+      "question_cn": "当你需要为完全陌生的商品品类快速产出高转化广告时，你会怎么切入？",
+      "framework": "一个核心问题（Who uses it, and when?）→ 跨品类实战举例（园艺蜂鸟喂水器、收纳篮、清洁户外工具）→ 快速做多场景测试由数据投票",
       "cue_keywords": [
-        "North America footwear on MediaGo",
-        "Visualized heel support & comfort",
-        "Country-level prompt tuning",
-        "US$20K+ sales & +18% ROI"
+        "Ask: Who uses it, and when?",
+        "10+ categories at BlueFocus",
+        "Hummingbird feeder & storage basket",
+        "Test 3 scenes & let data decide"
       ],
-      "answer_en": "One case I'm really proud of was a North American footwear campaign we placed on MediaGo DSP during my BlueFocus internship. North American buyers in that segment cared most about all-day walking comfort and arch or heel support, which is hard to feel from a flat shoe photo. So I used AI generation and clean visual callouts to show both a clear heel-support cutaway and warm, everyday walking scenes, paired with simple copy like 'Move Freely.' As click and conversion data came back on the dashboard, I kept fine-tuning our prompts, lighting, and banner layouts for that audience. Selected creatives from that batch directly drove over 20,000 US dollars in overseas sales, and applying that same country-level data loop across projects lifted overall campaign ROI by 18 percent.",
-      "answer_cn": "让我很有成就感的一个案例，是在蓝色光标实习时投放在北美 MediaGo 平台上的休闲鞋广告项目。北美这一细分人群最在意全天走路舒不舒服、足弓和足跟有没有支撑力，但单看一张平铺的鞋子照片很难有体感。于是我结合 AI 场景生成与清晰的卖点视觉标注，直观展示了足跟支撑剖面结构以及温暖日常的步行画面，再配上像“Move Freely”这样简洁直接的文案。随着后台点击和转化数据回流，我针对当地受众持续微调提示词、光影和广告版式。那批优选素材直接带动了超过 2 万美元的海外销售额；把这套按国家数据反哺提示词的闭环推广到整个项目后，整体投放 ROI 提升了 18%。",
-      "followup_en": "What differences did you notice in visual preferences across different overseas markets?",
+      "answer_en": "At BlueFocus I worked across more than ten very different categories—including garden decor, cleaning tools, pool gear, home storage, and menswear—many of which I had never personally bought before. Whenever I got an unfamiliar product, I started with one simple question: who uses this, and when? For example, for a hummingbird garden fountain, the buyer wants a peaceful afternoon moment in a rose garden, so showing gloved hands holding it in warm sunlight worked beautifully. For a quilted storage basket, placing it in a cozy, tidy living room immediately showed its scale and warmth. Instead of guessing one perfect angle, I generate two or three distinct everyday scenarios, launch small DSP tests, and let real user clicks tell us which lifestyle resonates most.",
+      "answer_cn": "在蓝色光标实习时，我接触过十几个跨度很大的品类——包括庭院装饰、清洁工具、泳池用品、家居收纳和男装，很多我自己平时从没买过。每次拿到陌生商品，我都会先问一个最简单的问题：谁会在什么时候用它？比如做一款庭院蜂鸟喂水器，目标买家想要的是午后玫瑰花园里的惬意时刻，因此呈现戴着园艺手套在温暖阳光下托起它的画面效果就特别好；而做一款布艺大象收纳篮，把它放进温馨整洁的午后客厅，一下子就能看出容量和质感。我不会凭空猜哪一个角度最好，而是快速生成两三种不同的日常场景去跑小规模投放测试，让真实用户的点击告诉我们哪种场景最有共鸣。",
+      "followup_en": "How long does it usually take you to research a new category before generating the first batch?",
       "vocab": [
         {
-          "term": "segment",
-          "pos": "n. 市场核心词",
-          "meaning": "细分人群；细分市场",
-          "note": "customer segment / in that segment，谈目标用户非常自然",
-          "example_en": "Buyers in this age segment value comfort and easy slip-on design.",
-          "example_cn": "这个年龄段的细分买家非常看重舒适度和一脚蹬的便捷设计。"
+          "term": "unfamiliar",
+          "pos": "adj. 形容词",
+          "meaning": "不熟悉的；陌生的",
+          "note": "聊快速上手新行业、新品类时非常自然",
+          "example_en": "Even in an unfamiliar category, user reviews quickly tell you what buyers care about.",
+          "example_cn": "哪怕面对陌生的品类，看看用户评论也能很快知道买家在意什么。"
         },
         {
-          "term": "callout",
-          "pos": "n. 广告设计词",
-          "meaning": "（画面上的）卖点标注 / 醒目提示语",
-          "note": "电商海报与视频里指着卖点的小标语就叫 feature callout",
-          "example_en": "Adding a short visual callout on heel support made the banner much clearer.",
-          "example_cn": "在画面上加一条简短的足跟支撑卖点标注，让展示广告清晰多了。"
+          "term": "at a glance",
+          "pos": "phr. 介词短语",
+          "meaning": "一眼（就能看明白）",
+          "note": "信息流广告黄金准则：make the value clear at a glance",
+          "example_en": "A good display banner shows how big the product is at a glance.",
+          "example_cn": "一张好的展示广告图能让人一眼看出商品的实际大小。"
         },
         {
-          "term": "fine-tune",
-          "pos": "v. 动词",
-          "meaning": "微调；精细优化",
-          "note": "比 change / adjust 更有“根据数据精细打磨”的感觉",
-          "example_en": "We fine-tuned the lighting prompts based on last week's conversion numbers.",
-          "example_cn": "我们根据上周的转化数据，对光线提示词做了微调优化。"
+          "term": "distinct",
+          "pos": "adj. 形容词",
+          "meaning": "截然不同的；区分度高的",
+          "note": "A/B 测试不要测两个差不多的图，要测 distinct angles（有明显区分度的切入点）",
+          "example_en": "We tested three distinct scenes to find out who our core buyers really were.",
+          "example_cn": "我们测试了三种截然不同的场景，去验证核心买家到底是哪类人。"
         },
         {
-          "term": "dashboard",
-          "pos": "n. 名词",
-          "meaning": "数据看板；后台仪表盘",
-          "note": "运营与投放日常高频词",
-          "example_en": "I checked the sales dashboard every morning to spot our top-performing creatives.",
-          "example_cn": "我每天早上都会查看销售数据看板，找出表现最好的素材。"
+          "term": "resonate (with)",
+          "pos": "v. 营销高频词",
+          "meaning": "引起（受众）共鸣；打动",
+          "note": "品牌与内容岗位面试官超爱的高频词，发音简单好记",
+          "example_en": "Warm family scenes resonated strongly with our North American home-decor buyers.",
+          "example_cn": "温馨的家庭场景在我们的北美家居装饰买家中引起了强烈共鸣。"
         },
         {
-          "term": "data loop",
-          "pos": "n. 常用词组",
-          "meaning": "数据闭环",
-          "note": "简单两个词就能精准说出中文里的“数据闭环”！",
-          "example_en": "Closing the data loop between ad clicks and prompt writing raised our ROI.",
-          "example_cn": "打通广告点击与提示词编写之间的数据闭环，提高了我们的投资回报率。"
+          "term": "instead of guessing",
+          "pos": "phr. 口语短语",
+          "meaning": "而不是凭空瞎猜",
+          "note": "一句话体现你的数据驱动习惯",
+          "example_en": "Instead of guessing which cover was better, we ran a quick split test.",
+          "example_cn": "我们没有凭空猜测哪张封面更好，而是直接做了一次快速对比测试。"
         }
       ]
     },
-    "interview_index": 9,
+    "interview_index": 10,
     "primary_video": {
-      "video_id": "PUAfpNH1pKg",
-      "title": "Occult Britain collection trailer | BFI Replay",
-      "channel": "BFI",
-      "url": "https://www.youtube.com/watch?v=PUAfpNH1pKg",
-      "category": "电影/旅行/社交",
+      "video_id": "B-pymX1Fvwo",
+      "title": "How we made the food-themed holiday gift guide",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=B-pymX1Fvwo",
+      "category": "职场及校园",
       "tags": [
-        "电影/旅行/社交",
+        "职场及校园",
         "兴趣/文化",
-        "导演与电影访谈"
+        "AI科技"
       ],
-      "difficulty": "中高 · 真实电影创作者访谈",
+      "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Step into a world of magic and ritual with with a brand new archive video collection, available to watch exclusively - and for free - on BFI Replay.",
+      "summary_verified": "Take a look back at the making of one of our holiday gift guides from years past. And check out the link in bio for this year’s gift guide if you’re still looking for some last min...",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "bDxsxFM6qrU",
-        "title": "Ruining mum's Christmas 🎁🫣 #englishpodcast #realeasyenglish",
+        "video_id": "GA78hfINp4k",
+        "title": "❄️ English snow vocabulary you need to know | Weather Words",
         "channel": "BBC Learning English",
-        "url": "https://www.youtube.com/watch?v=bDxsxFM6qrU",
+        "url": "https://www.youtube.com/watch?v=GA78hfINp4k",
         "category": "生活聊天",
         "tags": [
           "生活聊天",
@@ -119,56 +120,94 @@
         ],
         "difficulty": "初中级 · 英式清晰语速",
         "published_at": "2026-12-22",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-24",
         "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "Ruining mum's Christmas 🎁🫣",
+        "summary_verified": "☃️ Many people love the snow, but some people worry about the problems it causes! Watch this video all about snow and learn vocabulary along the way! ⛄ Click for vocabulary, downlo...",
         "score": 9
       },
       {
-        "video_id": "elOvSr5FyxE",
-        "title": "🎄What makes Christmas magical? ✨ | Improve your listening with Real Easy English",
-        "channel": "BBC Learning English",
-        "url": "https://www.youtube.com/watch?v=elOvSr5FyxE",
-        "category": "生活聊天",
+        "video_id": "UlBZJe-j0-I",
+        "title": "Electric cars are cool, but have you considered ostriches? #TEDTalks",
+        "channel": "TED",
+        "url": "https://www.youtube.com/watch?v=UlBZJe-j0-I",
+        "category": "观点与脱稿",
         "tags": [
+          "观点与脱稿",
           "生活聊天",
-          "轻复习或休息",
-          "英式口音",
-          "日常表达"
+          "兴趣/文化",
+          "Presentation"
         ],
-        "difficulty": "初中级 · 英式清晰语速",
-        "published_at": "2026-12-21",
-        "verified_at": "2026-12-23",
+        "difficulty": "中级 · 公开表达与叙事",
+        "published_at": "2026-12-22",
+        "verified_at": "2026-12-24",
         "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "👉 Get a free transcript and worksheet for this episode here: https://bbc.in/4jX7npZ Neil and Georgie talk about the magic of Christmas 🎄🎁 - a holiday celebrated in December, where ...",
+        "summary_verified": "Electric cars are cool, but have you considered ostriches? TED science curator David Biello explores the future of electric transportation with Kai, Kira and Masai — from batteries...",
         "score": 9
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "Here's what I'd suggest...",
-        "meaning": "我的建议是……",
-        "context": "实习周会、小组讨论礼貌提可执行方案",
-        "example": "Here's what I'd suggest: let's test two short three-second hooks before making the full batch.",
-        "example_cn": "我的建议是：在批量做整套素材之前，我们先测试两个简短的前三秒开头。"
+        "chunk": "The key takeaway here is...",
+        "meaning": "这里最核心的结论是……",
+        "context": "脱稿汇报收尾、向主管一句话汇报复盘结论",
+        "example": "The key takeaway here is that real-life scenes outperformed white-background photos by 22 percent.",
+        "example_cn": "这里最核心的结论是：真实生活场景素材的表现比白底图高出了 22%。"
       },
       {
-        "chunk": "My main concern is...",
-        "meaning": "我主要担心的一点是……",
-        "context": "评估排期风险、礼貌提出不同意见",
-        "example": "My main concern is whether this workflow is fast enough for our Friday launch.",
-        "example_cn": "我主要担心的一点是，这套流程的速度能不能赶上我们周五的上线排期。"
+        "chunk": "Let me break this down into two parts.",
+        "meaning": "让我把这个问题拆成两部分来回答。",
+        "context": "面试遇到大问题或临场 Q&A 时稳住阵脚、展现逻辑",
+        "example": "That's a great question—let me break this down into creative production and data feedback.",
+        "example_cn": "这个问题很好——让我把它拆成“创意制作”和“数据反哺”两部分来回答。"
       },
       {
-        "chunk": "Just to clarify, do we need...?",
-        "meaning": "确认一下，我们需要……吗？",
-        "context": "职场与校园对齐交付标准，防止白返工",
-        "example": "Just to clarify, do we need the final cut by Thursday, or is a rough cut fine?",
-        "example_cn": "跟您确认一下，我们周四前需要交最终成片，还是先交一版粗剪就可以？"
+        "chunk": "I see what you mean, though from another angle...",
+        "meaning": "我明白你的意思，不过换个角度来看……",
+        "context": "团队头脑风暴或群面时礼貌补充新视角",
+        "example": "I see what you mean, though from a buyer's angle, clear comfort callouts might convert better.",
+        "example_cn": "我明白你的意思，不过站在买家的角度看，清晰的舒适度卖点标注可能转化更好。"
       }
     ]
   },
   "videos": [
+    {
+      "video_id": "Jfqec11dgRE",
+      "title": "Top stories of 2026 | Learning English from the News",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=Jfqec11dgRE",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4BC3ePj and for more episodes of Learning English from the News: https://bbc.in/4svEN2L",
+      "score": 9
+    },
+    {
+      "video_id": "tBGRS_gndPk",
+      "title": "🧹 Housework Vocabulary Quiz",
+      "channel": "BBC Learning English",
+      "url": "https://www.youtube.com/watch?v=tBGRS_gndPk",
+      "category": "生活聊天",
+      "tags": [
+        "生活聊天",
+        "轻复习或休息",
+        "英式口音",
+        "日常表达"
+      ],
+      "difficulty": "初中级 · 英式清晰语速",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Ready for a quick vocabulary challenge? 🧠💪 Test your knowledge of English housework vocabulary with this fun quiz. 🧹🧽 Which household chore do you dislike the most? 🧺   #learnengli...",
+      "score": 9
+    },
     {
       "video_id": "bDxsxFM6qrU",
       "title": "Ruining mum's Christmas 🎁🫣 #englishpodcast #realeasyenglish",
@@ -183,7 +222,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Ruining mum's Christmas 🎁🫣",
       "score": 9
@@ -202,47 +241,28 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "☃️ Many people love the snow, but some people worry about the problems it causes! Watch this video all about snow and learn vocabulary along the way! ⛄ Click for vocabulary, downlo...",
       "score": 9
     },
     {
-      "video_id": "elOvSr5FyxE",
-      "title": "🎄What makes Christmas magical? ✨ | Improve your listening with Real Easy English",
-      "channel": "BBC Learning English",
-      "url": "https://www.youtube.com/watch?v=elOvSr5FyxE",
-      "category": "生活聊天",
+      "video_id": "q9x_eHEMX2c",
+      "title": "Overwhelmed by AI? You have more power than you think #TEDTalks",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=q9x_eHEMX2c",
+      "category": "观点与脱稿",
       "tags": [
+        "观点与脱稿",
         "生活聊天",
-        "轻复习或休息",
-        "英式口音",
-        "日常表达"
+        "兴趣/文化",
+        "Presentation"
       ],
-      "difficulty": "初中级 · 英式清晰语速",
-      "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "👉 Get a free transcript and worksheet for this episode here: https://bbc.in/4jX7npZ Neil and Georgie talk about the magic of Christmas 🎄🎁 - a holiday celebrated in December, where ...",
-      "score": 9
-    },
-    {
-      "video_id": "W0UAHhnVMz0",
-      "title": "🎄 Join in with our festive dance!",
-      "channel": "BBC Learning English",
-      "url": "https://www.youtube.com/watch?v=W0UAHhnVMz0",
-      "category": "生活聊天",
-      "tags": [
-        "生活聊天",
-        "轻复习或休息",
-        "英式口音",
-        "日常表达"
-      ],
-      "difficulty": "初中级 · 英式清晰语速",
-      "published_at": "2026-12-18",
-      "verified_at": "2026-12-23",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "🎅 Have a go at the dance and try our English challenge too!",
+      "summary_verified": "The TED conference is a playground for anyone who is curious about how tech is reshaping our lives — from its wondrous possibilities to terrifying contingencies — as the digital wo...",
       "score": 9
     },
     {
@@ -259,7 +279,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Electric cars are cool, but have you considered ostriches? TED science curator David Biello explores the future of electric transportation with Kai, Kira and Masai — from batteries...",
       "score": 9
@@ -278,7 +298,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Kids today may never have to fill up a gas tank. TED science curator David Biello sits down with three curious kids to explore the electric technology that could make that possible...",
       "score": 9
@@ -297,28 +317,9 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Invest...",
-      "score": 9
-    },
-    {
-      "video_id": "U4C3aJNQ1wI",
-      "title": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-20",
-      "verified_at": "2026-12-23",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don't need. What if there's another way? Computer scientist T...",
       "score": 9
     },
     {
@@ -334,7 +335,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries.",
       "score": 9
@@ -352,7 +353,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Y Combinator 官方发布英文视频。",
       "score": 9
@@ -370,7 +371,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.",
       "score": 9
@@ -388,7 +389,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations ...",
       "score": 9
@@ -406,7 +407,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Director Clio Barnard and I See Buildings Fall Like Lightning author Keiran Goddard visit BFI Southbank.",
       "score": 9
@@ -424,7 +425,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Step into a world of magic and ritual with with a brand new archive video collection, available to watch exclusively - and for free - on BFI Replay.",
       "score": 9
@@ -442,7 +443,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'This lo-fi approach seems to delve below the surface, creating something more abstract, more emotional.'",
       "score": 9
@@ -460,7 +461,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Writer/creator, Steven Moffat, producer Sue Vertue and members of the Coupling cast - Sarah Alexander, Richard Coyle, Gina Bellman, Ben Miles, Kate Isitt, Jack Davenport - visit BF...",
       "score": 9
@@ -478,7 +479,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore the phenomenon known as sleep inertia, which is why you sometimes feel groggy or slow to function after you wake up.",
       "score": 9
@@ -496,7 +497,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Dig into the economic factors that cause hunger and global poverty, and the policies that can effectively address these struggles.",
       "score": 9
@@ -514,7 +515,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore what causes the deafening shriek of microphone feedback, and how engineers address these positive feedback loops.",
       "score": 9
@@ -532,9 +533,27 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Learn more at https://brilliant.org/TedEd",
+      "score": 9
+    },
+    {
+      "video_id": "YHrNdxH8Bko",
+      "title": "Are peptides the tech that defined 2026?",
+      "channel": "The Verge",
+      "url": "https://www.youtube.com/watch?v=YHrNdxH8Bko",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "兴趣/文化",
+        "AI科技"
+      ],
+      "difficulty": "中级 · 科技产品评测表达",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "Are peptides the tech that defined 2026? The Verge’s Victoria Song makes her case. We asked our reporters to pick the tech that defined the year and defend their picks in a roundta...",
       "score": 9
     },
     {
@@ -550,7 +569,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "What tech defined 2026? The Verge’s Hayden Field makes the case for Meta Muse. We asked our reporters to pick the tech that defined the year and defend their picks in a roundtable.",
       "score": 9
@@ -568,7 +587,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Where’s the best place to put a headphone jack? Today on The Vergecast, we’re talking all things 3.5mm. Listen wherever you get your podcasts or watch the full episode on YouTube.",
       "score": 9
@@ -586,27 +605,47 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Take a look back at the making of one of our holiday gift guides from years past. And check out the link in bio for this year’s gift guide if you’re still looking for some last min...",
       "score": 9
     },
     {
-      "video_id": "GVotcOMbJZM",
-      "title": "Did AirPods kill the headphone jack? #Vergecast",
-      "channel": "The Verge",
-      "url": "https://www.youtube.com/watch?v=GVotcOMbJZM",
+      "video_id": "wEkJ3qe5adM",
+      "title": "Holiday Fireplace with dots",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "category": "职场及校园",
       "tags": [
         "职场及校园",
-        "兴趣/文化",
+        "英文面试",
+        "观点与脱稿",
         "AI科技"
       ],
-      "difficulty": "中级 · 科技产品评测表达",
-      "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Did AirPods kill the headphone jack? Today on The Vergecast, we’re taking a deep dive into the venerable 3.5mm headphone jack. Listen wherever you get your podcasts or watch the fu...",
+      "summary_verified": "A little company for your last few tasks of the year.",
+      "score": 9
+    },
+    {
+      "video_id": "HW7Z91FmVYU",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "channel": "OpenAI",
+      "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
+      "category": "职场及校园",
+      "tags": [
+        "职场及校园",
+        "英文面试",
+        "观点与脱稿",
+        "AI科技"
+      ],
+      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "published_at": "2026-12-23",
+      "verified_at": "2026-12-24",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.",
       "score": 9
     },
     {
@@ -623,7 +662,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
       "score": 9
@@ -642,47 +681,9 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.",
-      "score": 9
-    },
-    {
-      "video_id": "3Zat8CbqKqw",
-      "title": "What's new in ChatGPT for Financial Services",
-      "channel": "OpenAI",
-      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-      "category": "职场及校园",
-      "tags": [
-        "职场及校园",
-        "英文面试",
-        "观点与脱稿",
-        "AI科技"
-      ],
-      "difficulty": "中级 · AI 产品演示与价值讲解",
-      "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.",
-      "score": 9
-    },
-    {
-      "video_id": "XBz1yGo2NH4",
-      "title": "What happens when writing code gets easy?",
-      "channel": "OpenAI",
-      "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
-      "category": "职场及校园",
-      "tags": [
-        "职场及校园",
-        "英文面试",
-        "观点与脱稿",
-        "AI科技"
-      ],
-      "difficulty": "中级 · AI 产品演示与价值讲解",
-      "published_at": "2026-12-22",
-      "verified_at": "2026-12-23",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software.",
       "score": 9
     },
     {
@@ -698,7 +699,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Rick Steves delivers an inspirational talk on travel and social justice as a 30-minute sermon at Edmonds United Methodist Church on November 22, 2026. Through stories from his trav...",
       "score": 9
@@ -716,7 +717,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-19",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "One of London's best chamber choirs, the Nonsuch Singers, perform Christmas music in St. James's Church. Watch the full episode: https://youtu.be/vVVTDwxJBWU",
       "score": 9
@@ -734,7 +735,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-12",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Once a key trade center, Istanbul's vast labyrinth of shops still spellbinds visitors with offerings of gold, carpets, tea, spices, and more delights.",
       "score": 9
@@ -752,7 +753,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-07",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
       "score": 9
