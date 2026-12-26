@@ -1,14 +1,13 @@
 {
-  "generated_at_hk": "2026-12-25T08:33:09.101920+08:00",
-  "date_hk": "2026-12-25",
-  "weekday": "Friday",
-  "theme": "观点与脱稿",
+  "generated_at_hk": "2026-12-26T08:31:58.022585+08:00",
+  "date_hk": "2026-12-26",
+  "weekday": "Saturday",
+  "theme": "电影/旅行/社交",
   "epoch_date": "2026-12-14",
   "auto_fetched_count": 32,
   "total_pool_count": 40,
   "interview_bank_count": 36,
   "recent_primary_ids": [
-    "1guHBRh3em8",
     "7m1aPYefrYM",
     "xGhbhWUqL-w",
     "HyCI00V-rDA",
@@ -21,117 +20,98 @@
     "cg-hhrSNXtg",
     "PUAfpNH1pKg",
     "B-pymX1Fvwo",
-    "0R96QvzoPfI"
+    "0R96QvzoPfI",
+    "-B4lFwg_hE8"
   ],
   "today_card": {
-    "date": "2026-12-25",
-    "weekday": "Friday",
-    "theme": "观点与脱稿",
+    "date": "2026-12-26",
+    "weekday": "Saturday",
+    "theme": "电影/旅行/社交",
     "daily_interview": {
-      "id": "iq_12",
-      "day_num": 12,
-      "category": "蓝色光标与出海广告增长",
-      "experience_tag": "创意 vs 转化 · 审美质感与商业指标如何平衡",
-      "question_en": "How do you balance artistic quality with commercial conversion goals?",
-      "question_cn": "作为一个既有影视作品又做过效果广告的人，你怎么平衡“艺术审美”和“商业转化指标”？",
-      "framework": "明确不同场景的北极星指标（短片重叙事情绪，广告重点击与出单）→ 审美服务于清晰传达（不为了炫技牺牲卖点）→ 用数据验证审美选择",
+      "id": "iq_13",
+      "day_num": 13,
+      "category": "AI 影视创作与技术攻坚",
+      "experience_tag": "港科大新作 · BAA BILLY 毛毡定格风 AI 短片 (50镜)",
+      "question_en": "Tell me about an AI video or film project you are currently working on.",
+      "question_cn": "请介绍一下你最近正在做的一部 AI 短片或影像项目。",
+      "framework": "一句话概念（港科大AMCC 5140三人团队、3分30秒毛毡定格风西部惊悚短片 BAA BILLY）→ 故事与视觉反差设计（羊毛雪夜冷光 vs 木屋琥珀暖光陷阱）→ 工具管线（MJ + 即梦 + Seedance 2.5，50个镜头）",
       "cue_keywords": [
-        "Clear goal per project",
-        "Aesthetics must serve clarity",
-        "BlueFocus & Li Xiaoji posters",
-        "Measure ads in clicks & sales"
+        "BAA BILLY at HKUST (3'30\", 50 shots)",
+        "Needle-felt stop-motion thriller",
+        "Wool world vs dark twist",
+        "Midjourney + Jimeng + Seedance 2.5"
       ],
-      "answer_en": "I always start by asking what success looks like for that specific project. On my personal website, I sum it up simply: my short films draw on myth and heritage, while my advertising is measured in clicks and sales. In commercial ads, visual beauty isn't the opposite of conversion—clutter and confusion are. When I designed concept posters for Li Xiaoji lychee drinks or ran performance ads at BlueFocus, strong lighting and composition helped stop the user's thumb, while a clean focal point made the selling point instant to understand. If an artistic shot looks cool to me, I still put it through an A/B test against a direct product shot. Respecting audience data keeps my creative work grounded while good visual taste keeps the brand looking trustworthy.",
-      "answer_cn": "我每次都会先问清楚：这个具体项目衡量成功的标准是什么？在我的个人网站上，我用一句话总结自己的工作：我的短片汲取中国神话与非遗灵感，而我的广告用点击率和销售额说话。在商业广告里，好看的审美并不是转化的对立面——杂乱和看不懂重点才是。无论是做荔小吉饮品的概念主视觉海报，还是在蓝色光标跑效果广告，高级的光影和构图能帮我们第一时间留住划屏幕的手指，而干净的视觉焦点能让卖点瞬间被看懂。就算某个很有艺术感的镜头我自己很喜欢，我也会拿它和直观卖点图一起跑 A/B 测试。尊重受众数据能让我的创意脚踏实地，而好的审美能让品牌显得更值得信赖。",
-      "followup_en": "Have you ever had to drop a visual idea you really loved because the numbers didn't support it?",
+      "answer_en": "Right now at HKUST, I'm working in a three-person team on an original three-and-a-half-minute AI short film called BAA BILLY. It's a western thriller styled like needle-felt stop-motion animation: on a snowy night, a quiet stranger asks five cowboys for shelter in a wooden bunkhouse, and by dawn the house has burned down while he walks back into a flock as an ordinary sheep. Visually, we built the entire world out of wool—snow looks like raw fleece and smoke looks like carded wool. Making the world look like a soft handmade miniature creates a sharp emotional contrast when danger strikes, shifting from cold blue snow outside to warm amber lamp light inside, and finally fire. We're producing 50 consistent shots across 14 segments using Midjourney, Jimeng, and Seedance 2.5.",
+      "answer_cn": "目前在港科大，我正和另外两位同学组成三人团队，制作一部 3 分 30 秒的原创 AI 短片《BAA BILLY》。这是一部羊毛针毡定格动画风格的西部惊悚短片：在暴风雪之夜，一位沉默的旅人向木屋里的五个牛仔借宿；天亮前木屋被大火烧成灰烬，而他走回羊群，变回了一只普通的羊。在视觉上，我们用羊毛质感构建了整个世界——雪是原毛，烟是梳理过的羊毛。把世界做得像柔软的手工微缩玩具，能在危险爆发时形成强烈的心理反差；全片光影也从屋外的冰冷蓝夜，过渡到屋内看似安全的煤油灯琥珀暖光，最终化为大火。我们正结合 Midjourney、即梦和 Seedance 2.5，推进全片 14 个段落、共 50 个高一致性镜头的制作。",
+      "followup_en": "Why did you choose needle-felt stop-motion instead of realistic live-action style for this story?",
       "vocab": [
         {
-          "term": "sum ... up",
-          "pos": "phr. 动词短语",
-          "meaning": "总结；概括",
-          "note": "开场亮金句或结尾收束观点时特别好用",
-          "example_en": "To sum it up, good design grabs attention and clear copy closes the sale.",
-          "example_cn": "总结来说，好设计负责抓住注意力，清晰的文案负责促成下单。"
+          "term": "stop-motion",
+          "pos": "n./adj. 动画影视词",
+          "meaning": "定格动画（风格）",
+          "note": "介绍《BAA BILLY》的核心风格词：needle-felt stop-motion（羊毛针毡定格风）",
+          "example_en": "Stop-motion textures give AI video a warm, handmade feel that stands out.",
+          "example_cn": "定格动画的材质感赋予了 AI 视频一种温暖的手工质感，非常抢眼。"
         },
         {
-          "term": "clutter",
-          "pos": "n. 视觉设计词",
-          "meaning": "杂乱；画面元素堆砌过多",
-          "note": "点评海报、封面和信息流排版时极其实用",
-          "example_en": "Removing visual clutter from our article covers lifted the open rate right away.",
-          "example_cn": "去掉推文封面上的杂乱元素后，打开率立刻就上去了。"
+          "term": "shelter",
+          "pos": "n. 名词",
+          "meaning": "借宿处；庇护所（ask for shelter 借宿避风雪）",
+          "note": "讲故事梗概时简单生动",
+          "example_en": "On a stormy night, a lone traveler knocks on the door asking for shelter.",
+          "example_cn": "在一个暴风雪的夜晚，一位独行旅人敲门请求借宿。"
         },
         {
-          "term": "focal point",
-          "pos": "n. 视觉词组",
-          "meaning": "视觉焦点；画面中心重点",
-          "note": "简单两个词，瞬间体现专业视觉功底",
-          "example_en": "Every mobile ad needs one clear focal point so viewers don't feel confused.",
-          "example_cn": "每条手机端广告都需要一个清晰的视觉焦点，这样观众才不会看花眼。"
+          "term": "contrast",
+          "pos": "n. 视觉叙事词",
+          "meaning": "反差；对比（create a sharp contrast 形成强烈反差）",
+          "note": "讲电影镜头设计、色彩光影、甚至海报排版都能用",
+          "example_en": "The soft wool look creates a sharp contrast with the tense thriller plot.",
+          "example_cn": "柔软的羊毛外观与紧张的惊悚剧情形成了强烈反差。"
         },
         {
-          "term": "grounded",
-          "pos": "adj. 形容词",
-          "meaning": "接地气的；脚踏实地的；不脱离实际的",
-          "note": "keep creative work grounded = 让创意落地不自嗨",
-          "example_en": "Checking real retention data every week keeps our creative ideas grounded.",
-          "example_cn": "每周查看真实的留存数据，能让我们的创意想法保持接地气、不自嗨。"
+          "term": "shift from ... to ...",
+          "pos": "phr. 动词结构",
+          "meaning": "从……转换/过渡到……",
+          "note": "描述情绪节奏、色调光影或策略变化非常流畅",
+          "example_en": "The lighting shifts from icy blue outside to warm amber inside the cabin.",
+          "example_cn": "光线从屋外的冰蓝色过渡到了木屋内的琥珀暖色。"
         },
         {
-          "term": "trustworthy",
-          "pos": "adj. 形容词",
-          "meaning": "值得信赖的；有靠谱质感的",
-          "note": "解释为什么效果广告依然需要好审美：粗制滥造会伤品牌信任感",
-          "example_en": "Clean lighting and natural scenes make a new overseas brand look much more trustworthy.",
-          "example_cn": "干净的光线和自然的场景，会让一个新出海品牌看起来更值得信赖。"
+          "term": "consistent",
+          "pos": "adj. AIGC 核心词",
+          "meaning": "前后一致的；不走样的（名词 consistency）",
+          "note": "聊 AI 视频必考第一高频词！keep characters consistent",
+          "example_en": "Keeping six characters consistent across 50 AI shots required strict asset rules.",
+          "example_cn": "要在 50 个 AI 镜头里保持六个角色前后一致，需要严格的资产规范。"
         }
       ]
     },
-    "interview_index": 11,
+    "interview_index": 12,
     "primary_video": {
-      "video_id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
-      "channel": "OpenAI",
-      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-      "category": "职场及校园",
+      "video_id": "-B4lFwg_hE8",
+      "title": "Mark Kermode reviews Wings of Desire (1987) | BFI Player",
+      "channel": "BFI",
+      "url": "https://www.youtube.com/watch?v=-B4lFwg_hE8",
+      "category": "电影/旅行/社交",
       "tags": [
-        "职场及校园",
-        "英文面试",
-        "观点与脱稿",
-        "AI科技"
+        "电影/旅行/社交",
+        "兴趣/文化",
+        "导演与电影访谈"
       ],
-      "difficulty": "中级 · AI 产品演示与价值讲解",
+      "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Cod...",
+      "summary_verified": "'Something of a cult classic... with a lovely performance from Peter Falk, playing himself as a fallen angel; and a celebrated performance by Nick Cave'",
       "score": 9
     },
     "optional_videos": [
       {
-        "video_id": "UlBZJe-j0-I",
-        "title": "Electric cars are cool, but have you considered ostriches? #TEDTalks",
-        "channel": "TED",
-        "url": "https://www.youtube.com/watch?v=UlBZJe-j0-I",
-        "category": "观点与脱稿",
-        "tags": [
-          "观点与脱稿",
-          "生活聊天",
-          "兴趣/文化",
-          "Presentation"
-        ],
-        "difficulty": "中级 · 公开表达与叙事",
-        "published_at": "2026-12-22",
-        "verified_at": "2026-12-25",
-        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "Electric cars are cool, but have you considered ostriches? TED science curator David Biello explores the future of electric transportation with Kai, Kira and Masai — from batteries...",
-        "score": 9
-      },
-      {
-        "video_id": "EgWnOHcr_XQ",
-        "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+        "video_id": "_ZH7srJVw20",
+        "title": "Controlling a Computer With Just Your Thoughts?",
         "channel": "Y Combinator",
-        "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+        "url": "https://www.youtube.com/watch?v=_ZH7srJVw20",
         "category": "职场及校园",
         "tags": [
           "职场及校园",
@@ -139,34 +119,52 @@
           "AI产品与商业"
         ],
         "difficulty": "中高 · 硅谷产品与商业实战",
-        "published_at": "2026-12-22",
-        "verified_at": "2026-12-25",
+        "published_at": "2026-12-18",
+        "verified_at": "2026-12-26",
         "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-        "summary_verified": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries.",
+        "summary_verified": "Y Combinator 官方发布英文视频。",
+        "score": 9
+      },
+      {
+        "video_id": "cg-hhrSNXtg",
+        "title": "How DoorDash Is Building For The Agentic Era",
+        "channel": "Y Combinator",
+        "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+        "category": "职场及校园",
+        "tags": [
+          "职场及校园",
+          "英文面试",
+          "AI产品与商业"
+        ],
+        "difficulty": "中高 · 硅谷产品与商业实战",
+        "published_at": "2026-12-15",
+        "verified_at": "2026-12-26",
+        "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+        "summary_verified": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations ...",
         "score": 9
       }
     ],
     "daily_expressions": [
       {
-        "chunk": "What have you been up to lately?",
-        "meaning": "你最近在忙些什么？",
-        "context": "校园偶遇、同事茶水间自然破冰",
-        "example": "I've mostly been editing an AI short film at HKUST. What have you been up to lately?",
-        "example_cn": "我最近主要在港科大剪一部 AI 短片。你最近在忙些什么？"
+        "chunk": "What I found most challenging was...",
+        "meaning": "我觉得最有挑战性的部分是……",
+        "context": "英文面试 STAR 故事、项目复盘引出难点",
+        "example": "What I found most challenging was keeping our character's face consistent across fifty shots.",
+        "example_cn": "我觉得最有挑战性的部分，是在五十个镜头里保持角色面部前后一致。"
       },
       {
-        "chunk": "What got you into that?",
-        "meaning": "是什么让你开始对这个感兴趣的？",
-        "context": "追问对方项目、电影或兴趣起点",
-        "example": "That project sounds really cool—what got you into that in the first place?",
-        "example_cn": "那个项目听起来太酷了——最初是什么让你对这个产生兴趣的？"
+        "chunk": "That taught me how to...",
+        "meaning": "那段经历教会了我如何……",
+        "context": "面试回答结尾升华收获与反思",
+        "example": "That internship taught me how to connect visual ideas with real click and sales numbers.",
+        "example_cn": "那段实习教会了我如何把视觉创意和真实的点击、销售数据连接起来。"
       },
       {
-        "chunk": "Sorry, I didn't quite catch the last part—could you say that again?",
-        "meaning": "抱歉最后半句没听清，能再说一遍吗？",
-        "context": "英文面试、跨文化聊天或课堂礼貌澄清",
-        "example": "Sorry, I didn't quite catch the last part about the timeline—could you say that again?",
-        "example_cn": "抱歉，刚才关于时间排期的最后半句我没太听清——您能再说一遍吗？"
+        "chunk": "Just to make sure I'm answering your question...",
+        "meaning": "为了确保我回答在您想听的点上……",
+        "context": "面试确认题意、自然争取两秒思考时间",
+        "example": "Just to make sure I'm answering your question, would you like me to focus on the AI workflow or the ad metrics?",
+        "example_cn": "为了确保我回答在您想了解的点上，您希望我重点讲 AI 制作流程，还是广告投放数据？"
       }
     ]
   },
@@ -185,7 +183,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4ksUPbi",
       "score": 9
@@ -204,7 +202,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4BC3ePj and for more episodes of Learning English from the News: https://bbc.in/4svEN2L",
       "score": 9
@@ -223,7 +221,7 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Ready for a quick vocabulary challenge? 🧠💪 Test your knowledge of English housework vocabulary with this fun quiz. 🧹🧽 Which household chore do you dislike the most? 🧺   #learnengli...",
       "score": 9
@@ -242,9 +240,47 @@
       ],
       "difficulty": "初中级 · 英式清晰语速",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Ruining mum's Christmas 🎁🫣",
+      "score": 9
+    },
+    {
+      "video_id": "TGdBCAXS3tw",
+      "title": "If you want to work in the AI space, learn more about language models #TEDTalks",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=TGdBCAXS3tw",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-25",
+      "verified_at": "2026-12-26",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "If you want to work in the AI space, Genta Winata recommends learning more about language models. He shares some of his journey becoming the Director of Applied Research at Capital...",
+      "score": 9
+    },
+    {
+      "video_id": "JL0VqB-Qs7I",
+      "title": "Why Intuition Is the Heart of Music | Fabiola Reyna | TED",
+      "channel": "TED",
+      "url": "https://www.youtube.com/watch?v=JL0VqB-Qs7I",
+      "category": "观点与脱稿",
+      "tags": [
+        "观点与脱稿",
+        "生活聊天",
+        "兴趣/文化",
+        "Presentation"
+      ],
+      "difficulty": "中级 · 公开表达与叙事",
+      "published_at": "2026-12-25",
+      "verified_at": "2026-12-26",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other. They take us inside their creative process...",
       "score": 9
     },
     {
@@ -261,7 +297,7 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Parents, take a deep breath: how your kids turn out isn't fully on you. Of course, parenting plays an important role in shaping who children become, but psychologist Yuko Munakata ...",
       "score": 9
@@ -280,47 +316,9 @@
       ],
       "difficulty": "中级 · 公开表达与叙事",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "The TED conference is a playground for anyone who is curious about how tech is reshaping our lives — from its wondrous possibilities to terrifying contingencies — as the digital wo...",
-      "score": 9
-    },
-    {
-      "video_id": "UlBZJe-j0-I",
-      "title": "Electric cars are cool, but have you considered ostriches? #TEDTalks",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=UlBZJe-j0-I",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Electric cars are cool, but have you considered ostriches? TED science curator David Biello explores the future of electric transportation with Kai, Kira and Masai — from batteries...",
-      "score": 9
-    },
-    {
-      "video_id": "QtqM8g6kbTo",
-      "title": "Why Your Flying Car Will Be Electric | Actually Possible | TED",
-      "channel": "TED",
-      "url": "https://www.youtube.com/watch?v=QtqM8g6kbTo",
-      "category": "观点与脱稿",
-      "tags": [
-        "观点与脱稿",
-        "生活聊天",
-        "兴趣/文化",
-        "Presentation"
-      ],
-      "difficulty": "中级 · 公开表达与叙事",
-      "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Kids today may never have to fill up a gas tank. TED science curator David Biello sits down with three curious kids to explore the electric technology that could make that possible...",
       "score": 9
     },
     {
@@ -336,7 +334,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries.",
       "score": 9
@@ -354,7 +352,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-18",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Y Combinator 官方发布英文视频。",
       "score": 9
@@ -372,7 +370,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.",
       "score": 9
@@ -390,7 +388,7 @@
       ],
       "difficulty": "中高 · 硅谷产品与商业实战",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations ...",
       "score": 9
@@ -408,7 +406,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "'Something of a cult classic... with a lovely performance from Peter Falk, playing himself as a fallen angel; and a celebrated performance by Nick Cave'",
       "score": 9
@@ -426,7 +424,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "BFI Fellow Christopher Nolan takes a deep dive into his mythic action epic with Richard Curtis.",
       "score": 9
@@ -444,7 +442,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Director Clio Barnard and I See Buildings Fall Like Lightning author Keiran Goddard visit BFI Southbank.",
       "score": 9
@@ -462,7 +460,7 @@
       ],
       "difficulty": "中高 · 真实电影创作者访谈",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Step into a world of magic and ritual with with a brand new archive video collection, available to watch exclusively - and for free - on BFI Replay.",
       "score": 9
@@ -480,7 +478,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore the phenomenon known as sleep inertia, which is why you sometimes feel groggy or slow to function after you wake up.",
       "score": 9
@@ -498,7 +496,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-17",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Dig into the economic factors that cause hunger and global poverty, and the policies that can effectively address these struggles.",
       "score": 9
@@ -516,7 +514,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-15",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Explore what causes the deafening shriek of microphone feedback, and how engineers address these positive feedback loops.",
       "score": 9
@@ -534,7 +532,7 @@
       ],
       "difficulty": "中级 · 结构清晰短片",
       "published_at": "2026-12-08",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Learn more at https://brilliant.org/TedEd",
       "score": 9
@@ -552,7 +550,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Did the iPhone Duo define 2026? The Verge’s Allison Johnson thinks so. We asked our reporters to pick the tech that defined the year and defend their picks in a roundtable. Watch t...",
       "score": 9
@@ -570,7 +568,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Are peptides the tech that defined 2026? The Verge’s Victoria Song makes her case. We asked our reporters to pick the tech that defined the year and defend their picks in a roundta...",
       "score": 9
@@ -588,7 +586,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "What tech defined 2026? The Verge’s Hayden Field makes the case for Meta Muse. We asked our reporters to pick the tech that defined the year and defend their picks in a roundtable.",
       "score": 9
@@ -606,7 +604,7 @@
       ],
       "difficulty": "中级 · 科技产品评测表达",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Where’s the best place to put a headphone jack? Today on The Vergecast, we’re talking all things 3.5mm. Listen wherever you get your podcasts or watch the full episode on YouTube.",
       "score": 9
@@ -625,7 +623,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-24",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Cod...",
       "score": 9
@@ -644,7 +642,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "A little company for your last few tasks of the year.",
       "score": 9
@@ -663,7 +661,7 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-23",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.",
       "score": 9
@@ -682,9 +680,27 @@
       ],
       "difficulty": "中级 · AI 产品演示与价值讲解",
       "published_at": "2026-12-22",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "score": 9
+    },
+    {
+      "video_id": "f-F6y2c0_tY",
+      "title": "European Christmas: Italy",
+      "channel": "Rick Steves' Europe",
+      "url": "https://www.youtube.com/watch?v=f-F6y2c0_tY",
+      "category": "电影/旅行/社交",
+      "tags": [
+        "电影/旅行/社交",
+        "生活聊天",
+        "旅行文化"
+      ],
+      "difficulty": "中级 · 旅行与跨文化沟通",
+      "published_at": "2026-12-25",
+      "verified_at": "2026-12-26",
+      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
+      "summary_verified": "From Piazza Navona's Christmas market to the ultimate manger scene in front of St. Peter's Basilica, the city of Rome bursts with Christmas traditions. In Tuscany, sacred music and...",
       "score": 9
     },
     {
@@ -700,7 +716,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-21",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Rick Steves delivers an inspirational talk on travel and social justice as a 30-minute sermon at Edmonds United Methodist Church on November 22, 2026. Through stories from his trav...",
       "score": 9
@@ -718,7 +734,7 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-19",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "One of London's best chamber choirs, the Nonsuch Singers, perform Christmas music in St. James's Church. Watch the full episode: https://youtu.be/vVVTDwxJBWU",
       "score": 9
@@ -736,27 +752,9 @@
       ],
       "difficulty": "中级 · 旅行与跨文化沟通",
       "published_at": "2026-12-12",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
       "summary_verified": "Once a key trade center, Istanbul's vast labyrinth of shops still spellbinds visitors with offerings of gold, carpets, tea, spices, and more delights.",
-      "score": 9
-    },
-    {
-      "video_id": "DjmpxWnpkCU",
-      "title": "Rick Steves Makes a Big Donation to Northwest Families",
-      "channel": "Rick Steves' Europe",
-      "url": "https://www.youtube.com/watch?v=DjmpxWnpkCU",
-      "category": "电影/旅行/社交",
-      "tags": [
-        "电影/旅行/社交",
-        "生活聊天",
-        "旅行文化"
-      ],
-      "difficulty": "中级 · 旅行与跨文化沟通",
-      "published_at": "2026-12-07",
-      "verified_at": "2026-12-25",
-      "verification_level": "YouTube 官方 RSS 源自动核验（页面标题/URL/简介真实，音频未核验）",
-      "summary_verified": "Low-income single mothers often face significant barriers to securing safe, affordable housing for their families. Rather than investing part of his retirement savings in tradition...",
       "score": 9
     },
     {
